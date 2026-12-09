@@ -1,0 +1,831 @@
+{
+  "primary": {
+    "cut": 5,
+    "merged": false,
+    "common": false,
+    "support": {
+      "cells": 65,
+      "habitat_counts": {
+        "regeneration": 21,
+        "mature": 11,
+        "ash": 33
+      },
+      "comparisons": [
+        {
+          "a": "regeneration",
+          "b": "mature",
+          "shared": 10,
+          "pairs": 45
+        },
+        {
+          "a": "regeneration",
+          "b": "ash",
+          "shared": 18,
+          "pairs": 153
+        },
+        {
+          "a": "mature",
+          "b": "ash",
+          "shared": 8,
+          "pairs": 28
+        }
+      ],
+      "pairs": 226,
+      "distinct_pairs": 170,
+      "taxa": 20
+    },
+    "scored": true,
+    "rank": {
+      "global": {
+        "obs": 0.750140056022409,
+        "mean": 0.5004650587758378,
+        "p": 0.0002,
+        "central95": [
+          0.3734267040149394,
+          0.641865857454091
+        ],
+        "movable_cells": 65
+      },
+      "family": {
+        "obs": 0.750140056022409,
+        "mean": 0.5679815701702414,
+        "p": 0.0012,
+        "central95": [
+          0.4611577964519135,
+          0.693218954248363
+        ],
+        "movable_cells": 39
+      },
+      "genus": {
+        "obs": 0.750140056022409,
+        "mean": 0.742725719124525,
+        "p": 0.382,
+        "central95": [
+          0.7327108621226236,
+          0.7512293806411418
+        ],
+        "movable_cells": 6
+      }
+    },
+    "gap": {
+      "1": {
+        "obs": 7.405528633675693,
+        "mean": 9.342243746549983,
+        "p": 0.7196,
+        "central95": [
+          4.6550614118880995,
+          16.614152952045757
+        ],
+        "ratio": 0.7926927229243507
+      },
+      "2": {
+        "obs": 7.405528633675693,
+        "mean": 16.573334473331904,
+        "p": 0.9886,
+        "central95": [
+          8.050844186518828,
+          30.137022046807235
+        ],
+        "ratio": 0.4468339576198081
+      },
+      "4": {
+        "obs": 7.405528633675693,
+        "mean": 29.596578905142767,
+        "p": 0.9998,
+        "central95": [
+          14.307564469821177,
+          55.04789436172203
+        ],
+        "ratio": 0.2502156974767409
+      }
+    },
+    "holm": {
+      "rank": 0.0006000000000000001,
+      "family": 0.0024,
+      "gap": 0.7196
+    },
+    "gap_mae": 2.2055508870214755,
+    "signed_gap": 11.839856676003736,
+    "tie": 0.0021786492374727667,
+    "context": [
+      {
+        "a": "regeneration",
+        "b": "mature",
+        "shared": 10,
+        "rank": 0.7555555555555558,
+        "gap": 9.029333333333334,
+        "gap_mae": 2.4488888888888893,
+        "signed_gap": 14.334222222222223,
+        "tie": 0.0
+      },
+      {
+        "a": "regeneration",
+        "b": "ash",
+        "shared": 18,
+        "rank": 0.7091503267973857,
+        "gap": 7.081895424836601,
+        "gap_mae": 2.0856209150326794,
+        "signed_gap": 12.02856209150327,
+        "tie": 0.006535947712418301
+      },
+      {
+        "a": "mature",
+        "b": "ash",
+        "shared": 8,
+        "rank": 0.7857142857142856,
+        "gap": 6.105357142857145,
+        "gap_mae": 2.0821428571428573,
+        "signed_gap": 9.156785714285716,
+        "tie": 0.0
+      }
+    ],
+    "diagnostics": {
+      "genus": {
+        "different": {
+          "rank": 0.750140056022409,
+          "gap": 7.405528633675693,
+          "comparisons": 226,
+          "weight": 1.0,
+          "distinct_pairs": 170
+        }
+      },
+      "family": {
+        "same": {
+          "rank": 0.8031540946228388,
+          "gap": 4.092323769713092,
+          "comparisons": 17,
+          "weight": 0.08190164954870836,
+          "distinct_pairs": 11
+        },
+        "different": {
+          "rank": 0.7454107835991659,
+          "gap": 7.701092767428853,
+          "comparisons": 209,
+          "weight": 0.9180983504512916,
+          "distinct_pairs": 159
+        }
+      }
+    },
+    "readback": {
+      "checks": 1130,
+      "max_error": 3.552713678800501e-15,
+      "wls_residual": 1.0014724250458998e-12
+    },
+    "deletion_ranges": {
+      "species": {
+        "supported": 37,
+        "rank_range": [
+          0.7031006847183316,
+          0.7765911920323684
+        ]
+      },
+      "family": {
+        "supported": 19,
+        "rank_range": [
+          0.7263736263736263,
+          0.7765911920323684
+        ]
+      },
+      "habitat": {
+        "supported": 0,
+        "rank_range": [
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "min3": {
+    "cut": 3,
+    "merged": false,
+    "common": false,
+    "support": {
+      "cells": 99,
+      "habitat_counts": {
+        "regeneration": 32,
+        "mature": 22,
+        "ash": 45
+      },
+      "comparisons": [
+        {
+          "a": "regeneration",
+          "b": "mature",
+          "shared": 20,
+          "pairs": 190
+        },
+        {
+          "a": "regeneration",
+          "b": "ash",
+          "shared": 25,
+          "pairs": 300
+        },
+        {
+          "a": "mature",
+          "b": "ash",
+          "shared": 20,
+          "pairs": 190
+        }
+      ],
+      "pairs": 680,
+      "distinct_pairs": 374,
+      "taxa": 29
+    },
+    "scored": true,
+    "rank": {
+      "global": {
+        "obs": 0.716842105263158,
+        "mean": 0.5007763248556162,
+        "p": 0.0002,
+        "central95": [
+          0.41741959064327633,
+          0.5913801169590664
+        ],
+        "movable_cells": 99
+      },
+      "family": {
+        "obs": 0.716842105263158,
+        "mean": 0.6143491388336169,
+        "p": 0.0032,
+        "central95": [
+          0.5489678362573122,
+          0.6884868421052658
+        ],
+        "movable_cells": 70
+      },
+      "genus": {
+        "obs": 0.716842105263158,
+        "mean": 0.7214935501720253,
+        "p": 0.566,
+        "central95": [
+          0.6911695906432774,
+          0.754254385964915
+        ],
+        "movable_cells": 17
+      }
+    },
+    "gap": {
+      "1": {
+        "obs": 11.571276374269004,
+        "mean": 10.883221503603583,
+        "p": 0.347,
+        "central95": [
+          6.490878618061108,
+          17.159271838216636
+        ],
+        "ratio": 1.0632216178304923
+      },
+      "2": {
+        "obs": 11.571276374269004,
+        "mean": 19.775814485646567,
+        "p": 0.9794,
+        "central95": [
+          11.794254700054921,
+          32.8060514671917
+        ],
+        "ratio": 0.5851226194838914
+      },
+      "4": {
+        "obs": 11.571276374269004,
+        "mean": 36.305986720749175,
+        "p": 1.0,
+        "central95": [
+          20.689981645654182,
+          61.15595185361002
+        ],
+        "ratio": 0.31871538055887416
+      }
+    },
+    "holm": {
+      "rank": 0.0006000000000000001,
+      "family": 0.0064,
+      "gap": 0.347
+    },
+    "gap_mae": 2.592818713450292,
+    "signed_gap": 17.730251812865497,
+    "tie": 0.003976608187134503,
+    "context": [
+      {
+        "a": "regeneration",
+        "b": "mature",
+        "shared": 20,
+        "rank": 0.7157894736842108,
+        "gap": 8.09985842105263,
+        "gap_mae": 2.2866842105263157,
+        "signed_gap": 14.15729,
+        "tie": 0.0
+      },
+      {
+        "a": "regeneration",
+        "b": "ash",
+        "shared": 25,
+        "rank": 0.6900000000000001,
+        "gap": 16.931333333333335,
+        "gap_mae": 3.022666666666667,
+        "signed_gap": 24.522533333333335,
+        "tie": 0.006666666666666667
+      },
+      {
+        "a": "mature",
+        "b": "ash",
+        "shared": 20,
+        "rank": 0.7447368421052634,
+        "gap": 9.682637368421052,
+        "gap_mae": 2.4691052631578945,
+        "signed_gap": 14.510932105263159,
+        "tie": 0.005263157894736842
+      }
+    ],
+    "diagnostics": {
+      "genus": {
+        "same": {
+          "rank": 0.0,
+          "gap": 1.0448101265822798,
+          "comparisons": 3,
+          "weight": 0.0046198830409356715,
+          "distinct_pairs": 3
+        },
+        "different": {
+          "rank": 0.7201692027495445,
+          "gap": 11.620133129663357,
+          "comparisons": 677,
+          "weight": 0.9953801169590644,
+          "distinct_pairs": 371
+        }
+      },
+      "family": {
+        "same": {
+          "rank": 0.6615158204562175,
+          "gap": 4.814112582781456,
+          "comparisons": 53,
+          "weight": 0.07947368421052634,
+          "distinct_pairs": 31
+        },
+        "different": {
+          "rank": 0.7216187027507782,
+          "gap": 12.154656438599837,
+          "comparisons": 627,
+          "weight": 0.9205263157894736,
+          "distinct_pairs": 343
+        }
+      }
+    },
+    "readback": {
+      "checks": 3400,
+      "max_error": 2.1316282072803006e-14,
+      "wls_residual": 4.233375730606978e-13
+    },
+    "deletion_ranges": {
+      "species": {
+        "supported": 52,
+        "rank_range": [
+          0.6956733621493347,
+          0.7427536231884058
+        ]
+      },
+      "family": {
+        "supported": 22,
+        "rank_range": [
+          0.6669246646026832,
+          0.7471862702041729
+        ]
+      },
+      "habitat": {
+        "supported": 0,
+        "rank_range": [
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "min10": {
+    "cut": 10,
+    "merged": false,
+    "common": false,
+    "support": {
+      "cells": 23,
+      "habitat_counts": {
+        "regeneration": 8,
+        "mature": 0,
+        "ash": 15
+      },
+      "comparisons": [
+        {
+          "a": "regeneration",
+          "b": "mature",
+          "shared": 0,
+          "pairs": 0
+        },
+        {
+          "a": "regeneration",
+          "b": "ash",
+          "shared": 8,
+          "pairs": 28
+        },
+        {
+          "a": "mature",
+          "b": "ash",
+          "shared": 0,
+          "pairs": 0
+        }
+      ],
+      "pairs": 28,
+      "distinct_pairs": 28,
+      "taxa": 8
+    },
+    "scored": false,
+    "deletion_ranges": {}
+  },
+  "merged_sensitivity": {
+    "cut": 5,
+    "merged": true,
+    "common": false,
+    "support": {
+      "cells": 69,
+      "habitat_counts": {
+        "regeneration": 25,
+        "mature": 11,
+        "ash": 33
+      },
+      "comparisons": [
+        {
+          "a": "regeneration",
+          "b": "mature",
+          "shared": 10,
+          "pairs": 45
+        },
+        {
+          "a": "regeneration",
+          "b": "ash",
+          "shared": 21,
+          "pairs": 210
+        },
+        {
+          "a": "mature",
+          "b": "ash",
+          "shared": 8,
+          "pairs": 28
+        }
+      ],
+      "pairs": 283,
+      "distinct_pairs": 227,
+      "taxa": 23
+    },
+    "scored": true,
+    "rank": {
+      "global": {
+        "obs": 0.7542328042328043,
+        "mean": 0.49901861324645835,
+        "p": 0.0004,
+        "central95": [
+          0.3728769841269837,
+          0.6399603174603167
+        ],
+        "movable_cells": 69
+      },
+      "family": {
+        "obs": 0.7542328042328043,
+        "mean": 0.5730555634936504,
+        "p": 0.0012,
+        "central95": [
+          0.47195105820105754,
+          0.6955026455026442
+        ],
+        "movable_cells": 40
+      },
+      "genus": {
+        "obs": 0.7542328042328043,
+        "mean": 0.7476826053041281,
+        "p": 0.2382,
+        "central95": [
+          0.7391534391534377,
+          0.7542328042328026
+        ],
+        "movable_cells": 6
+      }
+    },
+    "gap": {
+      "1": {
+        "obs": 7.109531746031747,
+        "mean": 9.132734147558457,
+        "p": 0.7232,
+        "central95": [
+          4.637527501166258,
+          16.352669427240812
+        ],
+        "ratio": 0.778466955367622
+      },
+      "2": {
+        "obs": 7.109531746031747,
+        "mean": 16.277401322735383,
+        "p": 0.9894,
+        "central95": [
+          7.943528370131512,
+          29.983596672118455
+        ],
+        "ratio": 0.43677314364065856
+      },
+      "4": {
+        "obs": 7.109531746031747,
+        "mean": 29.34593078988129,
+        "p": 1.0,
+        "central95": [
+          14.483962951747138,
+          56.23505375337868
+        ],
+        "ratio": 0.242266357027025
+      }
+    },
+    "holm": {
+      "rank": 0.0012000000000000001,
+      "family": 0.0024,
+      "gap": 0.7232
+    },
+    "gap_mae": 2.158915343915344,
+    "signed_gap": 11.325891534391534,
+    "tie": 0.004761904761904762,
+    "context": [
+      {
+        "a": "regeneration",
+        "b": "mature",
+        "shared": 10,
+        "rank": 0.7555555555555558,
+        "gap": 9.029333333333334,
+        "gap_mae": 2.4488888888888893,
+        "signed_gap": 14.334222222222223,
+        "tie": 0.0
+      },
+      {
+        "a": "regeneration",
+        "b": "ash",
+        "shared": 21,
+        "rank": 0.7214285714285713,
+        "gap": 6.193904761904762,
+        "gap_mae": 1.9457142857142857,
+        "signed_gap": 10.486666666666668,
+        "tie": 0.014285714285714287
+      },
+      {
+        "a": "mature",
+        "b": "ash",
+        "shared": 8,
+        "rank": 0.7857142857142856,
+        "gap": 6.105357142857145,
+        "gap_mae": 2.0821428571428573,
+        "signed_gap": 9.156785714285716,
+        "tie": 0.0
+      }
+    ],
+    "diagnostics": {
+      "genus": {
+        "different": {
+          "rank": 0.7542328042328043,
+          "gap": 7.109531746031747,
+          "comparisons": 283,
+          "weight": 1.0,
+          "distinct_pairs": 227
+        }
+      },
+      "family": {
+        "same": {
+          "rank": 0.8122977346278315,
+          "gap": 3.6937216828478965,
+          "comparisons": 21,
+          "weight": 0.08174603174603175,
+          "distinct_pairs": 15
+        },
+        "different": {
+          "rank": 0.749063670411985,
+          "gap": 7.413618553730913,
+          "comparisons": 262,
+          "weight": 0.9182539682539683,
+          "distinct_pairs": 212
+        }
+      }
+    },
+    "readback": {
+      "checks": 1415,
+      "max_error": 1.5987211554602254e-14,
+      "wls_residual": 6.221689829999377e-13
+    },
+    "deletion_ranges": {
+      "species": {
+        "supported": 38,
+        "rank_range": [
+          0.7095377332219436,
+          0.7809384572542466
+        ]
+      },
+      "family": {
+        "supported": 20,
+        "rank_range": [
+          0.7300031123560535,
+          0.7809384572542466
+        ]
+      },
+      "habitat": {
+        "supported": 0,
+        "rank_range": [
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "all_three": {
+    "cut": 5,
+    "merged": false,
+    "common": true,
+    "support": {
+      "cells": 24,
+      "habitat_counts": {
+        "regeneration": 8,
+        "mature": 8,
+        "ash": 8
+      },
+      "comparisons": [
+        {
+          "a": "regeneration",
+          "b": "mature",
+          "shared": 8,
+          "pairs": 28
+        },
+        {
+          "a": "regeneration",
+          "b": "ash",
+          "shared": 8,
+          "pairs": 28
+        },
+        {
+          "a": "mature",
+          "b": "ash",
+          "shared": 8,
+          "pairs": 28
+        }
+      ],
+      "pairs": 84,
+      "distinct_pairs": 28,
+      "taxa": 8
+    },
+    "scored": true,
+    "rank": {
+      "global": {
+        "obs": 0.8095238095238093,
+        "mean": 0.5004619971613372,
+        "p": 0.001,
+        "central95": [
+          0.3571428571428574,
+          0.6904761904761901
+        ],
+        "movable_cells": 24
+      },
+      "family": {
+        "obs": 0.8095238095238093,
+        "mean": 0.6464245229998379,
+        "p": 0.1168,
+        "central95": [
+          0.5476190476190478,
+          0.8333333333333325
+        ],
+        "movable_cells": 9
+      },
+      "genus": {
+        "obs": 0.8095238095238093,
+        "mean": 0.8095238095238086,
+        "p": 1.0,
+        "central95": [
+          0.8095238095238088,
+          0.8095238095238088
+        ],
+        "movable_cells": 0
+      }
+    },
+    "gap": {
+      "1": {
+        "obs": 5.085476190476193,
+        "mean": 10.019824033889687,
+        "p": 0.9336,
+        "central95": [
+          4.160008180788609,
+          19.38774300408215
+        ],
+        "ratio": 0.5075414671231522
+      },
+      "2": {
+        "obs": 5.085476190476193,
+        "mean": 18.135155226890593,
+        "p": 0.9968,
+        "central95": [
+          7.533232462884339,
+          37.01876651055885
+        ],
+        "ratio": 0.2804208801552197
+      },
+      "4": {
+        "obs": 5.085476190476193,
+        "mean": 32.51014911919212,
+        "p": 1.0,
+        "central95": [
+          13.032307660922084,
+          67.68242277075036
+        ],
+        "ratio": 0.15642734125368932
+      }
+    },
+    "holm": {
+      "rank": 0.003,
+      "family": 0.2336,
+      "gap": 0.9336
+    },
+    "gap_mae": 1.8571428571428577,
+    "signed_gap": 7.162619047619051,
+    "tie": 0.0,
+    "context": [
+      {
+        "a": "regeneration",
+        "b": "mature",
+        "shared": 8,
+        "rank": 0.8214285714285713,
+        "gap": 4.251428571428574,
+        "gap_mae": 1.6714285714285717,
+        "signed_gap": 5.942857142857147,
+        "tie": 0.0
+      },
+      {
+        "a": "regeneration",
+        "b": "ash",
+        "shared": 8,
+        "rank": 0.8214285714285713,
+        "gap": 4.899642857142857,
+        "gap_mae": 1.8178571428571428,
+        "signed_gap": 6.388214285714286,
+        "tie": 0.0
+      },
+      {
+        "a": "mature",
+        "b": "ash",
+        "shared": 8,
+        "rank": 0.7857142857142856,
+        "gap": 6.105357142857145,
+        "gap_mae": 2.0821428571428573,
+        "signed_gap": 9.156785714285716,
+        "tie": 0.0
+      }
+    ],
+    "diagnostics": {
+      "genus": {
+        "different": {
+          "rank": 0.8095238095238094,
+          "gap": 5.085476190476195,
+          "comparisons": 84,
+          "weight": 0.9999999999999998,
+          "distinct_pairs": 28
+        }
+      },
+      "family": {
+        "same": {
+          "rank": 0.7777777777777777,
+          "gap": 2.535555555555556,
+          "comparisons": 9,
+          "weight": 0.10714285714285714,
+          "distinct_pairs": 3
+        },
+        "different": {
+          "rank": 0.8133333333333334,
+          "gap": 5.39146666666667,
+          "comparisons": 75,
+          "weight": 0.8928571428571427,
+          "distinct_pairs": 25
+        }
+      }
+    },
+    "readback": {
+      "checks": 420,
+      "max_error": 1.7763568394002505e-15,
+      "wls_residual": 1.7541523789077473e-14
+    },
+    "deletion_ranges": {
+      "species": {
+        "supported": 8,
+        "rank_range": [
+          0.7460317460317456,
+          0.841269841269841
+        ]
+      },
+      "family": {
+        "supported": 6,
+        "rank_range": [
+          0.7777777777777775,
+          0.841269841269841
+        ]
+      },
+      "habitat": {
+        "supported": 0,
+        "rank_range": [
+          null,
+          null
+        ]
+      }
+    }
+  }
+}

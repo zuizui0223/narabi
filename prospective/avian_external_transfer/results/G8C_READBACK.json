@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "checks": 789,
+  "max_error": 3.552713678800501e-15,
+  "scored_comparisons": 1273,
+  "arms": {
+    "primary": {
+      "rank": 0.750140056022409,
+      "gap_mse": 7.405528633675694,
+      "pairs": 226
+    },
+    "min3": {
+      "rank": 0.716842105263158,
+      "gap_mse": 11.571276374269004,
+      "pairs": 680
+    },
+    "merged_sensitivity": {
+      "rank": 0.7542328042328043,
+      "gap_mse": 7.109531746031746,
+      "pairs": 283
+    },
+    "all_three": {
+      "rank": 0.8095238095238094,
+      "gap_mse": 5.085476190476193,
+      "pairs": 84
+    }
+  },
+  "scope": "Independent source-row reaggregation, metric rank/gap and deletion readback; no model fits or null simulation replay."
+}
