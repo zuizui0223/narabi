@@ -1,0 +1,23 @@
+name: G5 two-stage probabilistic vertical allocation
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g5-analysis.yml','prospective/taxonomic_rank/g5.py']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy scipy openpyxl requests
+      - run: python prospective/taxonomic_rank/g5.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g5-results
+          path: results/g5/
