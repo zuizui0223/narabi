@@ -1,0 +1,52 @@
+name: Preserve verified completed G1
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g1-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/cross-taxon-genus-20261209
+      - name: Archive original G1 output without computing new scores
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16277699537/zip > results/archives/G1_RESULT.zip
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path('results/archives/G1_RESULT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='d89d40df4db0caf6706abc53b761c249ed255ac6ae79c30deac603c7f718577f'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              def member(name):
+                  ns=[n for n in z.namelist() if n.rsplit('/',1)[-1]==name]; assert len(ns)==1
+                  return z.read(ns[0])
+              b=member('G1_RESULT.json');s=member('G1_SUMMARY.json')
+          assert hashlib.sha256(b).hexdigest()=='2898f9454c40e8cd4c11c2ded5d779c3123f1770c602f2687da0c1275cbae3ee'
+          d=json.loads(b);summary=json.loads(s)
+          assert len(d['admitted_main'])==8 and not d['errors'] and len(d['arms'])==32
+          assert d['repair']['unchanged_existing_arms']==30
+          assert abs(d['arms']['bat_capture_m5']['direct_main_holm']-.0008)<1e-12
+          assert abs(d['arms']['P1_m5']['rank']-.7658371577336449)<1e-12
+          assert all(d['arms'][k]['rank']==summary['arms'][k]['rank'] for k in d['admitted_main'])
+          pathlib.Path('prospective/taxonomic_rank/G1_RESULT.json').write_bytes(b)
+          pathlib.Path('prospective/taxonomic_rank/G1_SUMMARY.json').write_bytes(s)
+          print('PASS: original ZIP SHA256, CRC, exact result SHA256 and 8 primary readbacks')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/G1_RESULT.zip prospective/taxonomic_rank/G1_RESULT.json prospective/taxonomic_rank/G1_SUMMARY.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact G1 completed output and count/context ledgers'
+            git push origin HEAD:refs/heads/analysis/cross-taxon-genus-20261209
+          fi
+          git rev-parse HEAD
