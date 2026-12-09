@@ -1,0 +1,31 @@
+name: Preserve and verify G5 probability predictions
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g5-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/cross-taxon-genus-20261209
+      - name: Preserve original artifact and independently verify saved probabilities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16285487342/zip > results/archives/G5_RESULT.zip
+          python prospective/taxonomic_rank/g5_readback.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/G5_RESULT.zip prospective/taxonomic_rank/G5_RESULT.json prospective/taxonomic_rank/G5_SUMMARY.json prospective/taxonomic_rank/G5_READBACK.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact G5 probability archive and independent proper-score verification'
+            git push origin HEAD:refs/heads/analysis/cross-taxon-genus-20261209
+          fi
