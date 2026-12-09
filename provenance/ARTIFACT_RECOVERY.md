@@ -1,7 +1,9 @@
 # Result archive recovery (2026-12-09 JST)
 
-Seven existing result/readback ZIPs were downloaded and checked against the historical decision SHA256 values; every archive passed CRC integrity checks. No successful ecological analysis was rerun. The original binary ZIPs are **not committed in this repository**; the exact source artifact IDs, sizes, members, digests and expiration dates are in ARTIFACT_INDEX.json. A verified local backup was delivered during the migration.
+All seven original result/readback ZIP files are preserved in `results/archives/`, byte-for-byte with the original Actions artifacts. Their SHA256, size, exact Git blob and JSON members are recorded in [ARTIFACT_INDEX.json](ARTIFACT_INDEX.json). They were verified from the original artifacts and the separate local backup; no ecological analyses were rerun. The transport workflow is confined to a historical batter branch and performs no model fitting.
 
-Recover with the provided backup: `python provenance/restore_results.py --backup narabi_verified_results_backup.zip`. Alternatively, while the original artifacts remain available, authenticate GitHub CLI with appropriate read access and run `python provenance/restore_results.py`. The script verifies all bytes before writing to results/recovered. It refuses conflicting existing files. The script is newly authored; actual backup verification was performed separately, not a run of this script in GitHub.
+Offline verification: `python provenance/restore_results.py --verify-only`.
 
-The B1 standalone execution bundle is still missing; retain its original decision, table and pinned digest. Source workbooks and permission-restricted bird data are not included. Source re-execution and workflow activation remain separate gates.
+Offline extraction: `python provenance/restore_results.py`. All archives are verified before any extraction; conflicting existing files are refused. The original ZIPs remain immutable. The separate backup remains usable with `--backup`; retrieval from the original source is explicit with `--from-source` and requires appropriate GitHub access.
+
+The B1 standalone executable ZIP remains unrecovered; its decision and table are retained. Raw source workbooks and permission-restricted bird data are not redistributed. Original workflow definitions are archival, not evidence of independent raw-source reproduction.

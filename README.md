@@ -17,8 +17,9 @@ This repository is the canonical home of cross-taxon rank/gap research formerly 
 - prospective/macro_community_fd/.../field_inventory.csv: exact pinned derived archive used by rank/gap scripts.
 - provenance/workflows: archived workflow definitions (inactive until dependency and permission review).
 - MIGRATION_MANIFEST.json: source commit and Git blob for every imported file.
+- [results/archives](results/archives): seven original derived result and readback ZIPs, with SHA256 and Git blob verification in [provenance/ARTIFACT_INDEX.json](provenance/ARTIFACT_INDEX.json). Offline verification: `python provenance/restore_results.py --verify-only`.
 
 ## Next work
-Recover available original result artifacts, verify script dependencies and source rights, then expand independent multi-forest or repeated-context comparisons with matched species pairs and explicit rank/gap references. Do not promote unexecuted or permission-blocked sources.
+Recover the missing B1 standalone bundle if available; verify script dependencies and source rights, then expand independent multi-forest or repeated-context comparisons with matched species pairs and explicit rank/gap references. Do not promote unexecuted or permission-blocked sources.
 
 Original batter branches are preserved as historical provenance, not active cross-taxon research. No new ecological fits were run in this migration.

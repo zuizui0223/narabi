@@ -1,7 +1,7 @@
 {
   "source": "zuizui0223/batter",
   "verified_on": "2026-12-09 JST",
-  "status": "All seven archives downloaded, exact SHA256 matched prior decisions and ZIP integrity checked in working container. Binary archives are not yet in narabi Git; use the verified external backup or authenticated original artifact download.",
+  "status": "Seven original result/readback ZIP archives committed as exact Git blobs in narabi; SHA256, CRC and JSON parse checked against local verified backup and the original artifacts through a read-only handoff.",
   "records": [
     {
       "name": "b4a-results",
@@ -11,7 +11,9 @@
       "sha256": "5d91b6ebbbed5c933090fb46b18b2710621d2beb040a333a6a71dde68a65650e",
       "member": "b4a_results.json",
       "expires_at": "2027-03-08T12:55:39Z",
-      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48064677068"
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48064677068",
+      "git_blob": "ccee0d28691c983f24fa11faba190263b24f5b16",
+      "repository_path": "results/archives/b4a-results.zip"
     },
     {
       "name": "b4a-readback",
@@ -21,7 +23,9 @@
       "sha256": "34c20834ab6f2d6d2b6a95ec5ba7500f46567448c7f2a6b8f95a20fbba13c12c",
       "member": "b4a_readback.json",
       "expires_at": "2027-03-08T12:57:22Z",
-      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48064962916"
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48064962916",
+      "git_blob": "ff076e09af216c54800f2adab139652772b04723",
+      "repository_path": "results/archives/b4a-readback.zip"
     },
     {
       "name": "b4b-results",
@@ -31,7 +35,9 @@
       "sha256": "1aef3a5f74d11a68bb388619bca6c128319b8e3d385efb670de85ed6a97ae8c5",
       "member": "b4b_results.json",
       "expires_at": "2027-03-08T13:00:19Z",
-      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48065452851"
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48065452851",
+      "git_blob": "6579d7fbad637c3d2f5669738cc0d4a8a83ea3ab",
+      "repository_path": "results/archives/b4b-results.zip"
     },
     {
       "name": "n1-results",
@@ -41,7 +47,9 @@
       "sha256": "b1ffc73f8a889a573112a35517968b343df25dcf0ffb96ef090350981738d71c",
       "member": "n1_results.json",
       "expires_at": "2027-03-08T11:14:02Z",
-      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48047706651"
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48047706651",
+      "git_blob": "43e8c42448005575b13ed7c09a54a1bc1f95fc4d",
+      "repository_path": "results/archives/n1-results.zip"
     },
     {
       "name": "n2-results",
@@ -51,7 +59,9 @@
       "sha256": "f6ea8381f13a15907f198897841c5910f2e47aa32ad86e205872133266ee01c1",
       "member": "n2_results.json",
       "expires_at": "2027-03-08T11:18:02Z",
-      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48048381977"
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48048381977",
+      "git_blob": "aedac38a32c21bd311e982d7dd202d7bf7d72c77",
+      "repository_path": "results/archives/n2-results.zip"
     },
     {
       "name": "n3-results",
@@ -61,7 +71,9 @@
       "sha256": "16b0b9b66606091b88016ab601167489c18c590cef565b8f21de8827dbb2eac0",
       "member": "n3_results.json",
       "expires_at": "2027-03-08T11:35:08Z",
-      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48051178910"
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48051178910",
+      "git_blob": "02a40fabb11e4e276f43055642444f382f241fbf",
+      "repository_path": "results/archives/n3-results.zip"
     },
     {
       "name": "n3-readback",
@@ -71,7 +83,9 @@
       "sha256": "113cf9979fbd223a3bfdc92df94c11472cafc0f6668303d0b9e7c2607e831911",
       "member": "n3_readback.json",
       "expires_at": "2027-03-08T11:37:23Z",
-      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48051541405"
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48051541405",
+      "git_blob": "8b6ea07b97ea009379126ddd9423f3a12b5c6425",
+      "repository_path": "results/archives/n3-readback.zip"
     }
   ],
   "remaining": [
@@ -79,5 +93,11 @@
     "M1 source access stop; no endpoint.",
     "Raw source workbooks not redistributed; reconstruct only from source receipts and verified licenses.",
     "Original workflow archives are inactive; no independent raw-source replay completed."
-  ]
+  ],
+  "handoff": {
+    "source_commit": "ab55f4223dc25aaf5d8b68e6af067a8ba872bd54",
+    "run_id": 48226835338,
+    "run_url": "https://github.com/zuizui0223/batter/actions/runs/48226835338",
+    "scope": "Archive transport only, no biological fits; source workflow restricted to historical migration branch."
+  }
 }
