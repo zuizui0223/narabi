@@ -1,0 +1,30 @@
+name: G6 external avian frozen transfer
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['prospective/avian_external_transfer/g6_external.py','.github/workflows/g6-external.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy pandas requests openpyxl
+      - name: Run locked external test
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16286967627/zip > intake/g6w.zip
+          python prospective/avian_external_transfer/g6_external.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g6-external-result
+          path: results/g6/
