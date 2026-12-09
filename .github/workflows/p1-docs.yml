@@ -1,0 +1,20 @@
+name: P1 original bird documentation audit
+on:
+  push:
+    branches: [analysis/panama-birds-height-20261209]
+    paths: ['.github/workflows/p1-docs.yml','prospective/panama_birds/docs.py']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4
+      - run: python prospective/panama_birds/docs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p1-docs
+          path: bird_docs/
