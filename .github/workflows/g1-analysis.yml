@@ -1,0 +1,26 @@
+name: G1 cross-taxon genus-conditioned equal-count rank
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g1-analysis.yml','prospective/taxonomic_rank/g1.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve original M2 source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16252258446/zip > intake/m2.zip
+      - run: pip install numpy scipy openpyxl requests
+      - run: python prospective/taxonomic_rank/g1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g1-results
+          path: results/g1/
