@@ -1,0 +1,1161 @@
+{
+  "protocol": "G4",
+  "source_receipts": {
+    "bat_sources": [
+      {
+        "repo": "zuizui0223/batter",
+        "commit": "7d8a88083d9c1c2dc01d60281d12ce9dbf09072b",
+        "path": "prospective/macro_community_fd/wing_call_transfer/functional_layer_manuscript/traits.csv",
+        "blob": "4918c802c8eced5472e6e6bf791ee597abd6973f"
+      },
+      {
+        "repo": "zuizui0223/batter",
+        "commit": "7d8a88083d9c1c2dc01d60281d12ce9dbf09072b",
+        "path": "prospective/resource_access_context_pcc5/sources/reported_traits.csv",
+        "blob": "8a3a615e08a42f15df6baf319bd5393d13d801fa"
+      }
+    ],
+    "moth": {
+      "workbook_sha256": "edfc7f1642bd51f59d2e276185b2dd1d07c4904c9adc0c965430b2e8869eb8e5",
+      "g3_exact_readback": 12,
+      "source_species": 165
+    },
+    "bird": {
+      "url": "https://raw.githubusercontent.com/stephchia/bird-morphology-tda/757d16598fa00ce0e5696a22a54807ad2d299e01/data/raw/AVONET_birdtree.csv",
+      "git_blob": "ee00cd347179844041f490e6eb3e3f902cd0ed94",
+      "sha256": "06a77cbc16dfda6c9f8ed2640476f8cc0d319b7253e0b7f4f165f841bc2e71d1",
+      "rows": 9993,
+      "status": {
+        "measured": 36
+      },
+      "source": "AVONET BirdTree mirror; not verified official release bytes"
+    }
+  },
+  "cohorts": {
+    "bat_capture": {
+      "audit": {
+        "g1_rank": 0.5972490867489001,
+        "comparisons": 1430,
+        "endpoint_rows": 1207,
+        "intergenus_mass": 0.7726848520823586,
+        "checks": 88
+      },
+      "arms": {
+        "morph": {
+          "support": {
+            "rows": 921,
+            "genera": 22,
+            "genus_pairs": 173,
+            "species_pairs": 322,
+            "units": 14,
+            "species": 31
+          },
+          "coverage_original_weight": 0.9201101744000136,
+          "scored": true,
+          "fits": {
+            "genus_0.1": {
+              "mode": "genus",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 921,
+                "genera": 22,
+                "genus_pairs": 173,
+                "species_pairs": 322,
+                "units": 14,
+                "species": 31
+              },
+              "retained_weight": 0.9999999999999998,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 173,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5253580739646591,
+                  "mse": 0.46697330309223545,
+                  "relative_improvement": 0.11113328939977643,
+                  "improvement": 0.05838477087242361,
+                  "direction_given_non_tie": 0.5807720713167456,
+                  "genus_pair_positive_fraction": 0.5028901734104047,
+                  "non_tie_mass": 0.6888447480795605,
+                  "robust": false
+                }
+              }
+            },
+            "genus_1.0": {
+              "mode": "genus",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 921,
+                "genera": 22,
+                "genus_pairs": 173,
+                "species_pairs": 322,
+                "units": 14,
+                "species": 31
+              },
+              "retained_weight": 0.9999999999999998,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 173,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5253580739646591,
+                  "mse": 0.47019788978735505,
+                  "relative_improvement": 0.10499540582108698,
+                  "improvement": 0.055160184177304006,
+                  "direction_given_non_tie": 0.596369374797906,
+                  "genus_pair_positive_fraction": 0.5375722543352601,
+                  "non_tie_mass": 0.6888447480795605,
+                  "robust": false
+                }
+              }
+            },
+            "strict_0.1": {
+              "mode": "strict",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 921,
+                "genera": 22,
+                "genus_pairs": 173,
+                "species_pairs": 322,
+                "units": 14,
+                "species": 31
+              },
+              "retained_weight": 0.9999999999999998,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 506,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5253580739646591,
+                  "mse": 0.489856865321072,
+                  "relative_improvement": 0.06757526038512021,
+                  "improvement": 0.03550120864358708,
+                  "direction_given_non_tie": 0.5627499769994261,
+                  "genus_pair_positive_fraction": 0.47398843930635837,
+                  "non_tie_mass": 0.6888447480795605,
+                  "robust": false,
+                  "positive_gate": false
+                }
+              }
+            },
+            "strict_1.0": {
+              "mode": "strict",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 921,
+                "genera": 22,
+                "genus_pairs": 173,
+                "species_pairs": 322,
+                "units": 14,
+                "species": 31
+              },
+              "retained_weight": 0.9999999999999998,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 506,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5253580739646591,
+                  "mse": 0.48392471086858324,
+                  "relative_improvement": 0.07886690078520245,
+                  "improvement": 0.041433363096075815,
+                  "direction_given_non_tie": 0.5874065859465958,
+                  "genus_pair_positive_fraction": 0.5202312138728323,
+                  "non_tie_mass": 0.6888447480795605,
+                  "robust": false
+                }
+              }
+            }
+          }
+        },
+        "dietmatched": {
+          "support": {
+            "rows": 644,
+            "genera": 18,
+            "genus_pairs": 117,
+            "species_pairs": 222,
+            "units": 14,
+            "species": 25
+          },
+          "coverage_original_weight": 0.8177631760604088,
+          "scored": true,
+          "fits": {
+            "genus_0.1": {
+              "mode": "genus",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 644,
+                "genera": 18,
+                "genus_pairs": 117,
+                "species_pairs": 222,
+                "units": 14,
+                "species": 25
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 351,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.48457773757509476,
+                  "relative_improvement": 0.1094740689871956,
+                  "improvement": 0.059570075194354255,
+                  "direction_given_non_tie": 0.5728167804091504,
+                  "genus_pair_positive_fraction": 0.5042735042735043,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "diet": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.717291689334776,
+                  "relative_improvement": -0.318192727237308,
+                  "improvement": -0.17314387656532704,
+                  "direction_given_non_tie": 0.42217816663898805,
+                  "genus_pair_positive_fraction": 0.3333333333333333,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.5233306651876679,
+                  "relative_improvement": 0.03825642057776893,
+                  "improvement": 0.020817147581781104,
+                  "direction_given_non_tie": 0.5751465425393311,
+                  "genus_pair_positive_fraction": 0.46153846153846156,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "incremental": {
+                  "improvement": 0.19396102414710828,
+                  "relative_improvement": 0.27040746049489267,
+                  "genus_pair_positive_fraction": 0.6752136752136753,
+                  "minimum_supported_deletion": 0.12954883977652112,
+                  "robust": true
+                }
+              }
+            },
+            "genus_1.0": {
+              "mode": "genus",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 644,
+                "genera": 18,
+                "genus_pairs": 117,
+                "species_pairs": 222,
+                "units": 14,
+                "species": 25
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 351,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.48248266205029355,
+                  "relative_improvement": 0.11332426460617324,
+                  "improvement": 0.06166515071915546,
+                  "direction_given_non_tie": 0.5786301617980139,
+                  "genus_pair_positive_fraction": 0.5213675213675214,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "diet": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.6332033428334886,
+                  "relative_improvement": -0.16366054953118345,
+                  "improvement": -0.08905553006403955,
+                  "direction_given_non_tie": 0.41307005592069806,
+                  "genus_pair_positive_fraction": 0.3418803418803419,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.5177313450433544,
+                  "relative_improvement": 0.048546492526814713,
+                  "improvement": 0.026416467726094628,
+                  "direction_given_non_tie": 0.5281732969786794,
+                  "genus_pair_positive_fraction": 0.4700854700854701,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "incremental": {
+                  "improvement": 0.11547199779013405,
+                  "relative_improvement": 0.18236163642695638,
+                  "genus_pair_positive_fraction": 0.6581196581196581,
+                  "minimum_supported_deletion": 0.07904979107473536,
+                  "robust": true
+                }
+              }
+            },
+            "strict_0.1": {
+              "mode": "strict",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 644,
+                "genera": 18,
+                "genus_pairs": 117,
+                "species_pairs": 222,
+                "units": 14,
+                "species": 25
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 1014,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.5015831198891433,
+                  "relative_improvement": 0.07822266649143005,
+                  "improvement": 0.04256469288030573,
+                  "direction_given_non_tie": 0.5626113432400442,
+                  "genus_pair_positive_fraction": 0.5042735042735043,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "diet": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.7606207780611551,
+                  "relative_improvement": -0.39782015145841254,
+                  "improvement": -0.21647296529170612,
+                  "direction_given_non_tie": 0.34338723221382605,
+                  "genus_pair_positive_fraction": 0.18803418803418803,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "combined": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.5655105673512875,
+                  "relative_improvement": -0.03925910217871201,
+                  "improvement": -0.02136275458183845,
+                  "direction_given_non_tie": 0.5533415291750938,
+                  "genus_pair_positive_fraction": 0.46153846153846156,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "incremental": {
+                  "improvement": 0.19511021070986756,
+                  "relative_improvement": 0.2565144370723204,
+                  "genus_pair_positive_fraction": 0.6581196581196581,
+                  "minimum_supported_deletion": 0.13369409335945479,
+                  "robust": true,
+                  "positive_gate": true
+                }
+              }
+            },
+            "strict_1.0": {
+              "mode": "strict",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 644,
+                "genera": 18,
+                "genus_pairs": 117,
+                "species_pairs": 222,
+                "units": 14,
+                "species": 25
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 1014,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.49447477137008694,
+                  "relative_improvement": 0.09128593414085473,
+                  "improvement": 0.04967304139936207,
+                  "direction_given_non_tie": 0.5755188555497566,
+                  "genus_pair_positive_fraction": 0.5128205128205128,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "diet": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.6608131644980658,
+                  "relative_improvement": -0.2144001114969968,
+                  "improvement": -0.1166653517286168,
+                  "direction_given_non_tie": 0.32617731471048755,
+                  "genus_pair_positive_fraction": 0.18803418803418803,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.544147812769449,
+                  "mse": 0.5441672902447463,
+                  "relative_improvement": -3.579445665353421e-05,
+                  "improvement": -1.947747529729149e-05,
+                  "direction_given_non_tie": 0.48036724615449206,
+                  "genus_pair_positive_fraction": 0.37606837606837606,
+                  "non_tie_mass": 0.7112205098421767,
+                  "robust": false
+                },
+                "incremental": {
+                  "improvement": 0.11664587425331951,
+                  "relative_improvement": 0.17651869018366226,
+                  "genus_pair_positive_fraction": 0.6752136752136753,
+                  "minimum_supported_deletion": 0.076536566833218,
+                  "robust": true
+                }
+              }
+            }
+          }
+        },
+        "massmatched": {
+          "support": {
+            "rows": 702,
+            "genera": 19,
+            "genus_pairs": 132,
+            "species_pairs": 244,
+            "units": 14,
+            "species": 26
+          },
+          "coverage_original_weight": 0.8354625151420448,
+          "scored": true,
+          "fits": {
+            "genus_0.1": {
+              "mode": "genus",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 702,
+                "genera": 19,
+                "genus_pairs": 132,
+                "species_pairs": 244,
+                "units": 14,
+                "species": 26
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 396,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.4678662459395804,
+                  "relative_improvement": 0.11350453587000743,
+                  "improvement": 0.059904357375062334,
+                  "direction_given_non_tie": 0.5770117922258887,
+                  "genus_pair_positive_fraction": 0.5151515151515151,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                },
+                "mass": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.53116771722578,
+                  "relative_improvement": -0.0064367243832866815,
+                  "improvement": -0.003397113911137284,
+                  "direction_given_non_tie": 0.6078513663570693,
+                  "genus_pair_positive_fraction": 0.5606060606060606,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.46450128416717057,
+                  "relative_improvement": 0.11988033958335628,
+                  "improvement": 0.06326931914747219,
+                  "direction_given_non_tie": 0.6259007898962566,
+                  "genus_pair_positive_fraction": 0.5681818181818182,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                }
+              }
+            },
+            "genus_1.0": {
+              "mode": "genus",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 702,
+                "genera": 19,
+                "genus_pairs": 132,
+                "species_pairs": 244,
+                "units": 14,
+                "species": 26
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 396,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.46836902737932606,
+                  "relative_improvement": 0.1125518844025177,
+                  "improvement": 0.0594015759353167,
+                  "direction_given_non_tie": 0.5913228553514891,
+                  "genus_pair_positive_fraction": 0.5378787878787878,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                },
+                "mass": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.5234006464202374,
+                  "relative_improvement": 0.008280030882659987,
+                  "improvement": 0.004369956894405336,
+                  "direction_given_non_tie": 0.6078513663570693,
+                  "genus_pair_positive_fraction": 0.5833333333333334,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.4620699242866339,
+                  "relative_improvement": 0.12448718934964982,
+                  "improvement": 0.06570067902800886,
+                  "direction_given_non_tie": 0.6254825594366188,
+                  "genus_pair_positive_fraction": 0.5833333333333334,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                }
+              }
+            },
+            "strict_0.1": {
+              "mode": "strict",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 702,
+                "genera": 19,
+                "genus_pairs": 132,
+                "species_pairs": 244,
+                "units": 14,
+                "species": 26
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 1134,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.48225424049856613,
+                  "relative_improvement": 0.08624270190535979,
+                  "improvement": 0.04551636281607663,
+                  "direction_given_non_tie": 0.5784407456233489,
+                  "genus_pair_positive_fraction": 0.49242424242424243,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "mass": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.5297249906223506,
+                  "relative_improvement": -0.0037030999745596895,
+                  "improvement": -0.0019543873077078056,
+                  "direction_given_non_tie": 0.6078513663570693,
+                  "genus_pair_positive_fraction": 0.5606060606060606,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "combined": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.47736637845155494,
+                  "relative_improvement": 0.09550404010099472,
+                  "improvement": 0.05040422486308782,
+                  "direction_given_non_tie": 0.6132184776796024,
+                  "genus_pair_positive_fraction": 0.553030303030303,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false,
+                  "positive_gate": false
+                }
+              }
+            },
+            "strict_1.0": {
+              "mode": "strict",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 702,
+                "genera": 19,
+                "genus_pairs": 132,
+                "species_pairs": 244,
+                "units": 14,
+                "species": 26
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 1134,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.47944679663890716,
+                  "relative_improvement": 0.09156214152936866,
+                  "improvement": 0.0483238066757356,
+                  "direction_given_non_tie": 0.5853461014587175,
+                  "genus_pair_positive_fraction": 0.5303030303030303,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                },
+                "mass": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.5223482029731509,
+                  "relative_improvement": 0.010274161363737787,
+                  "improvement": 0.005422400341491884,
+                  "direction_given_non_tie": 0.6078513663570693,
+                  "genus_pair_positive_fraction": 0.5833333333333334,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.5277706033146428,
+                  "mse": 0.4718390781492626,
+                  "relative_improvement": 0.10597696198709129,
+                  "improvement": 0.055931525165380136,
+                  "direction_given_non_tie": 0.6142766101673554,
+                  "genus_pair_positive_fraction": 0.5757575757575758,
+                  "non_tie_mass": 0.7023985382220455,
+                  "robust": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "bat_acoustic": {
+      "audit": {
+        "g1_rank": 0.6344963137991876,
+        "comparisons": 98,
+        "endpoint_rows": 97,
+        "intergenus_mass": 0.7756613756613745,
+        "checks": 9
+      },
+      "arms": {
+        "morph": {
+          "support": {
+            "rows": 69,
+            "genera": 8,
+            "genus_pairs": 14,
+            "species_pairs": 29,
+            "units": 8,
+            "species": 17
+          },
+          "coverage_original_weight": 0.6384720327421555,
+          "scored": false
+        },
+        "dietmatched": {
+          "support": {
+            "rows": 69,
+            "genera": 8,
+            "genus_pairs": 14,
+            "species_pairs": 29,
+            "units": 8,
+            "species": 17
+          },
+          "coverage_original_weight": 0.6384720327421555,
+          "scored": false
+        },
+        "massmatched": {
+          "support": {
+            "rows": 58,
+            "genera": 8,
+            "genus_pairs": 14,
+            "species_pairs": 25,
+            "units": 8,
+            "species": 16
+          },
+          "coverage_original_weight": 0.5538881309686221,
+          "scored": false
+        }
+      }
+    },
+    "M2": {
+      "audit": {
+        "g1_rank": 0.7577119908398234,
+        "comparisons": 201,
+        "endpoint_rows": 378,
+        "intergenus_mass": 0.9424501424501391,
+        "checks": 3
+      },
+      "arms": {
+        "morph": {
+          "support": {
+            "rows": 378,
+            "genera": 22,
+            "genus_pairs": 107,
+            "species_pairs": 182,
+            "units": 3,
+            "species": 29
+          },
+          "coverage_original_weight": 1.0,
+          "scored": true,
+          "fits": {
+            "genus_0.1": {
+              "mode": "genus",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 378,
+                "genera": 22,
+                "genus_pairs": 107,
+                "species_pairs": 182,
+                "units": 3,
+                "species": 29
+              },
+              "retained_weight": 0.9999999999999999,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 107,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.6632416307935092,
+                  "mse": 0.6131993386904124,
+                  "relative_improvement": 0.07545107209754856,
+                  "improvement": 0.05004229210309674,
+                  "direction_given_non_tie": 0.6618142907854612,
+                  "genus_pair_positive_fraction": 0.5981308411214953,
+                  "non_tie_mass": 0.8015583283474716,
+                  "robust": false
+                }
+              }
+            },
+            "genus_1.0": {
+              "mode": "genus",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 378,
+                "genera": 22,
+                "genus_pairs": 107,
+                "species_pairs": 182,
+                "units": 3,
+                "species": 29
+              },
+              "retained_weight": 0.9999999999999999,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 107,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.6632416307935092,
+                  "mse": 0.6175797926409646,
+                  "relative_improvement": 0.06884645961972298,
+                  "improvement": 0.04566183815254454,
+                  "direction_given_non_tie": 0.6618142907854612,
+                  "genus_pair_positive_fraction": 0.6261682242990654,
+                  "non_tie_mass": 0.8015583283474716,
+                  "robust": true
+                }
+              }
+            },
+            "strict_0.1": {
+              "mode": "strict",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 0,
+                "genera": 0,
+                "genus_pairs": 0,
+                "species_pairs": 0,
+                "units": 0,
+                "species": 0
+              },
+              "retained_weight": 0.0,
+              "stops": {
+                "train_support": 378
+              },
+              "scored": false,
+              "fit_equation_checks": 0
+            },
+            "strict_1.0": {
+              "mode": "strict",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 0,
+                "genera": 0,
+                "genus_pairs": 0,
+                "species_pairs": 0,
+                "units": 0,
+                "species": 0
+              },
+              "retained_weight": 0.0,
+              "stops": {
+                "train_support": 378
+              },
+              "scored": false,
+              "fit_equation_checks": 0
+            }
+          }
+        }
+      }
+    },
+    "P1": {
+      "audit": {
+        "g1_rank": 0.7658371577336399,
+        "comparisons": 2623,
+        "endpoint_rows": 896,
+        "intergenus_mass": 0.9858453835726773,
+        "checks": 132
+      },
+      "arms": {
+        "morph": {
+          "support": {
+            "rows": 896,
+            "genera": 21,
+            "genus_pairs": 160,
+            "species_pairs": 177,
+            "units": 12,
+            "species": 22
+          },
+          "coverage_original_weight": 1.0,
+          "scored": true,
+          "fits": {
+            "genus_0.1": {
+              "mode": "genus",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 160,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.4168441222299931,
+                  "relative_improvement": 0.14776047788757993,
+                  "improvement": 0.07227203750497707,
+                  "direction_given_non_tie": 0.7623983306782445,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                }
+              }
+            },
+            "genus_1.0": {
+              "mode": "genus",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 160,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.38963867352474923,
+                  "relative_improvement": 0.2033821296440569,
+                  "improvement": 0.09947748621022096,
+                  "direction_given_non_tie": 0.7856272401567248,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                }
+              }
+            },
+            "strict_0.1": {
+              "mode": "strict",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 799,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.41676789318212054,
+                  "relative_improvement": 0.14791632848943673,
+                  "improvement": 0.07234826655284965,
+                  "direction_given_non_tie": 0.7623983306782445,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false,
+                  "positive_gate": false
+                }
+              }
+            },
+            "strict_1.0": {
+              "mode": "strict",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 799,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.3896135117896699,
+                  "relative_improvement": 0.20343357291490072,
+                  "improvement": 0.09950264794530028,
+                  "direction_given_non_tie": 0.7856272401567248,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                }
+              }
+            }
+          }
+        },
+        "dietmatched": {
+          "support": {
+            "rows": 896,
+            "genera": 21,
+            "genus_pairs": 160,
+            "species_pairs": 177,
+            "units": 12,
+            "species": 22
+          },
+          "coverage_original_weight": 1.0,
+          "scored": true,
+          "fits": {
+            "genus_0.1": {
+              "mode": "genus",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 480,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.4168441222299931,
+                  "relative_improvement": 0.14776047788757993,
+                  "improvement": 0.07227203750497707,
+                  "direction_given_non_tie": 0.7623983306782445,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "diet": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.44826244916860875,
+                  "relative_improvement": 0.08352557925810142,
+                  "improvement": 0.040853710566361445,
+                  "direction_given_non_tie": 0.6982357740922146,
+                  "genus_pair_positive_fraction": 0.325,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.4319967428719119,
+                  "relative_improvement": 0.11678088267214211,
+                  "improvement": 0.05711941686305827,
+                  "direction_given_non_tie": 0.7665848839966956,
+                  "genus_pair_positive_fraction": 0.425,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "incremental": {
+                  "improvement": 0.016265706296696852,
+                  "relative_improvement": 0.036286122843581514,
+                  "genus_pair_positive_fraction": 0.54375,
+                  "minimum_supported_deletion": -0.006066383527667595,
+                  "robust": false
+                }
+              }
+            },
+            "genus_1.0": {
+              "mode": "genus",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 480,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.38963867352474923,
+                  "relative_improvement": 0.2033821296440569,
+                  "improvement": 0.09947748621022096,
+                  "direction_given_non_tie": 0.7856272401567248,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "diet": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.42707100177654356,
+                  "relative_improvement": 0.1268515805980446,
+                  "improvement": 0.06204515795842663,
+                  "direction_given_non_tie": 0.7106655720766377,
+                  "genus_pair_positive_fraction": 0.33125,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.39344836693676133,
+                  "relative_improvement": 0.19559319579636641,
+                  "improvement": 0.09566779279820886,
+                  "direction_given_non_tie": 0.7918533997747501,
+                  "genus_pair_positive_fraction": 0.43125,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "incremental": {
+                  "improvement": 0.03362263483978222,
+                  "relative_improvement": 0.07872844257727102,
+                  "genus_pair_positive_fraction": 0.5375,
+                  "minimum_supported_deletion": 0.017045297494053212,
+                  "robust": false
+                }
+              }
+            },
+            "strict_0.1": {
+              "mode": "strict",
+              "lambda_": 0.1,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 2397,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.41676789318212054,
+                  "relative_improvement": 0.14791632848943673,
+                  "improvement": 0.07234826655284965,
+                  "direction_given_non_tie": 0.7623983306782445,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "diet": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.4481953452870764,
+                  "relative_improvement": 0.08366277341984966,
+                  "improvement": 0.040920814447893805,
+                  "direction_given_non_tie": 0.6982357740922146,
+                  "genus_pair_positive_fraction": 0.325,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "combined": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.4320165972086815,
+                  "relative_improvement": 0.11674029039896848,
+                  "improvement": 0.05709956252628867,
+                  "direction_given_non_tie": 0.7665848839966956,
+                  "genus_pair_positive_fraction": 0.425,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false,
+                  "positive_gate": false
+                },
+                "incremental": {
+                  "improvement": 0.016178748078394863,
+                  "relative_improvement": 0.03609753704164891,
+                  "genus_pair_positive_fraction": 0.54375,
+                  "minimum_supported_deletion": -0.0061642057723887795,
+                  "robust": false,
+                  "positive_gate": false
+                }
+              }
+            },
+            "strict_1.0": {
+              "mode": "strict",
+              "lambda_": 1.0,
+              "support": {
+                "rows": 896,
+                "genera": 21,
+                "genus_pairs": 160,
+                "species_pairs": 177,
+                "units": 12,
+                "species": 22
+              },
+              "retained_weight": 1.0,
+              "stops": {},
+              "scored": true,
+              "fit_equation_checks": 2397,
+              "models": {
+                "morph": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.3896135117896699,
+                  "relative_improvement": 0.20343357291490072,
+                  "improvement": 0.09950264794530028,
+                  "direction_given_non_tie": 0.7856272401567248,
+                  "genus_pair_positive_fraction": 0.41875,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "diet": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.42704676933454977,
+                  "relative_improvement": 0.12690112392535344,
+                  "improvement": 0.06206939040042042,
+                  "direction_given_non_tie": 0.7138997331006633,
+                  "genus_pair_positive_fraction": 0.33125,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "combined": {
+                  "baseline_mse": 0.4891161597349702,
+                  "mse": 0.39341766947557477,
+                  "relative_improvement": 0.19565595688200135,
+                  "improvement": 0.09569849025939542,
+                  "direction_given_non_tie": 0.7932481043590849,
+                  "genus_pair_positive_fraction": 0.43125,
+                  "non_tie_mass": 0.5028239403273052,
+                  "robust": false
+                },
+                "incremental": {
+                  "improvement": 0.03362909985897497,
+                  "relative_improvement": 0.07874804886447889,
+                  "genus_pair_positive_fraction": 0.54375,
+                  "minimum_supported_deletion": 0.017051686214133943,
+                  "robust": false
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
