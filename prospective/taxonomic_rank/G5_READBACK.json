@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "checks": 196286,
+  "max_error": 8.881784197001252e-16,
+  "prediction_rows_checked": 8024,
+  "scored_fits_checked": 10,
+  "scope": "independent scalar proper-score and weighting readback, original G4 input match, no model refit"
+}
