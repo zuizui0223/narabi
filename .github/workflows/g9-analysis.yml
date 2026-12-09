@@ -1,0 +1,29 @@
+name: G9 metric versus relative canopy conditional transfer
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['prospective/avian_external_transfer/g9.py','.github/workflows/g9-analysis.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy pandas
+      - name: Retrieve exact earlier event archive and execute new estimand
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16286967627/zip > intake/g9-source.zip
+          python prospective/avian_external_transfer/g9.py intake/g9-source.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g9-results
+          path: results/g9/
