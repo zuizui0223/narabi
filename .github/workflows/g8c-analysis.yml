@@ -1,0 +1,27 @@
+name: G8C metric feeding height rank across forest types
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['prospective/avian_external_transfer/g8c.py','.github/workflows/g8c-analysis.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy pdfplumber
+      - name: Verify original source and run frozen metric test
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16293200165/zip > intake/g8c.zip
+          python prospective/avian_external_transfer/g8c.py intake/g8c.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g8c-results
+          path: results/g8c/
