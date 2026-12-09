@@ -1,0 +1,20 @@
+name: G8A recover published Australian supplement
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['prospective/avian_external_transfer/g8a_intake.py','.github/workflows/g8a-intake.yml']
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4
+      - run: python prospective/avian_external_transfer/g8a_intake.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g8a-australia-supplement
+          path: intake/g8a/
