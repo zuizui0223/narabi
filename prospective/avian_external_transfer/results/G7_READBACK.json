@@ -1,0 +1,689 @@
+{
+  "status": "verified",
+  "checks": 239732,
+  "max_error": 8.881784197001252e-16,
+  "rows": 4456,
+  "arms": 20,
+  "diagnostics": {
+    "P1/genus_0.1": {
+      "observed_q": 0.5028239403273052,
+      "Bd_log": 0.9691650195614461,
+      "L_equal_log": 1.001331399986921,
+      "Bqd_mid_log": 0.9569763983422341,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0728650530953707,
+          "brier": 0.6658162547504675
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.6967315320241533,
+          "log": 1.0086586980084642,
+          "brier": 0.6265467017003814
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5079630091040778,
+          "log": 0.9269456839009113,
+          "brier": 0.5726970922928374
+        },
+        "oracle_observed_mean": {
+          "q": 0.5028239403273052,
+          "log": 0.9268928552804703,
+          "brier": 0.5728581332423203
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.0715336531084498,
+          "positive_fraction": 0.51875
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": null
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "P1/genus_1.0": {
+      "observed_q": 0.5028239403273052,
+      "Bd_log": 1.0174216015927877,
+      "L_equal_log": 1.0919535153281654,
+      "Bqd_mid_log": 0.9955074809815931,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.1211216351267121,
+          "brier": 0.6751989014366194
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7287165149630506,
+          "log": 1.089758525731297,
+          "brier": 0.6582652829823687
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5045348413999983,
+          "log": 0.9751552920486714,
+          "brier": 0.5927588058864367
+        },
+        "oracle_observed_mean": {
+          "q": 0.5028239403273052,
+          "log": 0.9751494373118117,
+          "brier": 0.592847868495581
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.02916811979854669,
+          "positive_fraction": 0.51875
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": null
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "P1/strict_0.1": {
+      "observed_q": 0.5028239403273052,
+      "Bd_log": 0.9691254225243657,
+      "L_equal_log": 1.0010063172560093,
+      "Bqd_mid_log": 0.9569733945566563,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0728102964013988,
+          "brier": 0.6658286822394898
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.6965720508929998,
+          "log": 1.0084576669190133,
+          "brier": 0.6264576304937866
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5078045745372843,
+          "log": 0.9268877197878933,
+          "brier": 0.5726905332617367
+        },
+        "oracle_observed_mean": {
+          "q": 0.5028239403273052,
+          "log": 0.9268380985864983,
+          "brier": 0.5728476253597541
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.07180397914538951,
+          "positive_fraction": 0.51875
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": null
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "P1/strict_1.0": {
+      "observed_q": 0.5028239403273052,
+      "Bd_log": 1.01743006377121,
+      "L_equal_log": 1.091854110019121,
+      "Bqd_mid_log": 0.9955697116670608,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.1211149376482432,
+          "brier": 0.6751981629673242
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7286797534136945,
+          "log": 1.0897098272185106,
+          "brier": 0.658241060688691
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.504478441867363,
+          "log": 0.9751482149250889,
+          "brier": 0.592759673801047
+        },
+        "oracle_observed_mean": {
+          "q": 0.5028239403273052,
+          "log": 0.9751427398333428,
+          "brier": 0.5928459395371053
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.02926082762912196,
+          "positive_fraction": 0.51875
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": null
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_year_extremes/0.1": {
+      "observed_q": 0.7731674229975678,
+      "Bd_log": 1.1998996050176636,
+      "L_equal_log": 1.038529028294125,
+      "Bqd_mid_log": 1.0745598190888972,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0500217653216746,
+          "brier": 0.6368778525508173
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7448952807094454,
+          "log": 1.051161368250851,
+          "brier": 0.6371977364185799
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.6187586489315227,
+          "log": 1.1034739276913044,
+          "brier": 0.6684700966389455
+        },
+        "oracle_observed_mean": {
+          "q": 0.7731674229975678,
+          "log": 1.0490035513983962,
+          "brier": 0.6370500241426098
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.011492737027549715,
+          "positive_fraction": 0.2127659574468085
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.9287804675369107
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_year_extremes/1.0": {
+      "observed_q": 0.7731674229975678,
+      "Bd_log": 1.200840748546239,
+      "L_equal_log": 1.046539666758937,
+      "Bqd_mid_log": 1.1342769735449876,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0509629088502501,
+          "brier": 0.6346519532360376
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7443302512731546,
+          "log": 1.0521873550605896,
+          "brier": 0.6354653290419852
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5572580125005059,
+          "log": 1.151431762522333,
+          "brier": 0.7069238998750702
+        },
+        "oracle_observed_mean": {
+          "q": 0.7731674229975678,
+          "log": 1.0499446949269715,
+          "brier": 0.6338549387388157
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.004423242091313013,
+          "positive_fraction": 0.2127659574468085
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.9713336935809023
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_year_half/0.1": {
+      "observed_q": 0.7780472501494263,
+      "Bd_log": 1.1994163561726279,
+      "L_equal_log": 1.0360851419648736,
+      "Bqd_mid_log": 1.0724975189334771,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0429636266708784,
+          "brier": 0.6316138933133381
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7447744570907328,
+          "log": 1.044358506699396,
+          "brier": 0.632154592420561
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.6189634959384854,
+          "log": 1.0993775626730777,
+          "brier": 0.6662069181120899
+        },
+        "oracle_observed_mean": {
+          "q": 0.7780472501494263,
+          "log": 1.0413563615040011,
+          "brier": 0.6314431449472684
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.006878484706004979,
+          "positive_fraction": 0.20967741935483872
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.9578862819371714
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_year_half/1.0": {
+      "observed_q": 0.7780472501494263,
+      "Bd_log": 1.204354459595002,
+      "L_equal_log": 1.0451232794264746,
+      "Bqd_mid_log": 1.13833442819401,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0479017300932527,
+          "brier": 0.6324545589265829
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.744352705419775,
+          "log": 1.0493708615524548,
+          "brier": 0.6334220446505708
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5575230515426376,
+          "log": 1.1524742060615614,
+          "brier": 0.7077393618795941
+        },
+        "oracle_observed_mean": {
+          "q": 0.7780472501494263,
+          "log": 1.0462944649263752,
+          "brier": 0.6312379554318902
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.0027784506667780707,
+          "positive_fraction": 0.20967741935483872
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.9825508379462025
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_extremes/0.1": {
+      "observed_q": 0.6848348969541197,
+      "Bd_log": 1.1317706978055828,
+      "L_equal_log": 1.0677410937041025,
+      "Bqd_mid_log": 1.0721595569269995,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0782481234156913,
+          "brier": 0.6614814809235374
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7438107412996782,
+          "log": 1.0748097902243612,
+          "brier": 0.659106469286167
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.6168400520782326,
+          "log": 1.0761297226757125,
+          "brier": 0.6567191986583545
+        },
+        "oracle_observed_mean": {
+          "q": 0.6848348969541197,
+          "log": 1.066087245189149,
+          "brier": 0.6516650144993713
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.010507029711588435,
+          "positive_fraction": 0.3375
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.835903565873432
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_extremes/1.0": {
+      "observed_q": 0.6848348969541197,
+      "Bd_log": 1.1394454378831913,
+      "L_equal_log": 1.0784228879814577,
+      "Bqd_mid_log": 1.1000808717308646,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0859228634932998,
+          "brier": 0.6573369525086589
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7431712720827155,
+          "log": 1.082287852474975,
+          "brier": 0.6554128603259062
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5530872173642869,
+          "log": 1.110008518372286,
+          "brier": 0.6790812192447081
+        },
+        "oracle_observed_mean": {
+          "q": 0.6848348969541197,
+          "log": 1.0737619852667577,
+          "brier": 0.6510515653346681
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.007499975511841769,
+          "positive_fraction": 0.3375
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.8770950161224081
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_half/0.1": {
+      "observed_q": 0.7378115391959688,
+      "Bd_log": 1.1639597882866983,
+      "L_equal_log": 1.045679489793234,
+      "Bqd_mid_log": 1.0782231416784844,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0510710110574306,
+          "brier": 0.6387632581981233
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.743843851400878,
+          "log": 1.0504777902765365,
+          "brier": 0.6381281080328548
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.6149056428692926,
+          "log": 1.084034752955175,
+          "brier": 0.6582558219573336
+        },
+        "oracle_observed_mean": {
+          "q": 0.7378115391959688,
+          "log": 1.0503827864733009,
+          "brier": 0.6379004643319517
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.005391521264196767,
+          "positive_fraction": 0.3958333333333333
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.9544174191909524
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "Ecuador_site_half/1.0": {
+      "observed_q": 0.7378115391959688,
+      "Bd_log": 1.1725800252124043,
+      "L_equal_log": 1.0559417355790992,
+      "Bqd_mid_log": 1.1229449261231832,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0596912479831366,
+          "brier": 0.6398179218941039
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7432268875125939,
+          "log": 1.0590795079396778,
+          "brier": 0.6396550205127534
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5531331964061825,
+          "log": 1.1317607445096787,
+          "brier": 0.6944684340372604
+        },
+        "oracle_observed_mean": {
+          "q": 0.7378115391959688,
+          "log": 1.0590030233990066,
+          "brier": 0.6397042141639744
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.0037495124040373014,
+          "positive_fraction": 0.3958333333333333
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.967853503203576
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_all_site_extremes/0.1": {
+      "observed_q": 0.8191312386285212,
+      "Bd_log": 1.1685383102241473,
+      "L_equal_log": 0.9639131063440739,
+      "Bqd_mid_log": 1.0744017812353779,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 0.9669353589318334,
+          "brier": 0.5773867452860125
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7346299117274878,
+          "log": 0.974511989583188,
+          "brier": 0.5826193614799624
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5695291571890281,
+          "log": 1.0955314553809556,
+          "brier": 0.6744971228422685
+        },
+        "oracle_observed_mean": {
+          "q": 0.8191312386285212,
+          "log": 0.9546637709737468,
+          "brier": 0.5682020291852031
+        },
+        "L_equal_vs_Qmax": {
+          "gain": 0.0030222525877597038,
+          "positive_fraction": 0.25
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 0.9852303013976189
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_all_site_extremes/1.0": {
+      "observed_q": 0.8191312386285212,
+      "Bd_log": 1.2188500074122273,
+      "L_equal_log": 1.0202112658008298,
+      "Bqd_mid_log": 1.185158054450157,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.017247056119913,
+          "brier": 0.6117214043133264
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7372996443430295,
+          "log": 1.023681091540138,
+          "brier": 0.615887849707212
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5257951473780865,
+          "log": 1.1937895152193163,
+          "brier": 0.7416355746018642
+        },
+        "oracle_observed_mean": {
+          "q": 0.8191312386285212,
+          "log": 1.0049754681618264,
+          "brier": 0.6033979194358473
+        },
+        "L_equal_vs_Qmax": {
+          "gain": -0.0029642096809169697,
+          "positive_fraction": 0.3125
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 1.0149226160862204
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_all_site_half/0.1": {
+      "observed_q": 0.8173966781049657,
+      "Bd_log": 1.1636083644171498,
+      "L_equal_log": 0.9664404746466672,
+      "Bqd_mid_log": 1.0838188437089373,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 0.9642556158673071,
+          "brier": 0.573110399949199
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7354720776799087,
+          "log": 0.9713004224392205,
+          "brier": 0.5781447150555711
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5727360618250089,
+          "log": 1.088171087954023,
+          "brier": 0.6680920740390642
+        },
+        "oracle_observed_mean": {
+          "q": 0.8173966781049657,
+          "log": 0.9526519686670875,
+          "brier": 0.5637993740785302
+        },
+        "L_equal_vs_Qmax": {
+          "gain": -0.0021848587793600618,
+          "positive_fraction": 0.3181818181818182
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 1.0110812099368887
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_all_site_half/1.0": {
+      "observed_q": 0.8173966781049657,
+      "Bd_log": 1.2160655839240961,
+      "L_equal_log": 1.0220301815025141,
+      "Bqd_mid_log": 1.1889235547840147,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0167128353742536,
+          "brier": 0.6108629273864407
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7376284262109157,
+          "log": 1.0228592281623685,
+          "brier": 0.6148880692020112
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5270103372262819,
+          "log": 1.190074082578349,
+          "brier": 0.7389398619411676
+        },
+        "oracle_observed_mean": {
+          "q": 0.8173966781049657,
+          "log": 1.005109188174034,
+          "brier": 0.6027904745065356
+        },
+        "L_equal_vs_Qmax": {
+          "gain": -0.005317346128260553,
+          "positive_fraction": 0.3181818181818182
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 1.0274039997953954
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_focal_site_extremes/0.1": {
+      "observed_q": 0.8986356839617708,
+      "Bd_log": 1.2946350023874542,
+      "L_equal_log": 1.0059797811518107,
+      "Bqd_mid_log": 1.1590099699443261,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0019450430092727,
+          "brier": 0.6042828695814191
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7489850848235193,
+          "log": 1.0058231732219078,
+          "brier": 0.6065217383645862
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.6005449426025828,
+          "log": 1.1572225149600865,
+          "brier": 0.7083227053778383
+        },
+        "oracle_observed_mean": {
+          "q": 0.8986356839617708,
+          "log": 0.9340451964681665,
+          "brier": 0.5710421732071732
+        },
+        "L_equal_vs_Qmax": {
+          "gain": -0.004034738142538041,
+          "positive_fraction": 0.16666666666666666
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 1.0139777071250144
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_focal_site_extremes/1.0": {
+      "observed_q": 0.8986356839617708,
+      "Bd_log": 1.3078450217642448,
+      "L_equal_log": 1.0254549052400366,
+      "Bqd_mid_log": 1.2570425675332135,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0151550623860632,
+          "brier": 0.6145424479740463
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7412523935817045,
+          "log": 1.025283667566255,
+          "brier": 0.6203182048449217
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5369097108925974,
+          "log": 1.2561027509861735,
+          "brier": 0.7801300723244783
+        },
+        "oracle_observed_mean": {
+          "q": 0.8986356839617708,
+          "log": 0.9472552158449571,
+          "brier": 0.5826635376489839
+        },
+        "L_equal_vs_Qmax": {
+          "gain": -0.010299842853973373,
+          "positive_fraction": 0.16666666666666666
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 1.0364738078681672
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_focal_site_half/0.1": {
+      "observed_q": 0.8392240602701313,
+      "Bd_log": 1.2796408556680117,
+      "L_equal_log": 1.055856881111517,
+      "Bqd_mid_log": 1.1694266990006836,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0527943974745402,
+          "brier": 0.6393893692987264
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.7498183686548154,
+          "log": 1.0547085543133157,
+          "brier": 0.6403972944792713
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.6148028058801014,
+          "log": 1.1519334402065178,
+          "brier": 0.7020328636816836
+        },
+        "oracle_observed_mean": {
+          "q": 0.8392240602701313,
+          "log": 1.0312638878153935,
+          "brier": 0.6298655157434958
+        },
+        "L_equal_vs_Qmax": {
+          "gain": -0.0030624836369767426,
+          "positive_fraction": 0.25
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 1.0136849997549922
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    },
+    "USA_focal_site_half/1.0": {
+      "observed_q": 0.8392240602701313,
+      "Bd_log": 1.2756422094604076,
+      "L_equal_log": 1.0558608888788616,
+      "Bqd_mid_log": 1.2319351437073642,
+      "constant_models": {
+        "Qmax": {
+          "q": 0.75390625,
+          "log": 1.0487957512669361,
+          "brier": 0.6364292401688034
+        },
+        "mean_L_equal_prediction": {
+          "q": 0.74220415030218,
+          "log": 1.0544553908480947,
+          "brier": 0.6395647016046699
+        },
+        "mean_Bqd_mid_prediction": {
+          "q": 0.5422225626275574,
+          "log": 1.2256079537630096,
+          "brier": 0.7566991431920094
+        },
+        "oracle_observed_mean": {
+          "q": 0.8392240602701313,
+          "log": 1.0272652416077892,
+          "brier": 0.6259956568361474
+        },
+        "L_equal_vs_Qmax": {
+          "gain": -0.007065137611925558,
+          "positive_fraction": 0.25
+        },
+        "Qmax_fraction_of_L_equal_gain_vs_Bd": 1.032146215125248
+      },
+      "scope": "Post-outcome descriptive only; Qmax fixed mathematically; averaged predictions transductive across held folds, oracle mean uses labels. Not a new prospective gate."
+    }
+  }
+}
