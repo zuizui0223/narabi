@@ -3,7 +3,7 @@ import collections as C, csv, functools, hashlib, importlib.util, io, itertools 
 import numpy as np
 import openpyxl, requests
 from scipy.stats import hypergeom
-ROOT=P(__file__).resolve().parents[2]
+ROOT=P.Path(__file__).resolve().parents[2]
 OUT=ROOT/"results/g1"; OUT.mkdir(parents=True,exist_ok=True)
 N=4999
 receipts={}
