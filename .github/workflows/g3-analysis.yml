@@ -1,0 +1,27 @@
+name: G3 congeneric trait-distance transfer
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g3-analysis.yml','prospective/taxonomic_rank/g3.cjs']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recheck original M2 trait table without refitting M2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16252258446/zip > intake/m2.zip
+          pip install openpyxl
+          python prospective/taxonomic_rank/g3_moth_readback.py
+      - run: node prospective/taxonomic_rank/g3.cjs prospective/taxonomic_rank/G1_RESULT.json prospective/taxonomic_rank/G3_TRAIT_INPUT.json results/g3/G3_RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g3-results
+          path: results/g3/
