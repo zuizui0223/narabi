@@ -1,0 +1,23 @@
+name: G7 bounded allocation and extra curvature
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['.github/workflows/g7-analysis.yml','prospective/avian_external_transfer/g7.py']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy scipy openpyxl requests
+      - run: python prospective/avian_external_transfer/g7.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g7-results
+          path: results/g7/
