@@ -1,0 +1,1777 @@
+{
+  "protocol": "G9",
+  "source_sha256": "958835dfcab3f4156a31ba65a4451e8eace95833fa841c843268ca01e73ae89b",
+  "source_audit": {
+    "raw_rows": 2118,
+    "valid_first": 1618,
+    "ambiguous_ids": 2,
+    "above_canopy": 159,
+    "usa_explicit_country_location_conflict": 4,
+    "countries": {
+      "Australia": 97,
+      "Costa Rica": 51,
+      "Ecuador": 620,
+      "Mexico": 1,
+      "Puerto Rico": 12,
+      "South Africa": 27,
+      "USA": 810
+    }
+  },
+  "arms": {
+    "USA_primary": {
+      "source_events": 765,
+      "cut": 5,
+      "support": {
+        "events": 345,
+        "sites": 10,
+        "species": 19,
+        "cells": 36
+      },
+      "gate": true,
+      "folds": [
+        {
+          "site": "Cornell Lab of Ornithology, Ithaca, New York",
+          "train_events": 648,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 13,
+          "target_species": 2,
+          "beta": 1.0,
+          "train_best_mse": 15.210567151059161
+        },
+        {
+          "site": "Eldorado Springs, Boulder, Colorado",
+          "train_events": 666,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.668136750112106
+        },
+        {
+          "site": "Ellis Hollow Road, Ithaca, New York",
+          "train_events": 508,
+          "train_species": 38,
+          "train_sites": 64,
+          "target_events": 138,
+          "target_species": 11,
+          "beta": 0.9,
+          "train_best_mse": 13.580084379332714
+        },
+        {
+          "site": "Forest Park",
+          "train_events": 579,
+          "train_species": 34,
+          "train_sites": 59,
+          "target_events": 28,
+          "target_species": 4,
+          "beta": 1.1500000000000001,
+          "train_best_mse": 11.15173800131237
+        },
+        {
+          "site": "Joseph, Oregon",
+          "train_events": 669,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 5,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.555920768275147
+        },
+        {
+          "site": "Moose River Plains, New York",
+          "train_events": 631,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 23,
+          "target_species": 3,
+          "beta": 1.0,
+          "train_best_mse": 14.67968306511141
+        },
+        {
+          "site": "Ringwood Road, Ithaca, New York",
+          "train_events": 530,
+          "train_species": 38,
+          "train_sites": 63,
+          "target_events": 105,
+          "target_species": 10,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 15.365412151939175
+        },
+        {
+          "site": "Santa Fe Ski Basin, New Mexico",
+          "train_events": 665,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 8,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.443869938108584
+        },
+        {
+          "site": "Shindagin Hollow State Forest",
+          "train_events": 652,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 13,
+          "target_species": 2,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.660782513210501
+        },
+        {
+          "site": "Uinta-Wasatch-Cache National Forest, Wyoming",
+          "train_events": 669,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 5,
+          "target_species": 1,
+          "beta": 1.0,
+          "train_best_mse": 14.487766086133712
+        }
+      ],
+      "scored": true,
+      "fit_equation_checks": 14450,
+      "max_fit_residual": 5.062616992290714e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 5,
+        "pair_comparisons": 27,
+        "distinct_pairs": 25
+      },
+      "scores": {
+        "C0": {
+          "mse": 55.18332718038889,
+          "mae": 5.91540883172347,
+          "relative_mse": 552.6251528361768,
+          "bias": -0.5330339500827914
+        },
+        "C1": {
+          "mse": 22.603989789719044,
+          "mae": 3.6642705289198734,
+          "relative_mse": 0.183866528053075,
+          "bias": -0.7265857548497633
+        },
+        "A": {
+          "mse": 35.80556679725785,
+          "mae": 4.637208328273128,
+          "relative_mse": 82.6809540056205,
+          "bias": 0.01958638177808587
+        },
+        "R": {
+          "mse": 22.208885136038212,
+          "mae": 3.3604034876745246,
+          "relative_mse": 0.18877817993937662,
+          "bias": 0.35412757337236866
+        },
+        "T": {
+          "mse": 34.76909394010315,
+          "mae": 4.257154270200854,
+          "relative_mse": 4.2222011819596705,
+          "bias": -0.35010504585456675
+        },
+        "B": {
+          "mse": 23.61292647399869,
+          "mae": 3.433495759176052,
+          "relative_mse": 0.18571490103813476,
+          "bias": 0.40869869312990054
+        }
+      },
+      "comparisons": {
+        "R_vs_A": {
+          "gain": 13.596681661219643,
+          "relative_gain": 0.37973652918855444,
+          "site_wins": 9,
+          "site_fraction": 0.9,
+          "minimum_site_deletion": 10.139168303318737,
+          "minimum_species_deletion": 11.515774016241997,
+          "positive_gate": true
+        },
+        "B_vs_A": {
+          "gain": 12.192640323259166,
+          "relative_gain": 0.34052359490069384,
+          "site_wins": 8,
+          "site_fraction": 0.8,
+          "minimum_site_deletion": 8.892092467282993,
+          "minimum_species_deletion": 10.161735226902268,
+          "positive_gate": true
+        },
+        "B_vs_R": {
+          "gain": -1.4040413379604786,
+          "relative_gain": -0.06321980276633292,
+          "site_wins": 1,
+          "site_fraction": 0.1,
+          "minimum_site_deletion": -1.6157916084015644,
+          "minimum_species_deletion": -2.0151601953906657,
+          "positive_gate": false
+        },
+        "R_vs_T": {
+          "gain": 12.560208804064937,
+          "relative_gain": 0.3612463651109936,
+          "site_wins": 8,
+          "site_fraction": 0.8,
+          "minimum_site_deletion": 9.616382325158705,
+          "minimum_species_deletion": 10.45093218266623,
+          "positive_gate": true
+        },
+        "A_vs_C0": {
+          "gain": 19.377760383131044,
+          "relative_gain": 0.3511524471836764,
+          "site_wins": 9,
+          "site_fraction": 0.9,
+          "minimum_site_deletion": 14.666114872911606,
+          "minimum_species_deletion": 13.711630821017984,
+          "positive_gate": true
+        },
+        "R_vs_C1": {
+          "gain": 0.39510465368083025,
+          "relative_gain": 0.017479420994099697,
+          "site_wins": 6,
+          "site_fraction": 0.6,
+          "minimum_site_deletion": -1.1654170873123317,
+          "minimum_species_deletion": -1.9459682297622383,
+          "positive_gate": false
+        }
+      },
+      "relative_refit": {
+        "A": {
+          "mse": 5.410758471352621,
+          "mae": 0.7382282004069669
+        },
+        "R": {
+          "mse": 0.18283609004612889,
+          "mae": 0.2807745822540011
+        }
+      },
+      "pair_forecast": {
+        "support": {
+          "sites": 6,
+          "pairs": 111,
+          "distinct_pairs": 85,
+          "species": 17
+        },
+        "scored": true,
+        "observed_metric_relative_rank": 0.5799663299663299,
+        "models": {
+          "C0": {
+            "rank": 0.5,
+            "gap_mae": 4.710522646157476,
+            "signed_gap_mae": 4.710522646157478
+          },
+          "C1": {
+            "rank": 0.9005050505050506,
+            "gap_mae": 2.806363488242338,
+            "signed_gap_mae": 2.921476727408932
+          },
+          "A": {
+            "rank": 0.8691919191919192,
+            "gap_mae": 1.6012970352220908,
+            "signed_gap_mae": 1.899743263676033
+          },
+          "R": {
+            "rank": 0.8707070707070708,
+            "gap_mae": 2.2984800358443467,
+            "signed_gap_mae": 2.656270212918293
+          },
+          "T": {
+            "rank": 0.8604377104377104,
+            "gap_mae": 1.8848525201406245,
+            "signed_gap_mae": 2.199018580770891
+          },
+          "B": {
+            "rank": 0.8707070707070708,
+            "gap_mae": 2.2862844152538417,
+            "signed_gap_mae": 2.6621264354537595
+          }
+        }
+      }
+    },
+    "USA_min3": {
+      "source_events": 765,
+      "cut": 3,
+      "support": {
+        "events": 425,
+        "sites": 21,
+        "species": 24,
+        "cells": 59
+      },
+      "gate": true,
+      "folds": [
+        {
+          "site": "Annville, Kentucky",
+          "train_events": 650,
+          "train_species": 39,
+          "train_sites": 64,
+          "target_events": 8,
+          "target_species": 2,
+          "beta": 1.0,
+          "train_best_mse": 14.752485909189348
+        },
+        {
+          "site": "Boulder",
+          "train_events": 665,
+          "train_species": 39,
+          "train_sites": 63,
+          "target_events": 4,
+          "target_species": 1,
+          "beta": 1.0,
+          "train_best_mse": 14.37742580774789
+        },
+        {
+          "site": "Cornell Lab of Ornithology, Ithaca, New York",
+          "train_events": 648,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 17,
+          "target_species": 3,
+          "beta": 1.0,
+          "train_best_mse": 15.210567151059161
+        },
+        {
+          "site": "Durland Preserve, New York",
+          "train_events": 666,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 3,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.640378052703113
+        },
+        {
+          "site": "Eldorado Springs, Boulder, Colorado",
+          "train_events": 666,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.668136750112106
+        },
+        {
+          "site": "Ellis Hollow Road, Ithaca, New York",
+          "train_events": 508,
+          "train_species": 38,
+          "train_sites": 64,
+          "target_events": 138,
+          "target_species": 11,
+          "beta": 0.9,
+          "train_best_mse": 13.580084379332714
+        },
+        {
+          "site": "Forest Park",
+          "train_events": 579,
+          "train_species": 34,
+          "train_sites": 59,
+          "target_events": 39,
+          "target_species": 7,
+          "beta": 1.1500000000000001,
+          "train_best_mse": 11.15173800131237
+        },
+        {
+          "site": "Joseph, Oregon",
+          "train_events": 669,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 5,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.555920768275147
+        },
+        {
+          "site": "Joshua Tree National Park",
+          "train_events": 668,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 3,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.713094943487139
+        },
+        {
+          "site": "Miller Canyon",
+          "train_events": 669,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 4,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.570448452783358
+        },
+        {
+          "site": "Molino Basin, Mount Lemmon, Arizona",
+          "train_events": 663,
+          "train_species": 39,
+          "train_sites": 63,
+          "target_events": 6,
+          "target_species": 2,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.804243404199982
+        },
+        {
+          "site": "Moose River Plains, New York",
+          "train_events": 631,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 33,
+          "target_species": 6,
+          "beta": 1.0,
+          "train_best_mse": 14.67968306511141
+        },
+        {
+          "site": "Moscow, Idaho",
+          "train_events": 670,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 3,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.610529111820952
+        },
+        {
+          "site": "Paseo del Antilope",
+          "train_events": 671,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 3,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.543654543567882
+        },
+        {
+          "site": "Paseo del Antilope, Santa Fe, New Mexico",
+          "train_events": 671,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 3,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.563528515604728
+        },
+        {
+          "site": "Ringwood Road, Ithaca, New York",
+          "train_events": 530,
+          "train_species": 38,
+          "train_sites": 63,
+          "target_events": 115,
+          "target_species": 13,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 15.365412151939175
+        },
+        {
+          "site": "Roy Park Preserve, Ithaca, New York",
+          "train_events": 658,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 4,
+          "target_species": 1,
+          "beta": 1.0,
+          "train_best_mse": 14.48480300428011
+        },
+        {
+          "site": "Santa Fe Ski Basin, New Mexico",
+          "train_events": 665,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 8,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.443869938108584
+        },
+        {
+          "site": "Shindagin Hollow State Forest",
+          "train_events": 652,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 13,
+          "target_species": 2,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 14.660782513210501
+        },
+        {
+          "site": "Tanner's Flats, Snowbird, Utah",
+          "train_events": 653,
+          "train_species": 38,
+          "train_sites": 64,
+          "target_events": 4,
+          "target_species": 1,
+          "beta": 1.0,
+          "train_best_mse": 15.105097237935052
+        },
+        {
+          "site": "Uinta-Wasatch-Cache National Forest, Wyoming",
+          "train_events": 669,
+          "train_species": 40,
+          "train_sites": 64,
+          "target_events": 5,
+          "target_species": 1,
+          "beta": 1.0,
+          "train_best_mse": 14.487766086133712
+        }
+      ],
+      "scored": true,
+      "fit_equation_checks": 30567,
+      "max_fit_residual": 5.062616992290714e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 8,
+        "pair_comparisons": 50,
+        "distinct_pairs": 46
+      },
+      "scores": {
+        "C0": {
+          "mse": 38.21631231541747,
+          "mae": 5.145155321700127,
+          "relative_mse": 320.42331903681605,
+          "bias": 1.7966505579719694
+        },
+        "C1": {
+          "mse": 16.938687861935904,
+          "mae": 2.8685059840394955,
+          "relative_mse": 6.349687405315194,
+          "bias": -0.1935665220995199
+        },
+        "A": {
+          "mse": 24.932992234525074,
+          "mae": 3.6658312151909995,
+          "relative_mse": 52.333045164722094,
+          "bias": 0.43171828916830757
+        },
+        "R": {
+          "mse": 16.752278421344805,
+          "mae": 2.7734512740015442,
+          "relative_mse": 5.657480288816178,
+          "bias": 0.13208045445319397
+        },
+        "T": {
+          "mse": 26.19196556582492,
+          "mae": 3.5693737536771284,
+          "relative_mse": 15.650105548965872,
+          "bias": -0.2980280514096061
+        },
+        "B": {
+          "mse": 17.552238508082937,
+          "mae": 2.7966033879099705,
+          "relative_mse": 5.578521851027848,
+          "bias": 0.1811735885539766
+        }
+      },
+      "comparisons": {
+        "R_vs_A": {
+          "gain": 8.180713813180267,
+          "relative_gain": 0.328107983840476,
+          "site_wins": 18,
+          "site_fraction": 0.8571428571428571,
+          "minimum_site_deletion": 6.354034409722894,
+          "minimum_species_deletion": 7.5381773451272505,
+          "positive_gate": true
+        },
+        "B_vs_A": {
+          "gain": 7.380753726442139,
+          "relative_gain": 0.2960235842139277,
+          "site_wins": 18,
+          "site_fraction": 0.8571428571428571,
+          "minimum_site_deletion": 5.654912861412012,
+          "minimum_species_deletion": 6.731202139355574,
+          "positive_gate": true
+        },
+        "B_vs_R": {
+          "gain": -0.7999600867381287,
+          "relative_gain": -0.04775231563241361,
+          "site_wins": 6,
+          "site_fraction": 0.2857142857142857,
+          "minimum_site_deletion": -0.8739881379020595,
+          "minimum_species_deletion": -0.9503533418805233,
+          "positive_gate": false
+        },
+        "R_vs_T": {
+          "gain": 9.439687144480109,
+          "relative_gain": 0.36040392313270836,
+          "site_wins": 18,
+          "site_fraction": 0.8571428571428571,
+          "minimum_site_deletion": 7.635015347429251,
+          "minimum_species_deletion": 6.713909647424476,
+          "positive_gate": true
+        },
+        "A_vs_C0": {
+          "gain": 13.283320080892386,
+          "relative_gain": 0.3475824661275218,
+          "site_wins": 17,
+          "site_fraction": 0.8095238095238095,
+          "minimum_site_deletion": 11.845151710692257,
+          "minimum_species_deletion": 10.268296557803989,
+          "positive_gate": true
+        },
+        "R_vs_C1": {
+          "gain": 0.18640944059109393,
+          "relative_gain": 0.011004951629694261,
+          "site_wins": 12,
+          "site_fraction": 0.5714285714285714,
+          "minimum_site_deletion": -0.4702856105571892,
+          "minimum_species_deletion": -0.49406985420436256,
+          "positive_gate": false
+        }
+      },
+      "relative_refit": {
+        "A": {
+          "mse": 12.462392094803635,
+          "mae": 1.1640715576273024
+        },
+        "R": {
+          "mse": 5.7595958548469675,
+          "mae": 0.6576925182028087
+        }
+      },
+      "pair_forecast": {
+        "support": {
+          "sites": 8,
+          "pairs": 175,
+          "distinct_pairs": 127,
+          "species": 21
+        },
+        "scored": true,
+        "observed_metric_relative_rank": 0.7351731601731601,
+        "models": {
+          "C0": {
+            "rank": 0.5,
+            "gap_mae": 5.45154963683779,
+            "signed_gap_mae": 5.45154963683779
+          },
+          "C1": {
+            "rank": 0.7627414252414253,
+            "gap_mae": 2.875926050108556,
+            "signed_gap_mae": 3.3346805790624248
+          },
+          "A": {
+            "rank": 0.8950715950715951,
+            "gap_mae": 2.2179440238063335,
+            "signed_gap_mae": 2.496676297002632
+          },
+          "R": {
+            "rank": 0.9128288378288378,
+            "gap_mae": 1.8690682546926243,
+            "signed_gap_mae": 2.122485767529354
+          },
+          "T": {
+            "rank": 0.8832708957708958,
+            "gap_mae": 2.4503336103658184,
+            "signed_gap_mae": 2.783309966783242
+          },
+          "B": {
+            "rank": 0.9068764568764569,
+            "gap_mae": 1.8799329410286725,
+            "signed_gap_mae": 2.1601317971464304
+          }
+        }
+      }
+    },
+    "USA_min10": {
+      "source_events": 765,
+      "cut": 10,
+      "support": {
+        "events": 164,
+        "sites": 2,
+        "species": 9,
+        "cells": 10
+      },
+      "gate": false,
+      "folds": [
+        {
+          "site": "Ellis Hollow Road, Ithaca, New York",
+          "train_events": 508,
+          "train_species": 38,
+          "train_sites": 64,
+          "target_events": 103,
+          "target_species": 6,
+          "beta": 0.9,
+          "train_best_mse": 13.580084379332714
+        },
+        {
+          "site": "Ringwood Road, Ithaca, New York",
+          "train_events": 530,
+          "train_species": 38,
+          "train_sites": 63,
+          "target_events": 61,
+          "target_species": 4,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 15.365412151939175
+        }
+      ],
+      "scored": false,
+      "fit_equation_checks": 2816,
+      "max_fit_residual": 2.5590640717609858e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 0,
+        "pair_comparisons": 0,
+        "distinct_pairs": 0
+      }
+    },
+    "USA_within_canopy": {
+      "source_events": 728,
+      "cut": 5,
+      "support": {
+        "events": 323,
+        "sites": 9,
+        "species": 18,
+        "cells": 33
+      },
+      "gate": true,
+      "folds": [
+        {
+          "site": "Cornell Lab of Ornithology, Ithaca, New York",
+          "train_events": 604,
+          "train_species": 36,
+          "train_sites": 55,
+          "target_events": 13,
+          "target_species": 2,
+          "beta": 1.05,
+          "train_best_mse": 11.873887709241902
+        },
+        {
+          "site": "Eldorado Springs, Boulder, Colorado",
+          "train_events": 621,
+          "train_species": 36,
+          "train_sites": 55,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 1.05,
+          "train_best_mse": 11.526739388950705
+        },
+        {
+          "site": "Ellis Hollow Road, Ithaca, New York",
+          "train_events": 467,
+          "train_species": 34,
+          "train_sites": 55,
+          "target_events": 131,
+          "target_species": 10,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 10.175983616117279
+        },
+        {
+          "site": "Forest Park",
+          "train_events": 543,
+          "train_species": 30,
+          "train_sites": 52,
+          "target_events": 19,
+          "target_species": 3,
+          "beta": 1.1500000000000001,
+          "train_best_mse": 10.952650009550048
+        },
+        {
+          "site": "Joseph, Oregon",
+          "train_events": 624,
+          "train_species": 36,
+          "train_sites": 55,
+          "target_events": 5,
+          "target_species": 1,
+          "beta": 1.05,
+          "train_best_mse": 11.417757041478708
+        },
+        {
+          "site": "Moose River Plains, New York",
+          "train_events": 586,
+          "train_species": 36,
+          "train_sites": 55,
+          "target_events": 23,
+          "target_species": 3,
+          "beta": 1.05,
+          "train_best_mse": 11.507731271034263
+        },
+        {
+          "site": "Ringwood Road, Ithaca, New York",
+          "train_events": 486,
+          "train_species": 34,
+          "train_sites": 54,
+          "target_events": 105,
+          "target_species": 10,
+          "beta": 1.05,
+          "train_best_mse": 11.992377588216932
+        },
+        {
+          "site": "Santa Fe Ski Basin, New Mexico",
+          "train_events": 621,
+          "train_species": 36,
+          "train_sites": 55,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 1.05,
+          "train_best_mse": 11.297573941733358
+        },
+        {
+          "site": "Shindagin Hollow State Forest",
+          "train_events": 607,
+          "train_species": 36,
+          "train_sites": 55,
+          "target_events": 13,
+          "target_species": 2,
+          "beta": 1.05,
+          "train_best_mse": 11.525052206086283
+        }
+      ],
+      "scored": true,
+      "fit_equation_checks": 11636,
+      "max_fit_residual": 5.5067062021407764e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 4,
+        "pair_comparisons": 20,
+        "distinct_pairs": 18
+      },
+      "scores": {
+        "C0": {
+          "mse": 58.66373271627907,
+          "mae": 5.966838061651154,
+          "relative_mse": 583.9592338609386,
+          "bias": -1.4230345139308083
+        },
+        "C1": {
+          "mse": 23.84014783471664,
+          "mae": 3.8771607450813472,
+          "relative_mse": 0.09430724238175237,
+          "bias": -1.4165640292929655
+        },
+        "A": {
+          "mse": 38.368217096250746,
+          "mae": 4.8205565357556726,
+          "relative_mse": 98.68218017284235,
+          "bias": -0.09396541220493423
+        },
+        "R": {
+          "mse": 16.87132938545215,
+          "mae": 3.055033356799683,
+          "relative_mse": 0.09222093756731901,
+          "bias": -0.14689228982726554
+        },
+        "T": {
+          "mse": 36.65613624120867,
+          "mae": 4.307350628844686,
+          "relative_mse": 0.8204509450968374,
+          "bias": -0.558473822705521
+        },
+        "B": {
+          "mse": 17.517176154302145,
+          "mae": 3.1330466374003305,
+          "relative_mse": 0.09777396899724458,
+          "bias": -0.16101366745515933
+        }
+      },
+      "comparisons": {
+        "R_vs_A": {
+          "gain": 21.496887710798596,
+          "relative_gain": 0.5602785153365707,
+          "site_wins": 9,
+          "site_fraction": 1.0,
+          "minimum_site_deletion": 18.480855771303865,
+          "minimum_species_deletion": 19.476431459488484,
+          "positive_gate": true
+        },
+        "B_vs_A": {
+          "gain": 20.851040941948604,
+          "relative_gain": 0.5434456568477382,
+          "site_wins": 9,
+          "site_fraction": 1.0,
+          "minimum_site_deletion": 17.930334795432035,
+          "minimum_species_deletion": 19.15483120879194,
+          "positive_gate": true
+        },
+        "B_vs_R": {
+          "gain": -0.6458467688499957,
+          "relative_gain": -0.038280727860538245,
+          "site_wins": 4,
+          "site_fraction": 0.4444444444444444,
+          "minimum_site_deletion": -0.7988290037944529,
+          "minimum_species_deletion": -0.9089266761328836,
+          "positive_gate": false
+        },
+        "R_vs_T": {
+          "gain": 19.784806855756525,
+          "relative_gain": 0.5397406514850992,
+          "site_wins": 8,
+          "site_fraction": 0.8888888888888888,
+          "minimum_site_deletion": 17.04235636165535,
+          "minimum_species_deletion": 17.46573541543863,
+          "positive_gate": true
+        },
+        "A_vs_C0": {
+          "gain": 20.29551562002834,
+          "relative_gain": 0.34596359079613037,
+          "site_wins": 8,
+          "site_fraction": 0.8888888888888888,
+          "minimum_site_deletion": 12.670981924943764,
+          "minimum_species_deletion": 12.147973136409925,
+          "positive_gate": true
+        },
+        "R_vs_C1": {
+          "gain": 6.968818449264493,
+          "relative_gain": 0.2923143974433044,
+          "site_wins": 7,
+          "site_fraction": 0.7777777777777778,
+          "minimum_site_deletion": 5.648988117801334,
+          "minimum_species_deletion": 4.373388762718192,
+          "positive_gate": true
+        }
+      },
+      "relative_refit": {
+        "A": {
+          "mse": 13.079299659385352,
+          "mae": 0.9437350054014295
+        },
+        "R": {
+          "mse": 0.081912995944215,
+          "mae": 0.23122064299560335
+        }
+      },
+      "pair_forecast": {
+        "support": {
+          "sites": 6,
+          "pairs": 98,
+          "distinct_pairs": 79,
+          "species": 16
+        },
+        "scored": true,
+        "observed_metric_relative_rank": 0.5518518518518518,
+        "models": {
+          "C0": {
+            "rank": 0.5,
+            "gap_mae": 5.019251637224589,
+            "signed_gap_mae": 5.019251637224591
+          },
+          "C1": {
+            "rank": 0.9407407407407408,
+            "gap_mae": 2.926988543421576,
+            "signed_gap_mae": 2.9928293813755267
+          },
+          "A": {
+            "rank": 0.8925925925925927,
+            "gap_mae": 1.6742511280773948,
+            "signed_gap_mae": 1.941480923641011
+          },
+          "R": {
+            "rank": 0.9333333333333332,
+            "gap_mae": 1.8562505516280468,
+            "signed_gap_mae": 1.9966182490707418
+          },
+          "T": {
+            "rank": 0.7333333333333334,
+            "gap_mae": 1.9493345389903063,
+            "signed_gap_mae": 2.270583167101995
+          },
+          "B": {
+            "rank": 0.9333333333333332,
+            "gap_mae": 1.8228685030714242,
+            "signed_gap_mae": 1.9695897181781286
+          }
+        }
+      }
+    },
+    "USA_geo_complete": {
+      "source_events": 376,
+      "cut": 5,
+      "support": {
+        "events": 74,
+        "sites": 6,
+        "species": 9,
+        "cells": 10
+      },
+      "gate": false,
+      "folds": [
+        {
+          "site": "Forest Park",
+          "train_events": 236,
+          "train_species": 22,
+          "train_sites": 36,
+          "target_events": 12,
+          "target_species": 2,
+          "beta": 1.0,
+          "train_best_mse": 9.352051361181276
+        },
+        {
+          "site": "Joseph, Oregon",
+          "train_events": 287,
+          "train_species": 26,
+          "train_sites": 40,
+          "target_events": 5,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 13.271019337530092
+        },
+        {
+          "site": "Moose River Plains, New York",
+          "train_events": 247,
+          "train_species": 24,
+          "train_sites": 40,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 1.0,
+          "train_best_mse": 14.509250868387666
+        },
+        {
+          "site": "Ringwood Road, Ithaca, New York",
+          "train_events": 190,
+          "train_species": 21,
+          "train_sites": 40,
+          "target_events": 39,
+          "target_species": 4,
+          "beta": 0.8500000000000001,
+          "train_best_mse": 15.452950932895291
+        },
+        {
+          "site": "Shindagin Hollow State Forest",
+          "train_events": 272,
+          "train_species": 25,
+          "train_sites": 40,
+          "target_events": 6,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 13.562847242344855
+        },
+        {
+          "site": "Uinta-Wasatch-Cache National Forest, Wyoming",
+          "train_events": 287,
+          "train_species": 26,
+          "train_sites": 40,
+          "target_events": 5,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 13.166710214242595
+        }
+      ],
+      "scored": true,
+      "fit_equation_checks": 5340,
+      "max_fit_residual": 4.929390229335695e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 0,
+        "pair_comparisons": 0,
+        "distinct_pairs": 0
+      },
+      "scores": {
+        "C0": {
+          "mse": 56.81388011292157,
+          "mae": 6.552455652834338,
+          "relative_mse": 1070.8403162776892,
+          "bias": 2.5389339983567116
+        },
+        "C1": {
+          "mse": 14.933833098788272,
+          "mae": 2.6730646881055153,
+          "relative_mse": 0.22008996628596622,
+          "bias": 0.7683159426628345
+        },
+        "A": {
+          "mse": 29.558831397037984,
+          "mae": 3.9475087505087503,
+          "relative_mse": 138.10560421431808,
+          "bias": -0.024403998778998858
+        },
+        "R": {
+          "mse": 15.57745895365634,
+          "mae": 2.728571889478718,
+          "relative_mse": 0.2654186302363131,
+          "bias": 0.4292132556698638
+        },
+        "T": {
+          "mse": 31.699429507618976,
+          "mae": 3.935454951315977,
+          "relative_mse": 7.604074501889325,
+          "bias": 0.185651841667098
+        },
+        "B": {
+          "mse": 15.840115941266005,
+          "mae": 2.777498842710953,
+          "relative_mse": 0.24368275105558707,
+          "bias": 0.3870636375313458
+        }
+      },
+      "comparisons": {
+        "R_vs_A": {
+          "gain": 13.981372443381632,
+          "relative_gain": 0.4730015289028872,
+          "site_wins": 4,
+          "site_fraction": 0.6666666666666666,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "B_vs_A": {
+          "gain": 13.718715455771976,
+          "relative_gain": 0.46411562322949934,
+          "site_wins": 4,
+          "site_fraction": 0.6666666666666666,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "B_vs_R": {
+          "gain": -0.26265698760966283,
+          "relative_gain": -0.016861350005227392,
+          "site_wins": 2,
+          "site_fraction": 0.3333333333333333,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "R_vs_T": {
+          "gain": 16.121970553962637,
+          "relative_gain": 0.5085886656126638,
+          "site_wins": 4,
+          "site_fraction": 0.6666666666666666,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "A_vs_C0": {
+          "gain": 27.255048715883575,
+          "relative_gain": 0.4797251773987669,
+          "site_wins": 6,
+          "site_fraction": 1.0,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "R_vs_C1": {
+          "gain": -0.6436258548680714,
+          "relative_gain": -0.04309850328515424,
+          "site_wins": 2,
+          "site_fraction": 0.3333333333333333,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        }
+      },
+      "relative_refit": {
+        "A": {
+          "mse": 9.25992210490752,
+          "mae": 1.0756764203365776
+        },
+        "R": {
+          "mse": 0.2335697115186938,
+          "mae": 0.29521813951357834
+        }
+      },
+      "pair_forecast": {
+        "support": {
+          "sites": 2,
+          "pairs": 7,
+          "distinct_pairs": 7,
+          "species": 6
+        },
+        "scored": false,
+        "observed_metric_relative_rank": 1.0,
+        "models": {
+          "C0": {
+            "rank": 0.5,
+            "gap_mae": 3.447887667887667,
+            "signed_gap_mae": 3.447887667887669
+          },
+          "C1": {
+            "rank": 0.5,
+            "gap_mae": 3.4019985395028605,
+            "signed_gap_mae": 3.4905699680742894
+          },
+          "A": {
+            "rank": 0.3333333333333333,
+            "gap_mae": 2.775097680097679,
+            "signed_gap_mae": 3.1092887667887665
+          },
+          "R": {
+            "rank": 0.4166666666666667,
+            "gap_mae": 1.8861212736708546,
+            "signed_gap_mae": 2.0494790270286085
+          },
+          "T": {
+            "rank": 0.4166666666666667,
+            "gap_mae": 2.556291217758349,
+            "signed_gap_mae": 2.7196489711161025
+          },
+          "B": {
+            "rank": 0.4166666666666667,
+            "gap_mae": 1.7722479350561078,
+            "signed_gap_mae": 1.9356056884138613
+          }
+        }
+      }
+    },
+    "Ecuador_primary": {
+      "source_events": 620,
+      "cut": 5,
+      "support": {
+        "events": 101,
+        "sites": 5,
+        "species": 6,
+        "cells": 10
+      },
+      "gate": false,
+      "folds": [
+        {
+          "site": "Mindo Area",
+          "train_events": 339,
+          "train_species": 24,
+          "train_sites": 16,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 0.8,
+          "train_best_mse": 20.633193134522063
+        },
+        {
+          "site": "San Rafael",
+          "train_events": 320,
+          "train_species": 23,
+          "train_sites": 15,
+          "target_events": 20,
+          "target_species": 2,
+          "beta": 0.8500000000000001,
+          "train_best_mse": 21.14694439802812
+        },
+        {
+          "site": "Tiputini",
+          "train_events": 295,
+          "train_species": 21,
+          "train_sites": 16,
+          "target_events": 11,
+          "target_species": 2,
+          "beta": 0.8,
+          "train_best_mse": 19.293219670715835
+        },
+        {
+          "site": "Wild Sumaco",
+          "train_events": 198,
+          "train_species": 16,
+          "train_sites": 16,
+          "target_events": 36,
+          "target_species": 3,
+          "beta": 1.0,
+          "train_best_mse": 9.636967996658013
+        },
+        {
+          "site": "Yanayacu",
+          "train_events": 216,
+          "train_species": 14,
+          "train_sites": 14,
+          "target_events": 27,
+          "target_species": 2,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 17.513190544434888
+        }
+      ],
+      "scored": true,
+      "fit_equation_checks": 3636,
+      "max_fit_residual": 9.769962616701378e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 1,
+        "pair_comparisons": 1,
+        "distinct_pairs": 1
+      },
+      "scores": {
+        "C0": {
+          "mse": 120.02411513313702,
+          "mae": 7.049781891474843,
+          "relative_mse": 6.565810072853897,
+          "bias": -2.1729751395826638
+        },
+        "C1": {
+          "mse": 48.29239603194726,
+          "mae": 4.577269134471844,
+          "relative_mse": 9.569050040109397,
+          "bias": -3.1927383665702784
+        },
+        "A": {
+          "mse": 85.89539342648365,
+          "mae": 6.242076823969681,
+          "relative_mse": 10.468542182739453,
+          "bias": -2.1049750566893435
+        },
+        "R": {
+          "mse": 45.71741549024834,
+          "mae": 4.555676688064772,
+          "relative_mse": 8.79724154066326,
+          "bias": -0.4289817704960337
+        },
+        "T": {
+          "mse": 51.12564899491199,
+          "mae": 5.376204161527435,
+          "relative_mse": 7.164999474200715,
+          "bias": -0.1972228645726925
+        },
+        "B": {
+          "mse": 40.11824178424147,
+          "mae": 4.167452231996494,
+          "relative_mse": 8.666955054777606,
+          "bias": -0.33520854676434053
+        }
+      },
+      "comparisons": {
+        "R_vs_A": {
+          "gain": 40.1779779362353,
+          "relative_gain": 0.46775474601700173,
+          "site_wins": 4,
+          "site_fraction": 0.8,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "B_vs_A": {
+          "gain": 45.77715164224217,
+          "relative_gain": 0.5329407063188089,
+          "site_wins": 4,
+          "site_fraction": 0.8,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "B_vs_R": {
+          "gain": 5.599173706006869,
+          "relative_gain": 0.12247353980894195,
+          "site_wins": 3,
+          "site_fraction": 0.6,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "R_vs_T": {
+          "gain": 5.408233504663647,
+          "relative_gain": 0.10578317558769518,
+          "site_wins": 3,
+          "site_fraction": 0.6,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "A_vs_C0": {
+          "gain": 34.12872170665337,
+          "relative_gain": 0.2843488716313052,
+          "site_wins": 4,
+          "site_fraction": 0.8,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "R_vs_C1": {
+          "gain": 2.574980541698903,
+          "relative_gain": 0.05332062091090811,
+          "site_wins": 3,
+          "site_fraction": 0.6,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        }
+      },
+      "relative_refit": {
+        "A": {
+          "mse": 5.206055252497685,
+          "mae": 0.9769959801154605
+        },
+        "R": {
+          "mse": 20.22682043097867,
+          "mae": 2.377288565679368
+        }
+      },
+      "pair_forecast": {
+        "support": {
+          "sites": 4,
+          "pairs": 6,
+          "distinct_pairs": 6,
+          "species": 6
+        },
+        "scored": false,
+        "observed_metric_relative_rank": 0.25,
+        "models": {
+          "C0": {
+            "rank": 0.5,
+            "gap_mae": 7.618614163614162,
+            "signed_gap_mae": 7.618614163614163
+          },
+          "C1": {
+            "rank": 0.8333333333333334,
+            "gap_mae": 2.8051806921323688,
+            "signed_gap_mae": 3.627596313170409
+          },
+          "A": {
+            "rank": 0.9166666666666666,
+            "gap_mae": 3.9487768184196748,
+            "signed_gap_mae": 4.930828100470957
+          },
+          "R": {
+            "rank": 0.9166666666666666,
+            "gap_mae": 3.882970959448511,
+            "signed_gap_mae": 4.303204310590538
+          },
+          "T": {
+            "rank": 0.8333333333333334,
+            "gap_mae": 3.746017071782171,
+            "signed_gap_mae": 4.460219493338135
+          },
+          "B": {
+            "rank": 0.9166666666666666,
+            "gap_mae": 2.584682203189189,
+            "signed_gap_mae": 3.0049155543312165
+          }
+        }
+      }
+    },
+    "Ecuador_min3": {
+      "source_events": 620,
+      "cut": 3,
+      "support": {
+        "events": 115,
+        "sites": 7,
+        "species": 6,
+        "cells": 14
+      },
+      "gate": false,
+      "folds": [
+        {
+          "site": "Ayampe",
+          "train_events": 333,
+          "train_species": 23,
+          "train_sites": 16,
+          "target_events": 4,
+          "target_species": 1,
+          "beta": 0.8,
+          "train_best_mse": 21.368817427336275
+        },
+        {
+          "site": "Mindo Area",
+          "train_events": 339,
+          "train_species": 24,
+          "train_sites": 16,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 0.8,
+          "train_best_mse": 20.633193134522063
+        },
+        {
+          "site": "Narupa",
+          "train_events": 278,
+          "train_species": 19,
+          "train_sites": 16,
+          "target_events": 3,
+          "target_species": 1,
+          "beta": 0.8,
+          "train_best_mse": 22.62972297742855
+        },
+        {
+          "site": "San Rafael",
+          "train_events": 320,
+          "train_species": 23,
+          "train_sites": 15,
+          "target_events": 20,
+          "target_species": 2,
+          "beta": 0.8500000000000001,
+          "train_best_mse": 21.14694439802812
+        },
+        {
+          "site": "Tiputini",
+          "train_events": 295,
+          "train_species": 21,
+          "train_sites": 16,
+          "target_events": 14,
+          "target_species": 3,
+          "beta": 0.8,
+          "train_best_mse": 19.293219670715835
+        },
+        {
+          "site": "Wild Sumaco",
+          "train_events": 198,
+          "train_species": 16,
+          "train_sites": 16,
+          "target_events": 40,
+          "target_species": 4,
+          "beta": 1.0,
+          "train_best_mse": 9.636967996658013
+        },
+        {
+          "site": "Yanayacu",
+          "train_events": 216,
+          "train_species": 14,
+          "train_sites": 14,
+          "target_events": 27,
+          "target_species": 2,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 17.513190544434888
+        }
+      ],
+      "scored": true,
+      "fit_equation_checks": 5194,
+      "max_fit_residual": 9.769962616701378e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 3,
+        "pair_comparisons": 9,
+        "distinct_pairs": 9
+      },
+      "scores": {
+        "C0": {
+          "mse": 86.69777705702099,
+          "mae": 6.672214769858649,
+          "relative_mse": 8.052781324362865,
+          "bias": 0.4072426940806157
+        },
+        "C1": {
+          "mse": 30.420647708052158,
+          "mae": 3.6669238474921784,
+          "relative_mse": 5.370157369625157,
+          "bias": -1.8163273680040986
+        },
+        "A": {
+          "mse": 87.59019027061456,
+          "mae": 6.69414983825698,
+          "relative_mse": 17.31769289447537,
+          "bias": 0.38375065410779574
+        },
+        "R": {
+          "mse": 30.127633546272836,
+          "mae": 3.7154668315307386,
+          "relative_mse": 4.918815906809165,
+          "bias": -0.08105479202373943
+        },
+        "T": {
+          "mse": 44.76123457553775,
+          "mae": 5.2498759828957,
+          "relative_mse": 8.77723713455363,
+          "bias": 0.42454063340714937
+        },
+        "B": {
+          "mse": 29.9585043221974,
+          "mae": 3.5772860212321267,
+          "relative_mse": 4.7723600724895485,
+          "bias": 0.11442336513130444
+        }
+      },
+      "comparisons": {
+        "R_vs_A": {
+          "gain": 57.462556724341724,
+          "relative_gain": 0.6560387247339924,
+          "site_wins": 5,
+          "site_fraction": 0.7142857142857143,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "B_vs_A": {
+          "gain": 57.631685948417164,
+          "relative_gain": 0.6579696398690424,
+          "site_wins": 6,
+          "site_fraction": 0.8571428571428571,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "B_vs_R": {
+          "gain": 0.16912922407543743,
+          "relative_gain": 0.005613757343923908,
+          "site_wins": 4,
+          "site_fraction": 0.5714285714285714,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "R_vs_T": {
+          "gain": 14.63360102926492,
+          "relative_gain": 0.32692576887193947,
+          "site_wins": 6,
+          "site_fraction": 0.8571428571428571,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "A_vs_C0": {
+          "gain": -0.8924132135935877,
+          "relative_gain": -0.010293380567377743,
+          "site_wins": 5,
+          "site_fraction": 0.7142857142857143,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        },
+        "R_vs_C1": {
+          "gain": 0.2930141617793203,
+          "relative_gain": 0.00963208162401359,
+          "site_wins": 3,
+          "site_fraction": 0.42857142857142855,
+          "minimum_site_deletion": null,
+          "minimum_species_deletion": null,
+          "positive_gate": false
+        }
+      },
+      "relative_refit": {
+        "A": {
+          "mse": 2.9227014773279323,
+          "mae": 0.729327506454527
+        },
+        "R": {
+          "mse": 11.823859876477837,
+          "mae": 1.593443775410601
+        }
+      },
+      "pair_forecast": {
+        "support": {
+          "sites": 4,
+          "pairs": 11,
+          "distinct_pairs": 9,
+          "species": 6
+        },
+        "scored": false,
+        "observed_metric_relative_rank": 0.16666666666666666,
+        "models": {
+          "C0": {
+            "rank": 0.5,
+            "gap_mae": 5.518688949938948,
+            "signed_gap_mae": 5.51868894993895
+          },
+          "C1": {
+            "rank": 0.875,
+            "gap_mae": 2.5391496529190265,
+            "signed_gap_mae": 3.394267719848303
+          },
+          "A": {
+            "rank": 0.7916666666666666,
+            "gap_mae": 2.7591738618524326,
+            "signed_gap_mae": 3.6166869440083724
+          },
+          "R": {
+            "rank": 0.8333333333333333,
+            "gap_mae": 3.37011882539654,
+            "signed_gap_mae": 4.6794802081332865
+          },
+          "T": {
+            "rank": 0.875,
+            "gap_mae": 3.6235372250252693,
+            "signed_gap_mae": 4.332417700973272
+          },
+          "B": {
+            "rank": 0.8333333333333333,
+            "gap_mae": 3.27601539689637,
+            "signed_gap_mae": 4.4744352137069185
+          }
+        }
+      }
+    },
+    "Ecuador_min10": {
+      "source_events": 620,
+      "cut": 10,
+      "support": {
+        "events": 67,
+        "sites": 3,
+        "species": 4,
+        "cells": 5
+      },
+      "gate": false,
+      "folds": [
+        {
+          "site": "San Rafael",
+          "train_events": 320,
+          "train_species": 23,
+          "train_sites": 15,
+          "target_events": 11,
+          "target_species": 1,
+          "beta": 0.8500000000000001,
+          "train_best_mse": 21.14694439802812
+        },
+        {
+          "site": "Wild Sumaco",
+          "train_events": 198,
+          "train_species": 16,
+          "train_sites": 16,
+          "target_events": 36,
+          "target_species": 3,
+          "beta": 1.0,
+          "train_best_mse": 9.636967996658013
+        },
+        {
+          "site": "Yanayacu",
+          "train_events": 216,
+          "train_species": 14,
+          "train_sites": 14,
+          "target_events": 20,
+          "target_species": 1,
+          "beta": 0.9500000000000001,
+          "train_best_mse": 17.513190544434888
+        }
+      ],
+      "scored": false,
+      "fit_equation_checks": 1967,
+      "max_fit_residual": 9.769962616701378e-14,
+      "direct_recurrence_support": {
+        "context_pairs": 0,
+        "pair_comparisons": 0,
+        "distinct_pairs": 0
+      }
+    },
+    "Ecuador_within_canopy": {
+      "source_events": 509,
+      "cut": 5,
+      "support": {
+        "events": 55,
+        "sites": 4,
+        "species": 3,
+        "cells": 5
+      },
+      "gate": false,
+      "folds": [
+        {
+          "site": "Mindo Area",
+          "train_events": 254,
+          "train_species": 21,
+          "train_sites": 16,
+          "target_events": 7,
+          "target_species": 1,
+          "beta": 1.1500000000000001,
+          "train_best_mse": 10.036353235514078
+        },
+        {
+          "site": "San Rafael",
+          "train_events": 235,
+          "train_species": 20,
+          "train_sites": 15,
+          "target_events": 20,
+          "target_species": 2,
+          "beta": 1.1500000000000001,
+          "train_best_mse": 10.039383509080123
+        },
+        {
+          "site": "Wild Sumaco",
+          "train_events": 149,
+          "train_species": 13,
+          "train_sites": 16,
+          "target_events": 10,
+          "target_species": 1,
+          "beta": 1.1500000000000001,
+          "train_best_mse": 6.961986778290106
+        },
+        {
+          "site": "Yanayacu",
+          "train_events": 169,
+          "train_species": 14,
+          "train_sites": 13,
+          "target_events": 18,
+          "target_species": 1,
+          "beta": 1.2000000000000002,
+          "train_best_mse": 12.858789706241954
+        }
+      ],
+      "scored": false,
+      "fit_equation_checks": 2524,
+      "max_fit_residual": 1.163513729807164e-13,
+      "direct_recurrence_support": {
+        "context_pairs": 0,
+        "pair_comparisons": 0,
+        "distinct_pairs": 0
+      }
+    },
+    "Ecuador_geo_complete": {
+      "source_events": 116,
+      "cut": 5,
+      "support": {
+        "events": 0,
+        "sites": 0,
+        "species": 0,
+        "cells": 0
+      },
+      "gate": false,
+      "folds": [],
+      "scored": false,
+      "fit_equation_checks": 0,
+      "max_fit_residual": 0,
+      "direct_recurrence_support": {
+        "context_pairs": 0,
+        "pair_comparisons": 0,
+        "distinct_pairs": 0
+      }
+    }
+  }
+}
