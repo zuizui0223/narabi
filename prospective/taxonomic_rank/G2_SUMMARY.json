@@ -1,0 +1,3051 @@
+{
+  "protocol": "G2",
+  "source_commit": "d7405ac8fbf1a9f77d1cd0c12ade3bac824de613",
+  "source_result_blob": "a420f5b2c1550140d49f8e296d2a6c5bfea89c50",
+  "eligible": [
+    "bat_capture",
+    "bat_acoustic",
+    "M2",
+    "N6"
+  ],
+  "checks": 12043,
+  "max_error": 4.9960036108132044e-15,
+  "arms": {
+    "bat_capture": {
+      "scored": true,
+      "support": {
+        "comparisons": 148,
+        "pairs": 13,
+        "genera": 7,
+        "blocks": 72,
+        "units": 13
+      },
+      "informative": {
+        "comparisons": 148,
+        "pairs": 13,
+        "genera": 7,
+        "blocks": 72,
+        "units": 13
+      },
+      "original": {
+        "rank": 0.5547504978888385,
+        "nt": 0.5068232356861032,
+        "conditional": 0.6080268109940163,
+        "raw": 0.7386935209076952,
+        "raw_nt": 0.9986218111248176,
+        "raw_conditional": 0.7390229396640536
+      },
+      "equal_genus": {
+        "rank": 0.56401782216946,
+        "nt": 0.5316278005904779,
+        "conditional": 0.6204184997442863,
+        "raw": 0.5410169994685755,
+        "raw_nt": 0.8571428571428573,
+        "raw_conditional": 0.5478531660466714
+      },
+      "equal_pair": {
+        "rank": 0.5636454070028692,
+        "nt": 0.5388712747203632,
+        "conditional": 0.6181087394868038,
+        "raw": 0.550472239275416,
+        "raw_nt": 0.8571428571428561,
+        "raw_conditional": 0.5588842791546521
+      },
+      "holm": {
+        "equal_genus": 0.2832,
+        "equal_pair": 0.22199999999999998
+      },
+      "reference": {
+        "equal_genus": {
+          "obs": 0.56401782216946,
+          "mean": 0.5008915201425559,
+          "sd": 0.04102071015953235,
+          "p": 0.0708,
+          "central95": [
+            0.42585020667745815,
+            0.581236479798971
+          ],
+          "exact_mean": 0.5
+        },
+        "equal_pair": {
+          "obs": 0.5636454070028692,
+          "mean": 0.5008764185138483,
+          "sd": 0.04120895162134608,
+          "p": 0.074,
+          "central95": [
+            0.4277340954244662,
+            0.5814329615395846
+          ],
+          "exact_mean": 0.5
+        }
+      },
+      "leave_genus": [
+        {
+          "omit": "artibeus",
+          "supported": true,
+          "support": {
+            "comparisons": 25,
+            "pairs": 6,
+            "genera": 6,
+            "blocks": 21,
+            "units": 9
+          },
+          "informative": {
+            "comparisons": 25,
+            "pairs": 6,
+            "genera": 6,
+            "blocks": 21,
+            "units": 9
+          },
+          "equal_genus": {
+            "rank": 0.5659752379647297,
+            "nt": 0.5363849603109381,
+            "conditional": 0.6229997909085377,
+            "raw": 0.5051236495693854,
+            "raw_nt": 0.8333333333333334,
+            "raw_conditional": 0.5061483794832624
+          },
+          "equal_pair": {
+            "rank": 0.5659752379647297,
+            "nt": 0.5363849603109381,
+            "conditional": 0.6229997909085377,
+            "raw": 0.5051236495693854,
+            "raw_nt": 0.8333333333333334,
+            "raw_conditional": 0.5061483794832624
+          }
+        },
+        {
+          "omit": "carollia",
+          "supported": true,
+          "support": {
+            "comparisons": 138,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "informative": {
+            "comparisons": 138,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "equal_genus": {
+            "rank": 0.5802489021063454,
+            "nt": 0.5479382164283584,
+            "conditional": 0.6464561143944917,
+            "raw": 0.5813938398516264,
+            "raw_nt": 0.8333333333333331,
+            "raw_conditional": 0.5976726078219518
+          },
+          "equal_pair": {
+            "rank": 0.5798144177453219,
+            "nt": 0.556388936246558,
+            "conditional": 0.6434507635679387,
+            "raw": 0.5924249529596075,
+            "raw_nt": 0.8333333333333327,
+            "raw_conditional": 0.610909943551529
+          }
+        },
+        {
+          "omit": "phyllostomus",
+          "supported": true,
+          "support": {
+            "comparisons": 142,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 70,
+            "units": 13
+          },
+          "informative": {
+            "comparisons": 142,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 70,
+            "units": 13
+          },
+          "equal_genus": {
+            "rank": 0.4936420854905511,
+            "nt": 0.45788933811973676,
+            "conditional": 0.4861147356355646,
+            "raw": 0.46451983271333785,
+            "raw_nt": 0.833333333333333,
+            "raw_conditional": 0.4574237992560054
+          },
+          "equal_pair": {
+            "rank": 0.49320760112952783,
+            "nt": 0.4663400579379367,
+            "conditional": 0.4854346656375461,
+            "raw": 0.47555094582131857,
+            "raw_nt": 0.8333333333333329,
+            "raw_conditional": 0.47066113498558226
+          }
+        },
+        {
+          "omit": "saccopteryx",
+          "supported": true,
+          "support": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "informative": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "equal_genus": {
+            "rank": 0.587859034962904,
+            "nt": 0.5109240980903035,
+            "conditional": 0.6719610315725906,
+            "raw": 0.6311864993800042,
+            "raw_nt": 0.8333333333333329,
+            "raw_conditional": 0.657423799256005
+          },
+          "equal_pair": {
+            "rank": 0.5874245506018806,
+            "nt": 0.5193748179085034,
+            "conditional": 0.6683265102338518,
+            "raw": 0.6422176124879853,
+            "raw_nt": 0.8333333333333331,
+            "raw_conditional": 0.6706611349855823
+          }
+        },
+        {
+          "omit": "dermanura",
+          "supported": true,
+          "support": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "informative": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "equal_genus": {
+            "rank": 0.5738224648970284,
+            "nt": 0.5816291225095039,
+            "conditional": 0.6269236048197055,
+            "raw": 0.4645198327133379,
+            "raw_nt": 0.8333333333333329,
+            "raw_conditional": 0.45742379925600546
+          },
+          "equal_pair": {
+            "rank": 0.5733879805360049,
+            "nt": 0.5900798423277036,
+            "conditional": 0.6243695772533246,
+            "raw": 0.4755509458213187,
+            "raw_nt": 0.8333333333333329,
+            "raw_conditional": 0.47066113498558243
+          }
+        },
+        {
+          "omit": "sturnira",
+          "supported": true,
+          "support": {
+            "comparisons": 142,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "informative": {
+            "comparisons": 142,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "equal_genus": {
+            "rank": 0.5720082287827019,
+            "nt": 0.5382904092665386,
+            "conditional": 0.633772082026909,
+            "raw": 0.5925221760056633,
+            "raw_nt": 0.833333333333333,
+            "raw_conditional": 0.6110266112067959
+          },
+          "equal_pair": {
+            "rank": 0.5715737444216784,
+            "nt": 0.5467411290847383,
+            "conditional": 0.6309097498143136,
+            "raw": 0.6035532891136444,
+            "raw_nt": 0.8333333333333328,
+            "raw_conditional": 0.6242639469363733
+          }
+        },
+        {
+          "omit": "uroderma",
+          "supported": true,
+          "support": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "informative": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 72,
+            "units": 13
+          },
+          "equal_genus": {
+            "rank": 0.574568800981962,
+            "nt": 0.548338459407963,
+            "conditional": 0.6359904630116102,
+            "raw": 0.5478531660466708,
+            "raw_nt": 0.9999999999999997,
+            "raw_conditional": 0.5478531660466708
+          },
+          "equal_pair": {
+            "rank": 0.5741343166209391,
+            "nt": 0.5567891792261626,
+            "conditional": 0.6331461159571609,
+            "raw": 0.5588842791546519,
+            "raw_nt": 0.9999999999999994,
+            "raw_conditional": 0.5588842791546519
+          }
+        }
+      ],
+      "leave_unit": [
+        {
+          "omit": "Amana",
+          "supported": true,
+          "support": {
+            "comparisons": 109,
+            "pairs": 11,
+            "genera": 6,
+            "blocks": 60,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 109,
+            "pairs": 11,
+            "genera": 6,
+            "blocks": 60,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5863110710711844,
+            "nt": 0.5080847253693082,
+            "conditional": 0.6698753510223084,
+            "raw": 0.6354501404995712,
+            "raw_nt": 0.833333333333332,
+            "raw_conditional": 0.6625401685994856
+          },
+          "equal_pair": {
+            "rank": 0.584844156878481,
+            "nt": 0.5121316136369521,
+            "conditional": 0.6656686574686379,
+            "raw": 0.6417829306707918,
+            "raw_nt": 0.833333333333334,
+            "raw_conditional": 0.6701395168049501
+          }
+        },
+        {
+          "omit": "BDFFP",
+          "supported": true,
+          "support": {
+            "comparisons": 121,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 61,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 121,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 61,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5836951971443756,
+            "nt": 0.5902180403001872,
+            "conditional": 0.6418038613353937,
+            "raw": 0.499313959809213,
+            "raw_nt": 0.8333333333333337,
+            "raw_conditional": 0.4991767517710556
+          },
+          "equal_pair": {
+            "rank": 0.582203019584885,
+            "nt": 0.5966335477235254,
+            "conditional": 0.6377780714787715,
+            "raw": 0.5130187458583076,
+            "raw_nt": 0.8333333333333327,
+            "raw_conditional": 0.5156224950299692
+          }
+        },
+        {
+          "omit": "Caparu",
+          "supported": true,
+          "support": {
+            "comparisons": 138,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 62,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 138,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 62,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.561361961833093,
+            "nt": 0.5271479193885613,
+            "conditional": 0.6164036878003174,
+            "raw": 0.5311160220523409,
+            "raw_nt": 0.8571428571428574,
+            "raw_conditional": 0.536302025727731
+          },
+          "equal_pair": {
+            "rank": 0.5633207383732143,
+            "nt": 0.5385362139879188,
+            "conditional": 0.6175793507075733,
+            "raw": 0.548874199791845,
+            "raw_nt": 0.857142857142857,
+            "raw_conditional": 0.5570198997571526
+          }
+        },
+        {
+          "omit": "Catuaba",
+          "supported": true,
+          "support": {
+            "comparisons": 137,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 62,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 137,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 62,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5640835173218124,
+            "nt": 0.5334401559440787,
+            "conditional": 0.6201325333455593,
+            "raw": 0.544788622391135,
+            "raw_nt": 0.8571428571428575,
+            "raw_conditional": 0.5522533927896575
+          },
+          "equal_pair": {
+            "rank": 0.561970664077658,
+            "nt": 0.536813865307234,
+            "conditional": 0.6154416234055178,
+            "raw": 0.5468766605767972,
+            "raw_nt": 0.8571428571428561,
+            "raw_conditional": 0.5546894373395967
+          }
+        },
+        {
+          "omit": "Guacharacal",
+          "supported": true,
+          "support": {
+            "comparisons": 140,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 64,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 140,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 64,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5651672301834132,
+            "nt": 0.5330920453968541,
+            "conditional": 0.6222438615359571,
+            "raw": 0.544400632039924,
+            "raw_nt": 0.8571428571428573,
+            "raw_conditional": 0.5518007373799113
+          },
+          "equal_pair": {
+            "rank": 0.5637367149360641,
+            "nt": 0.5387434680161219,
+            "conditional": 0.6183062416900743,
+            "raw": 0.5500270925087757,
+            "raw_nt": 0.8571428571428561,
+            "raw_conditional": 0.5583649412602384
+          }
+        },
+        {
+          "omit": "Madre_Selva",
+          "supported": true,
+          "support": {
+            "comparisons": 120,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 60,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 120,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 60,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5649842889511454,
+            "nt": 0.5250976475717433,
+            "conditional": 0.6237565798507347,
+            "raw": 0.5412711883783212,
+            "raw_nt": 0.8571428571428568,
+            "raw_conditional": 0.548149719774708
+          },
+          "equal_pair": {
+            "rank": 0.5643481513020817,
+            "nt": 0.5321883192429492,
+            "conditional": 0.6209123706315436,
+            "raw": 0.5502960503414506,
+            "raw_nt": 0.8571428571428573,
+            "raw_conditional": 0.5586787253983589
+          }
+        },
+        {
+          "omit": "Mocoa",
+          "supported": true,
+          "support": {
+            "comparisons": 120,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 60,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 120,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 60,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5589066489521027,
+            "nt": 0.5394239871219031,
+            "conditional": 0.6092028726167689,
+            "raw": 0.5425480716524722,
+            "raw_nt": 0.8571428571428578,
+            "raw_conditional": 0.5496394169278842
+          },
+          "equal_pair": {
+            "rank": 0.5581937933009959,
+            "nt": 0.5435145242229068,
+            "conditional": 0.607069435511772,
+            "raw": 0.5550644436076022,
+            "raw_nt": 0.8571428571428571,
+            "raw_conditional": 0.5642418508755359
+          }
+        },
+        {
+          "omit": "Paracou",
+          "supported": true,
+          "support": {
+            "comparisons": 124,
+            "pairs": 11,
+            "genera": 5,
+            "blocks": 61,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 124,
+            "pairs": 11,
+            "genera": 5,
+            "blocks": 61,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.6166415636698662,
+            "nt": 0.5968632499476609,
+            "conditional": 0.6954242679208253,
+            "raw": 0.5678553750694,
+            "raw_nt": 0.8000000000000003,
+            "raw_conditional": 0.5848192188367499
+          },
+          "equal_pair": {
+            "rank": 0.6183260633453596,
+            "nt": 0.6110096612052662,
+            "conditional": 0.6936566160213438,
+            "raw": 0.5785779125047893,
+            "raw_nt": 0.8,
+            "raw_conditional": 0.5982223906309866
+          }
+        },
+        {
+          "omit": "Paranapiacaba",
+          "supported": true,
+          "support": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 7,
+            "blocks": 71,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 147,
+            "pairs": 12,
+            "genera": 7,
+            "blocks": 71,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.564055833703469,
+            "nt": 0.5315998401879805,
+            "conditional": 0.6204963373969752,
+            "raw": 0.5408016473440536,
+            "raw_nt": 0.857142857142857,
+            "raw_conditional": 0.5476019219013958
+          },
+          "equal_pair": {
+            "rank": 0.5646071847944149,
+            "nt": 0.539325402320454,
+            "conditional": 0.6197925862873168,
+            "raw": 0.5462475673114063,
+            "raw_nt": 0.8571428571428567,
+            "raw_conditional": 0.5539554951966408
+          }
+        },
+        {
+          "omit": "Pinkaiti",
+          "supported": true,
+          "support": {
+            "comparisons": 95,
+            "pairs": 11,
+            "genera": 6,
+            "blocks": 50,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 95,
+            "pairs": 11,
+            "genera": 6,
+            "blocks": 50,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5609786388054719,
+            "nt": 0.5229176495672161,
+            "conditional": 0.6166123171706671,
+            "raw": 0.5240248595649415,
+            "raw_nt": 0.9999999999999998,
+            "raw_conditional": 0.5240248595649415
+          },
+          "equal_pair": {
+            "rank": 0.5631749301820405,
+            "nt": 0.5298099531753788,
+            "conditional": 0.6192407386901774,
+            "raw": 0.5318597897955915,
+            "raw_nt": 1.0000000000000004,
+            "raw_conditional": 0.5318597897955915
+          }
+        },
+        {
+          "omit": "RioDoce",
+          "supported": true,
+          "support": {
+            "comparisons": 124,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 60,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 124,
+            "pairs": 13,
+            "genera": 7,
+            "blocks": 60,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.5646936292555435,
+            "nt": 0.5307706400108031,
+            "conditional": 0.6218862242535245,
+            "raw": 0.5423409385155656,
+            "raw_nt": 0.857142857142857,
+            "raw_conditional": 0.5493977616014932
+          },
+          "equal_pair": {
+            "rank": 0.5640392797102887,
+            "nt": 0.5383510168844805,
+            "conditional": 0.6189545068213927,
+            "raw": 0.5513516325478334,
+            "raw_nt": 0.8571428571428572,
+            "raw_conditional": 0.5599102379724723
+          }
+        },
+        {
+          "omit": "Rio_Itaya",
+          "supported": true,
+          "support": {
+            "comparisons": 119,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 60,
+            "units": 12
+          },
+          "informative": {
+            "comparisons": 119,
+            "pairs": 12,
+            "genera": 6,
+            "blocks": 60,
+            "units": 12
+          },
+          "equal_genus": {
+            "rank": 0.580721256095754,
+            "nt": 0.5422233971274816,
+            "conditional": 0.6488708464507217,
+            "raw": 0.5408119905326945,
+            "raw_nt": 0.9999999999999993,
+            "raw_conditional": 0.5408119905326945
+          },
+          "equal_pair": {
+            "rank": 0.5795222738072064,
+            "nt": 0.5495338018179025,
+            "conditional": 0.6447086121802522,
+            "raw": 0.5466075541959655,
+            "raw_nt": 1.0000000000000002,
+            "raw_conditional": 0.5466075541959655
+          }
+        },
+        {
+          "omit": "SaltoMorato",
+          "supported": true,
+          "support": {
+            "comparisons": 134,
+            "pairs": 12,
+            "genera": 7,
+            "blocks": 61,
+            "units": 11
+          },
+          "informative": {
+            "comparisons": 134,
+            "pairs": 12,
+            "genera": 7,
+            "blocks": 61,
+            "units": 11
+          },
+          "equal_genus": {
+            "rank": 0.5495883749157108,
+            "nt": 0.5239690508547616,
+            "conditional": 0.5946398930143225,
+            "raw": 0.5188810731476737,
+            "raw_nt": 0.857142857142858,
+            "raw_conditional": 0.522027918672286
+          },
+          "equal_pair": {
+            "rank": 0.5513047168651349,
+            "nt": 0.5337365037318008,
+            "conditional": 0.5961236799552223,
+            "raw": 0.5277622145848552,
+            "raw_nt": 0.8571428571428572,
+            "raw_conditional": 0.5323892503489978
+          }
+        }
+      ],
+      "interior": {
+        "supported": true,
+        "support": {
+          "comparisons": 120,
+          "pairs": 13,
+          "genera": 7,
+          "blocks": 69,
+          "units": 13
+        },
+        "informative": {
+          "comparisons": 120,
+          "pairs": 13,
+          "genera": 7,
+          "blocks": 69,
+          "units": 13
+        },
+        "equal_genus": {
+          "rank": 0.5489390638883912,
+          "nt": 0.5391235862134942,
+          "conditional": 0.590775223232417,
+          "raw": 0.5103345128522538,
+          "raw_nt": 0.8571428571428577,
+          "raw_conditional": 0.5120569316609628
+        },
+        "equal_pair": {
+          "rank": 0.5482526605753361,
+          "nt": 0.5441807519398345,
+          "conditional": 0.588670281709396,
+          "raw": 0.5200521173592498,
+          "raw_nt": 0.8571428571428568,
+          "raw_conditional": 0.5233941369191248
+        }
+      },
+      "interior_mass": 0.8355950357944443,
+      "genus_ledger": [
+        {
+          "genus": "artibeus",
+          "support": {
+            "comparisons": 123,
+            "pairs": 7,
+            "genera": 1,
+            "blocks": 70,
+            "units": 13
+          },
+          "informative": {
+            "comparisons": 123,
+            "pairs": 7,
+            "genera": 1,
+            "blocks": 70,
+            "units": 13
+          },
+          "original_mass": 0.9412564026984366,
+          "rank": 0.552273327397844,
+          "nt": 0.5030848422677131,
+          "conditional": 0.603905590083406,
+          "raw": 0.7563770988637145,
+          "raw_nt": 1.0000000000000002,
+          "raw_conditional": 0.7563770988637144
+        },
+        {
+          "genus": "carollia",
+          "support": {
+            "comparisons": 10,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 10,
+            "units": 5
+          },
+          "informative": {
+            "comparisons": 10,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 10,
+            "units": 5
+          },
+          "original_mass": 0.033738481297405434,
+          "rank": 0.466631342548151,
+          "nt": 0.43376530556319187,
+          "conditional": 0.42307209215701597,
+          "raw": 0.2987559571702668,
+          "raw_nt": 1,
+          "raw_conditional": 0.2987559571702668
+        },
+        {
+          "genus": "phyllostomus",
+          "support": {
+            "comparisons": 6,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 6,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 6,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 6,
+            "units": 4
+          },
+          "original_mass": 0.013441298056094255,
+          "rank": 0.9862722422429153,
+          "nt": 0.9740585754149211,
+          "conditional": 0.9992227926701197,
+          "raw": 0.9999999999999999,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 1
+        },
+        {
+          "genus": "saccopteryx",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "original_mass": 0.0002505797954873215,
+          "rank": 0.42097054540879897,
+          "nt": 0.6558500155915209,
+          "conditional": 0.3795007201152184,
+          "raw": 0,
+          "raw_nt": 1,
+          "raw_conditional": 0
+        },
+        {
+          "genus": "dermanura",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "original_mass": 0.00030465227767142766,
+          "rank": 0.5051899658040527,
+          "nt": 0.23161986907631918,
+          "conditional": 0.5224072564445783,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        {
+          "genus": "sturnira",
+          "support": {
+            "comparisons": 6,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 6,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 6,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 6,
+            "units": 4
+          },
+          "original_mass": 0.009630396999724575,
+          "rank": 0.5160753824900114,
+          "nt": 0.49165214853411077,
+          "conditional": 0.5326966586802093,
+          "raw": 0.23198594024604569,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.23198594024604563
+        },
+        {
+          "genus": "uroderma",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "original_mass": 0.0013781888751802681,
+          "rank": 0.5007119492944483,
+          "nt": 0.431363847685565,
+          "conditional": 0.5016504612017632,
+          "raw": 0.5,
+          "raw_nt": 0,
+          "raw_conditional": null
+        }
+      ]
+    },
+    "bat_acoustic": {
+      "scored": true,
+      "support": {
+        "comparisons": 24,
+        "pairs": 14,
+        "genera": 4,
+        "blocks": 7,
+        "units": 7
+      },
+      "informative": {
+        "comparisons": 21,
+        "pairs": 13,
+        "genera": 4,
+        "blocks": 7,
+        "units": 7
+      },
+      "original": {
+        "rank": 0.6188922410768074,
+        "nt": 0.6347848804113476,
+        "conditional": 0.6872953259374481,
+        "raw": 0.7712264150943399,
+        "raw_nt": 0.9198113207547175,
+        "raw_conditional": 0.7948717948717949
+      },
+      "equal_genus": {
+        "rank": 0.5563126214557574,
+        "nt": 0.4294128438182132,
+        "conditional": 0.6311386519207067,
+        "raw": 0.7407943833464257,
+        "raw_nt": 0.8327769049489394,
+        "raw_conditional": 0.7891463270840702
+      },
+      "equal_pair": {
+        "rank": 0.5639141915338668,
+        "nt": 0.3977799259386071,
+        "conditional": 0.6606772674187968,
+        "raw": 0.6702352472089314,
+        "raw_nt": 0.8171052631578946,
+        "raw_conditional": 0.7083394329771141
+      },
+      "holm": {
+        "equal_genus": 0.2832,
+        "equal_pair": 0.1176
+      },
+      "reference": {
+        "equal_genus": {
+          "obs": 0.5563126214557574,
+          "mean": 0.4996346537371985,
+          "sd": 0.037339713087597266,
+          "p": 0.074,
+          "central95": [
+            0.4336388184908287,
+            0.577129390005699
+          ],
+          "exact_mean": 0.5
+        },
+        "equal_pair": {
+          "obs": 0.5639141915338668,
+          "mean": 0.49989295944535744,
+          "sd": 0.03327612752716333,
+          "p": 0.0294,
+          "central95": [
+            0.43768059628966555,
+            0.5655813468316111
+          ],
+          "exact_mean": 0.5
+        }
+      },
+      "leave_genus": [
+        {
+          "omit": "myotis",
+          "supported": false,
+          "support": {
+            "comparisons": 8,
+            "pairs": 4,
+            "genera": 3,
+            "blocks": 5,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 6,
+            "pairs": 4,
+            "genera": 3,
+            "blocks": 5,
+            "units": 6
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "pipistrellus",
+          "supported": true,
+          "support": {
+            "comparisons": 22,
+            "pairs": 12,
+            "genera": 3,
+            "blocks": 6,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 19,
+            "pairs": 11,
+            "genera": 3,
+            "blocks": 6,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.5717624259791765,
+            "nt": 0.33587355739089636,
+            "conditional": 0.7136590523428968,
+            "raw": 0.6960591777952343,
+            "raw_nt": 0.7770358732652527,
+            "raw_conditional": 0.7523167649536646
+          },
+          "equal_pair": {
+            "rank": 0.5870911735341479,
+            "nt": 0.31574599014609883,
+            "conditional": 0.7758266969403156,
+            "raw": 0.7269803296119086,
+            "raw_nt": 0.756140350877193,
+            "raw_conditional": 0.8001828025029882
+          }
+        },
+        {
+          "omit": "peropteryx",
+          "supported": true,
+          "support": {
+            "comparisons": 21,
+            "pairs": 13,
+            "genera": 3,
+            "blocks": 7,
+            "units": 7
+          },
+          "informative": {
+            "comparisons": 20,
+            "pairs": 12,
+            "genera": 3,
+            "blocks": 7,
+            "units": 7
+          },
+          "equal_genus": {
+            "rank": 0.5804523152943384,
+            "nt": 0.558042192110418,
+            "conditional": 0.6441688754573947,
+            "raw": 0.8824626865671641,
+            "raw_nt": 0.9875621890547264,
+            "raw_conditional": 0.8872795969773299
+          },
+          "equal_pair": {
+            "rank": 0.5905877420651512,
+            "nt": 0.5158649682709431,
+            "conditional": 0.6756035932596466,
+            "raw": 0.7883838383838382,
+            "raw_nt": 0.9666666666666665,
+            "raw_conditional": 0.7983281086729361
+          }
+        },
+        {
+          "omit": "saccopteryx",
+          "supported": true,
+          "support": {
+            "comparisons": 21,
+            "pairs": 13,
+            "genera": 3,
+            "blocks": 7,
+            "units": 7
+          },
+          "informative": {
+            "comparisons": 18,
+            "pairs": 12,
+            "genera": 3,
+            "blocks": 5,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.5579991145274903,
+            "nt": 0.5034413231499153,
+            "conditional": 0.6152053116430796,
+            "raw": 0.6543925111285677,
+            "raw_nt": 0.7770358732652527,
+            "raw_conditional": 0.6986941870261163
+          },
+          "equal_pair": {
+            "rank": 0.5681345412983031,
+            "nt": 0.4612640993104406,
+            "conditional": 0.6477126474836428,
+            "raw": 0.5603136629452419,
+            "raw_nt": 0.756140350877193,
+            "raw_conditional": 0.5797651690923152
+          }
+        }
+      ],
+      "leave_unit": [
+        {
+          "omit": "Aargau",
+          "supported": true,
+          "support": {
+            "comparisons": 9,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 4,
+            "units": 5
+          },
+          "informative": {
+            "comparisons": 7,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 4,
+            "units": 5
+          },
+          "equal_genus": {
+            "rank": 0.5596448506257059,
+            "nt": 0.3431831046252102,
+            "conditional": 0.6737989132385872,
+            "raw": 0.6608187134502924,
+            "raw_nt": 0.7894736842105264,
+            "raw_conditional": 0.7037037037037037
+          },
+          "equal_pair": {
+            "rank": 0.5596448506257059,
+            "nt": 0.3431831046252102,
+            "conditional": 0.6737989132385872,
+            "raw": 0.6608187134502923,
+            "raw_nt": 0.7894736842105263,
+            "raw_conditional": 0.7037037037037036
+          }
+        },
+        {
+          "omit": "Amana",
+          "supported": true,
+          "support": {
+            "comparisons": 20,
+            "pairs": 14,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 19,
+            "pairs": 13,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.5441035478693326,
+            "nt": 0.4389587888069941,
+            "conditional": 0.6004730944998221,
+            "raw": 0.6618470149253732,
+            "raw_nt": 0.9906716417910448,
+            "raw_conditional": 0.6633709981167609
+          },
+          "equal_pair": {
+            "rank": 0.5517051179474419,
+            "nt": 0.40732587092738803,
+            "conditional": 0.626937966964193,
+            "raw": 0.5912878787878788,
+            "raw_nt": 0.975,
+            "raw_conditional": 0.5936285936285937
+          }
+        },
+        {
+          "omit": "BDFFP",
+          "supported": true,
+          "support": {
+            "comparisons": 20,
+            "pairs": 14,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 18,
+            "pairs": 12,
+            "genera": 3,
+            "blocks": 5,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.5693401783493306,
+            "nt": 0.42607745710628303,
+            "conditional": 0.6627407815007542,
+            "raw": 0.7868470149253732,
+            "raw_nt": 0.7406716417910448,
+            "raw_conditional": 0.88727959697733
+          },
+          "equal_pair": {
+            "rank": 0.57694174842744,
+            "nt": 0.39444453922667694,
+            "conditional": 0.6950635406901235,
+            "raw": 0.7162878787878788,
+            "raw_nt": 0.725,
+            "raw_conditional": 0.7983281086729364
+          }
+        },
+        {
+          "omit": "Bavarian",
+          "supported": true,
+          "support": {
+            "comparisons": 18,
+            "pairs": 14,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 15,
+            "pairs": 13,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.5835644519993831,
+            "nt": 0.4129114783008451,
+            "conditional": 0.7023786123438751,
+            "raw": 0.7851973684210527,
+            "raw_nt": 0.8171052631578948,
+            "raw_conditional": 0.8490338164251208
+          },
+          "equal_pair": {
+            "rank": 0.579669461411264,
+            "nt": 0.3963742358548373,
+            "conditional": 0.7009955597629737,
+            "raw": 0.6914473684210526,
+            "raw_nt": 0.8171052631578947,
+            "raw_conditional": 0.7342995169082125
+          }
+        },
+        {
+          "omit": "Belarus_E1",
+          "supported": true,
+          "support": {
+            "comparisons": 23,
+            "pairs": 13,
+            "genera": 4,
+            "blocks": 6,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 20,
+            "pairs": 12,
+            "genera": 4,
+            "blocks": 6,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.5472243100834796,
+            "nt": 0.39082594477752813,
+            "conditional": 0.6208320755428899,
+            "raw": 0.5220443833464258,
+            "raw_nt": 0.8327769049489394,
+            "raw_conditional": 0.5264709350312463
+          },
+          "equal_pair": {
+            "rank": 0.5587208707497081,
+            "nt": 0.37573026934392995,
+            "conditional": 0.6562846423106709,
+            "raw": 0.5452352472089314,
+            "raw_nt": 0.8171052631578944,
+            "raw_conditional": 0.5553603669545698
+          }
+        },
+        {
+          "omit": "Nouragues",
+          "supported": true,
+          "support": {
+            "comparisons": 20,
+            "pairs": 14,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 18,
+            "pairs": 12,
+            "genera": 3,
+            "blocks": 5,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.5551667448257501,
+            "nt": 0.420718062230622,
+            "conditional": 0.631125211342863,
+            "raw": 0.7868470149253732,
+            "raw_nt": 0.7406716417910448,
+            "raw_conditional": 0.88727959697733
+          },
+          "equal_pair": {
+            "rank": 0.5627683149038595,
+            "nt": 0.38908514435101593,
+            "conditional": 0.6613228256466985,
+            "raw": 0.7162878787878788,
+            "raw_nt": 0.725,
+            "raw_conditional": 0.7983281086729364
+          }
+        },
+        {
+          "omit": "Thayatal",
+          "supported": true,
+          "support": {
+            "comparisons": 10,
+            "pairs": 6,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "informative": {
+            "comparisons": 8,
+            "pairs": 6,
+            "genera": 4,
+            "blocks": 5,
+            "units": 6
+          },
+          "equal_genus": {
+            "rank": 0.537109736233596,
+            "nt": 0.4473515479184584,
+            "conditional": 0.5829543038495538,
+            "raw": 0.7456140350877192,
+            "raw_nt": 0.8421052631578946,
+            "raw_conditional": 0.7916666666666665
+          },
+          "equal_pair": {
+            "rank": 0.537109736233596,
+            "nt": 0.4473515479184584,
+            "conditional": 0.5829543038495538,
+            "raw": 0.7456140350877192,
+            "raw_nt": 0.8421052631578946,
+            "raw_conditional": 0.7916666666666665
+          }
+        }
+      ],
+      "interior": {
+        "supported": true,
+        "support": {
+          "comparisons": 9,
+          "pairs": 7,
+          "genera": 3,
+          "blocks": 6,
+          "units": 7
+        },
+        "informative": {
+          "comparisons": 9,
+          "pairs": 7,
+          "genera": 3,
+          "blocks": 6,
+          "units": 7
+        },
+        "equal_genus": {
+          "rank": 0.6007005455051612,
+          "nt": 0.5463697548085958,
+          "conditional": 0.6843084186467067,
+          "raw": 0.9583333333333333,
+          "raw_nt": 1,
+          "raw_conditional": 0.9583333333333333
+        },
+        "equal_pair": {
+          "rank": 0.5822429080273556,
+          "nt": 0.5170293990068291,
+          "conditional": 0.6590681461931128,
+          "raw": 0.8333333333333333,
+          "raw_nt": 0.9999999999999998,
+          "raw_conditional": 0.8333333333333333
+        }
+      },
+      "interior_mass": 0.4316037735849056,
+      "genus_ledger": [
+        {
+          "genus": "myotis",
+          "support": {
+            "comparisons": 16,
+            "pairs": 10,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 15,
+            "pairs": 9,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "original_mass": 0.6320754716981132,
+          "rank": 0.6801405957569573,
+          "nt": 0.7567684674079834,
+          "conditional": 0.7380392465002658,
+          "raw": 0.7723880597014927,
+          "raw_nt": 0.9626865671641793,
+          "raw_conditional": 0.7829457364341086
+        },
+        {
+          "genus": "pipistrellus",
+          "support": {
+            "comparisons": 2,
+            "pairs": 2,
+            "genera": 1,
+            "blocks": 2,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 2,
+            "pairs": 2,
+            "genera": 1,
+            "blocks": 2,
+            "units": 3
+          },
+          "original_mass": 0.18867924528301885,
+          "rank": 0.5099632078855,
+          "nt": 0.7100307031001633,
+          "conditional": 0.5140320803621565,
+          "raw": 0.875,
+          "raw_nt": 1,
+          "raw_conditional": 0.875
+        },
+        {
+          "genus": "peropteryx",
+          "support": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "original_mass": 0.08962264150943397,
+          "rank": 0.48389353994001394,
+          "nt": 0.043524798941599115,
+          "conditional": 0.12994751379328706,
+          "raw": 0.3157894736842105,
+          "raw_nt": 0.3684210526315789,
+          "raw_conditional": -1.1102230246251565e-16
+        },
+        {
+          "genus": "saccopteryx",
+          "support": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "original_mass": 0.08962264150943397,
+          "rank": 0.5512531422405581,
+          "nt": 0.20732740582310663,
+          "conditional": 0.7472087181966077,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        }
+      ]
+    },
+    "B2": {
+      "scored": false,
+      "support": {
+        "comparisons": 6,
+        "pairs": 4,
+        "genera": 2,
+        "blocks": 4,
+        "units": 4
+      },
+      "informative": {
+        "comparisons": 6,
+        "pairs": 4,
+        "genera": 2,
+        "blocks": 4,
+        "units": 4
+      },
+      "original": {
+        "rank": 0.8210848620693606,
+        "nt": 0.7469150694333606,
+        "conditional": 0.9298813549349705,
+        "raw": 1.0000000000000002,
+        "raw_nt": 1.0000000000000002,
+        "raw_conditional": 1
+      },
+      "equal_genus": {
+        "rank": 0.833809540028172,
+        "nt": 0.7620592838930851,
+        "conditional": 0.9380361831206357,
+        "raw": 0.9999999999999999,
+        "raw_nt": 0.9999999999999999,
+        "raw_conditional": 1
+      },
+      "equal_pair": {
+        "rank": 0.850712397147778,
+        "nt": 0.77063396991945,
+        "conditional": 0.9550959480600576,
+        "raw": 0.9999999999999999,
+        "raw_nt": 0.9999999999999999,
+        "raw_conditional": 1
+      },
+      "genus_ledger": [
+        {
+          "genus": "Archaeoprepona",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "original_mass": 0.4144736842105264,
+          "rank": 0.9081999650181469,
+          "nt": 0.8505946915037826,
+          "conditional": 0.9798994974874371,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        {
+          "genus": "Forsterinaria",
+          "support": {
+            "comparisons": 5,
+            "pairs": 3,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 5,
+            "pairs": 3,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "original_mass": 0.5855263157894738,
+          "rank": 0.759419115038197,
+          "nt": 0.6735238762823874,
+          "conditional": 0.8851669171256384,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        }
+      ]
+    },
+    "B4_banana": {
+      "scored": false,
+      "support": {
+        "comparisons": 3,
+        "pairs": 1,
+        "genera": 1,
+        "blocks": 3,
+        "units": 3
+      },
+      "informative": {
+        "comparisons": 1,
+        "pairs": 1,
+        "genera": 1,
+        "blocks": 1,
+        "units": 2
+      },
+      "original": {
+        "rank": 0.6033342633122991,
+        "nt": 0.20931798115342523,
+        "conditional": 0.9936712208998304,
+        "raw": 0.6111111111111112,
+        "raw_nt": 0.2222222222222222,
+        "raw_conditional": 1.0000000000000002
+      },
+      "equal_genus": {
+        "rank": 0.6033342633122991,
+        "nt": 0.20931798115342523,
+        "conditional": 0.9936712208998304,
+        "raw": 0.6111111111111112,
+        "raw_nt": 0.2222222222222222,
+        "raw_conditional": 1.0000000000000002
+      },
+      "equal_pair": {
+        "rank": 0.6033342633122991,
+        "nt": 0.20931798115342523,
+        "conditional": 0.9936712208998304,
+        "raw": 0.6111111111111112,
+        "raw_nt": 0.2222222222222222,
+        "raw_conditional": 1.0000000000000002
+      },
+      "genus_ledger": [
+        {
+          "genus": "Hamadryas",
+          "support": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 2
+          },
+          "original_mass": 1,
+          "rank": 0.6033342633122991,
+          "nt": 0.20931798115342523,
+          "conditional": 0.9936712208998304,
+          "raw": 0.6111111111111112,
+          "raw_nt": 0.2222222222222222,
+          "raw_conditional": 1.0000000000000002
+        }
+      ]
+    },
+    "M2": {
+      "scored": true,
+      "support": {
+        "comparisons": 12,
+        "pairs": 10,
+        "genera": 5,
+        "blocks": 3,
+        "units": 3
+      },
+      "informative": {
+        "comparisons": 11,
+        "pairs": 9,
+        "genera": 4,
+        "blocks": 3,
+        "units": 3
+      },
+      "original": {
+        "rank": 0.6010044293137711,
+        "nt": 0.56000678658029,
+        "conditional": 0.6803628665476713,
+        "raw": 0.8143564356435646,
+        "raw_nt": 0.9257425742574261,
+        "raw_conditional": 0.8395721925133691
+      },
+      "equal_genus": {
+        "rank": 0.6072717668299265,
+        "nt": 0.5376300780449398,
+        "conditional": 0.6995270934617608,
+        "raw": 0.854198473282443,
+        "raw_nt": 0.8000000000000003,
+        "raw_conditional": 0.9427480916030536
+      },
+      "equal_pair": {
+        "rank": 0.6068627220794439,
+        "nt": 0.545569042308663,
+        "conditional": 0.6958738744178686,
+        "raw": 0.8333333333333333,
+        "raw_nt": 0.8,
+        "raw_conditional": 0.9166666666666665
+      },
+      "holm": {
+        "equal_genus": 0.2832,
+        "equal_pair": 0.2316
+      },
+      "reference": {
+        "equal_genus": {
+          "obs": 0.6072717668299265,
+          "mean": 0.49853140786749806,
+          "sd": 0.08607403223960326,
+          "p": 0.1158,
+          "central95": [
+            0.3362448934255027,
+            0.6630179726528662
+          ],
+          "exact_mean": 0.5
+        },
+        "equal_pair": {
+          "obs": 0.6068627220794439,
+          "mean": 0.49848497820800747,
+          "sd": 0.0866578767586707,
+          "p": 0.1158,
+          "central95": [
+            0.33491126590726084,
+            0.6643367922022715
+          ],
+          "exact_mean": 0.5
+        }
+      },
+      "leave_genus": [
+        {
+          "omit": "Idaea",
+          "supported": true,
+          "support": {
+            "comparisons": 11,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 11,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 3,
+            "units": 3
+          },
+          "equal_genus": {
+            "rank": 0.634089708537408,
+            "nt": 0.6720375975561748,
+            "conditional": 0.6995270934617607,
+            "raw": 0.9427480916030533,
+            "raw_nt": 0.9999999999999998,
+            "raw_conditional": 0.9427480916030534
+          },
+          "equal_pair": {
+            "rank": 0.6335784025993048,
+            "nt": 0.6819613028858288,
+            "conditional": 0.6958738744178684,
+            "raw": 0.9166666666666665,
+            "raw_nt": 0.9999999999999998,
+            "raw_conditional": 0.9166666666666666
+          }
+        },
+        {
+          "omit": "Noctua",
+          "supported": false,
+          "support": {
+            "comparisons": 4,
+            "pairs": 4,
+            "genera": 4,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 3,
+            "pairs": 3,
+            "genera": 3,
+            "blocks": 2,
+            "units": 2
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "Eilema",
+          "supported": true,
+          "support": {
+            "comparisons": 11,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 10,
+            "pairs": 8,
+            "genera": 3,
+            "blocks": 3,
+            "units": 3
+          },
+          "equal_genus": {
+            "rank": 0.6134401283439403,
+            "nt": 0.5037021409835162,
+            "conditional": 0.7252127182196209,
+            "raw": 0.8177480916030534,
+            "raw_nt": 0.7500000000000001,
+            "raw_conditional": 0.9236641221374045
+          },
+          "equal_pair": {
+            "rank": 0.6129288224058373,
+            "nt": 0.5136258463131703,
+            "conditional": 0.7198659261726129,
+            "raw": 0.7916666666666667,
+            "raw_nt": 0.7500000000000001,
+            "raw_conditional": 0.888888888888889
+          }
+        },
+        {
+          "omit": "Amphipyra",
+          "supported": true,
+          "support": {
+            "comparisons": 11,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 10,
+            "pairs": 8,
+            "genera": 3,
+            "blocks": 3,
+            "units": 3
+          },
+          "equal_genus": {
+            "rank": 0.616371506960476,
+            "nt": 0.5006851659325913,
+            "conditional": 0.7324245152015219,
+            "raw": 0.8177480916030534,
+            "raw_nt": 0.7500000000000001,
+            "raw_conditional": 0.9236641221374045
+          },
+          "equal_pair": {
+            "rank": 0.615860201022373,
+            "nt": 0.5106088712622454,
+            "conditional": 0.7269059696044098,
+            "raw": 0.7916666666666667,
+            "raw_nt": 0.7500000000000001,
+            "raw_conditional": 0.888888888888889
+          }
+        },
+        {
+          "omit": "Xestia",
+          "supported": true,
+          "support": {
+            "comparisons": 11,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 10,
+            "pairs": 8,
+            "genera": 3,
+            "blocks": 3,
+            "units": 3
+          },
+          "equal_genus": {
+            "rank": 0.5630422013407114,
+            "nt": 0.48061968765023144,
+            "conditional": 0.6311685787341071,
+            "raw": 0.8177480916030533,
+            "raw_nt": 0.7499999999999998,
+            "raw_conditional": 0.9236641221374045
+          },
+          "equal_pair": {
+            "rank": 0.5625308954026084,
+            "nt": 0.49054339297988553,
+            "conditional": 0.627472709443204,
+            "raw": 0.7916666666666665,
+            "raw_nt": 0.7499999999999998,
+            "raw_conditional": 0.8888888888888888
+          }
+        }
+      ],
+      "leave_unit": [
+        {
+          "omit": "1",
+          "supported": false,
+          "support": {
+            "comparisons": 10,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 2,
+            "units": 2
+          },
+          "informative": {
+            "comparisons": 10,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 2,
+            "units": 2
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "2",
+          "supported": false,
+          "support": {
+            "comparisons": 10,
+            "pairs": 9,
+            "genera": 4,
+            "blocks": 2,
+            "units": 2
+          },
+          "informative": {
+            "comparisons": 9,
+            "pairs": 8,
+            "genera": 3,
+            "blocks": 2,
+            "units": 2
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "3",
+          "supported": false,
+          "support": {
+            "comparisons": 4,
+            "pairs": 3,
+            "genera": 3,
+            "blocks": 2,
+            "units": 2
+          },
+          "informative": {
+            "comparisons": 3,
+            "pairs": 2,
+            "genera": 2,
+            "blocks": 2,
+            "units": 2
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        }
+      ],
+      "interior": {
+        "supported": true,
+        "support": {
+          "comparisons": 10,
+          "pairs": 9,
+          "genera": 4,
+          "blocks": 3,
+          "units": 3
+        },
+        "informative": {
+          "comparisons": 10,
+          "pairs": 9,
+          "genera": 4,
+          "blocks": 3,
+          "units": 3
+        },
+        "equal_genus": {
+          "rank": 0.6332653156176502,
+          "nt": 0.6745751659427582,
+          "conditional": 0.6975544347699254,
+          "raw": 0.9285714285714285,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.9285714285714286
+        },
+        "equal_pair": {
+          "rank": 0.6332596281244545,
+          "nt": 0.6802950103970553,
+          "conditional": 0.695885058816876,
+          "raw": 0.9166666666666665,
+          "raw_nt": 0.9999999999999998,
+          "raw_conditional": 0.9166666666666666
+        }
+      },
+      "interior_mass": 0.7970297029702971,
+      "genus_ledger": [
+        {
+          "genus": "Idaea",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 1
+          },
+          "informative": {
+            "comparisons": 0,
+            "pairs": 0,
+            "genera": 0,
+            "blocks": 0,
+            "units": 0
+          },
+          "original_mass": 0.07425742574257427,
+          "rank": 0.5,
+          "nt": 0,
+          "conditional": null,
+          "raw": 0.5,
+          "raw_nt": 0,
+          "raw_conditional": null
+        },
+        {
+          "genus": "Noctua",
+          "support": {
+            "comparisons": 8,
+            "pairs": 6,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 8,
+            "pairs": 6,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "original_mass": 0.6485148514851485,
+          "rank": 0.5986976782812476,
+          "nt": 0.5637271978159579,
+          "conditional": 0.6750805685154645,
+          "raw": 0.7709923664122137,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.7709923664122138
+        },
+        {
+          "genus": "Eilema",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 1
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 1
+          },
+          "original_mass": 0.12871287128712874,
+          "rank": 0.5825983207738703,
+          "nt": 0.6733418262906339,
+          "conditional": 0.6226692261624314,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        {
+          "genus": "Amphipyra",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 1
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 1
+          },
+          "original_mass": 0.07425742574257427,
+          "rank": 0.5708728063077272,
+          "nt": 0.6854097264943336,
+          "conditional": 0.6034021017913189,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        {
+          "genus": "Xestia",
+          "support": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 1
+          },
+          "informative": {
+            "comparisons": 1,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 1,
+            "units": 1
+          },
+          "original_mass": 0.07425742574257427,
+          "rank": 0.7841900287867867,
+          "nt": 0.7656716396237732,
+          "conditional": 0.8711643661327573,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        }
+      ]
+    },
+    "N6": {
+      "scored": true,
+      "support": {
+        "comparisons": 11,
+        "pairs": 5,
+        "genera": 3,
+        "blocks": 7,
+        "units": 5
+      },
+      "informative": {
+        "comparisons": 11,
+        "pairs": 5,
+        "genera": 3,
+        "blocks": 7,
+        "units": 5
+      },
+      "original": {
+        "rank": 0.49404622489393035,
+        "nt": 0.5353773738745334,
+        "conditional": 0.48887929263244334,
+        "raw": 0.4987692706309109,
+        "raw_nt": 1.0000000000000004,
+        "raw_conditional": 0.4987692706309109
+      },
+      "equal_genus": {
+        "rank": 0.5408162721355579,
+        "nt": 0.5479793443861336,
+        "conditional": 0.5744850559673591,
+        "raw": 0.4962669529822073,
+        "raw_nt": 0.9999999999999999,
+        "raw_conditional": 0.4962669529822073
+      },
+      "equal_pair": {
+        "rank": 0.5836024482034738,
+        "nt": 0.6098770811383681,
+        "conditional": 0.6370808164284931,
+        "raw": 0.553860224710312,
+        "raw_nt": 0.9999999999999999,
+        "raw_conditional": 0.553860224710312
+      },
+      "holm": {
+        "equal_genus": 0.299,
+        "equal_pair": 0.2316
+      },
+      "reference": {
+        "equal_genus": {
+          "obs": 0.5408162721355579,
+          "mean": 0.5004303850101255,
+          "sd": 0.08220921423084668,
+          "p": 0.299,
+          "central95": [
+            0.3632321891517537,
+            0.6755652883255091
+          ],
+          "exact_mean": 0.5
+        },
+        "equal_pair": {
+          "obs": 0.5836024482034738,
+          "mean": 0.5001282277265566,
+          "sd": 0.08749052676973543,
+          "p": 0.1878,
+          "central95": [
+            0.3561101155603442,
+            0.6783271815248025
+          ],
+          "exact_mean": 0.5
+        }
+      },
+      "leave_genus": [
+        {
+          "omit": "Azteca",
+          "supported": false,
+          "support": {
+            "comparisons": 8,
+            "pairs": 4,
+            "genera": 2,
+            "blocks": 5,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 8,
+            "pairs": 4,
+            "genera": 2,
+            "blocks": 5,
+            "units": 4
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "Crematogaster",
+          "supported": false,
+          "support": {
+            "comparisons": 8,
+            "pairs": 4,
+            "genera": 2,
+            "blocks": 5,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 8,
+            "pairs": 4,
+            "genera": 2,
+            "blocks": 5,
+            "units": 4
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "Pheidole",
+          "supported": false,
+          "support": {
+            "comparisons": 6,
+            "pairs": 2,
+            "genera": 2,
+            "blocks": 5,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 6,
+            "pairs": 2,
+            "genera": 2,
+            "blocks": 5,
+            "units": 4
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        }
+      ],
+      "leave_unit": [
+        {
+          "omit": "B1",
+          "supported": true,
+          "support": {
+            "comparisons": 9,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 5,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 9,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 5,
+            "units": 4
+          },
+          "equal_genus": {
+            "rank": 0.5406081289406375,
+            "nt": 0.5391024427250085,
+            "conditional": 0.5753254404401787,
+            "raw": 0.3382209759707131,
+            "raw_nt": 0.9999999999999999,
+            "raw_conditional": 0.3382209759707131
+          },
+          "equal_pair": {
+            "rank": 0.5833943050085533,
+            "nt": 0.6010001794772429,
+            "conditional": 0.6387592015048824,
+            "raw": 0.3958142476988178,
+            "raw_nt": 0.9999999999999999,
+            "raw_conditional": 0.3958142476988178
+          }
+        },
+        {
+          "omit": "C1",
+          "supported": false,
+          "support": {
+            "comparisons": 3,
+            "pairs": 3,
+            "genera": 3,
+            "blocks": 3,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 3,
+            "pairs": 3,
+            "genera": 3,
+            "blocks": 3,
+            "units": 4
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "C2",
+          "supported": true,
+          "support": {
+            "comparisons": 9,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 5,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 9,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 5,
+            "units": 4
+          },
+          "equal_genus": {
+            "rank": 0.46274869235857646,
+            "nt": 0.579573011877237,
+            "conditional": 0.43572629008247543,
+            "raw": 0.36046448384640484,
+            "raw_nt": 0.9999999999999999,
+            "raw_conditional": 0.36046448384640484
+          },
+          "equal_pair": {
+            "rank": 0.5055348684264924,
+            "nt": 0.6414707486294714,
+            "conditional": 0.5086284034592659,
+            "raw": 0.4180577555745096,
+            "raw_nt": 0.9999999999999999,
+            "raw_conditional": 0.4180577555745096
+          }
+        },
+        {
+          "omit": "C3",
+          "supported": false,
+          "support": {
+            "comparisons": 7,
+            "pairs": 3,
+            "genera": 3,
+            "blocks": 5,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 7,
+            "pairs": 3,
+            "genera": 3,
+            "blocks": 5,
+            "units": 4
+          },
+          "equal_genus": null,
+          "equal_pair": null
+        },
+        {
+          "omit": "I1",
+          "supported": true,
+          "support": {
+            "comparisons": 5,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 3,
+            "units": 4
+          },
+          "informative": {
+            "comparisons": 5,
+            "pairs": 5,
+            "genera": 3,
+            "blocks": 3,
+            "units": 4
+          },
+          "equal_genus": {
+            "rank": 0.5846345906285967,
+            "nt": 0.5338392896390455,
+            "conditional": 0.6585394561082647,
+            "raw": 0.6666666666666667,
+            "raw_nt": 1,
+            "raw_conditional": 0.6666666666666667
+          },
+          "equal_pair": {
+            "rank": 0.5846345906285966,
+            "nt": 0.5338392896390454,
+            "conditional": 0.6585394561082646,
+            "raw": 0.6666666666666667,
+            "raw_nt": 1,
+            "raw_conditional": 0.6666666666666667
+          }
+        }
+      ],
+      "interior": {
+        "supported": true,
+        "support": {
+          "comparisons": 9,
+          "pairs": 5,
+          "genera": 3,
+          "blocks": 6,
+          "units": 5
+        },
+        "informative": {
+          "comparisons": 9,
+          "pairs": 5,
+          "genera": 3,
+          "blocks": 6,
+          "units": 5
+        },
+        "equal_genus": {
+          "rank": 0.4839353534053773,
+          "nt": 0.5006860868364658,
+          "conditional": 0.46791473336891476,
+          "raw": 0.36046448384640484,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.36046448384640484
+        },
+        "equal_pair": {
+          "rank": 0.5267215294732932,
+          "nt": 0.5625838235887002,
+          "conditional": 0.5474978631679056,
+          "raw": 0.4180577555745096,
+          "raw_nt": 1,
+          "raw_conditional": 0.4180577555745096
+        }
+      },
+      "interior_mass": 0.9174763570410676,
+      "genus_ledger": [
+        {
+          "genus": "Azteca",
+          "support": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "original_mass": 0.6311698406529345,
+          "rank": 0.4201334919509666,
+          "nt": 0.5368873656159759,
+          "conditional": 0.3512415952321735,
+          "raw": 0.47413793103448276,
+          "raw_nt": 1,
+          "raw_conditional": 0.47413793103448276
+        },
+        {
+          "genus": "Crematogaster",
+          "support": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 3,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "original_mass": 0.12242518460940541,
+          "rank": 0.5435227899097362,
+          "nt": 0.6152013228936306,
+          "conditional": 0.5707456052029026,
+          "raw": 0.4074074074074074,
+          "raw_nt": 1,
+          "raw_conditional": 0.4074074074074074
+        },
+        {
+          "genus": "Pheidole",
+          "support": {
+            "comparisons": 5,
+            "pairs": 3,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "informative": {
+            "comparisons": 5,
+            "pairs": 3,
+            "genera": 1,
+            "blocks": 3,
+            "units": 3
+          },
+          "original_mass": 0.2464049747376604,
+          "rank": 0.6587925345459708,
+          "nt": 0.4918493446487945,
+          "conditional": 0.8228479132352138,
+          "raw": 0.6072555205047319,
+          "raw_nt": 1,
+          "raw_conditional": 0.6072555205047319
+        }
+      ]
+    },
+    "P1": {
+      "scored": false,
+      "support": {
+        "comparisons": 36,
+        "pairs": 1,
+        "genera": 1,
+        "blocks": 36,
+        "units": 9
+      },
+      "informative": {
+        "comparisons": 0,
+        "pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "units": 0
+      },
+      "original": {
+        "rank": 0.49999999999999994,
+        "nt": 0,
+        "conditional": null,
+        "raw": 0.49999999999999994,
+        "raw_nt": 0,
+        "raw_conditional": null
+      },
+      "equal_genus": {
+        "rank": 0.49999999999999994,
+        "nt": 0,
+        "conditional": null,
+        "raw": 0.49999999999999994,
+        "raw_nt": 0,
+        "raw_conditional": null
+      },
+      "equal_pair": {
+        "rank": 0.49999999999999994,
+        "nt": 0,
+        "conditional": null,
+        "raw": 0.49999999999999994,
+        "raw_nt": 0,
+        "raw_conditional": null
+      },
+      "genus_ledger": [
+        {
+          "genus": "Ramphastos",
+          "support": {
+            "comparisons": 36,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 36,
+            "units": 9
+          },
+          "informative": {
+            "comparisons": 0,
+            "pairs": 0,
+            "genera": 0,
+            "blocks": 0,
+            "units": 0
+          },
+          "original_mass": 1,
+          "rank": 0.49999999999999994,
+          "nt": 0,
+          "conditional": null,
+          "raw": 0.49999999999999994,
+          "raw_nt": 0,
+          "raw_conditional": null
+        }
+      ]
+    },
+    "H1": {
+      "scored": false,
+      "support": {
+        "comparisons": 10,
+        "pairs": 1,
+        "genera": 1,
+        "blocks": 10,
+        "units": 5
+      },
+      "informative": {
+        "comparisons": 10,
+        "pairs": 1,
+        "genera": 1,
+        "blocks": 10,
+        "units": 5
+      },
+      "original": {
+        "rank": 0.5141945808397997,
+        "nt": 0.5643403600153548,
+        "conditional": 0.5251525176037622,
+        "raw": 0.4571428571428572,
+        "raw_nt": 1.0000000000000002,
+        "raw_conditional": 0.4571428571428572
+      },
+      "equal_genus": {
+        "rank": 0.5141945808397997,
+        "nt": 0.5643403600153548,
+        "conditional": 0.5251525176037622,
+        "raw": 0.4571428571428572,
+        "raw_nt": 1.0000000000000002,
+        "raw_conditional": 0.4571428571428572
+      },
+      "equal_pair": {
+        "rank": 0.5141945808397997,
+        "nt": 0.5643403600153548,
+        "conditional": 0.5251525176037622,
+        "raw": 0.4571428571428572,
+        "raw_nt": 1.0000000000000002,
+        "raw_conditional": 0.4571428571428572
+      },
+      "genus_ledger": [
+        {
+          "genus": "Phaethornis",
+          "support": {
+            "comparisons": 10,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 10,
+            "units": 5
+          },
+          "informative": {
+            "comparisons": 10,
+            "pairs": 1,
+            "genera": 1,
+            "blocks": 10,
+            "units": 5
+          },
+          "original_mass": 1,
+          "rank": 0.5141945808397997,
+          "nt": 0.5643403600153548,
+          "conditional": 0.5251525176037622,
+          "raw": 0.4571428571428572,
+          "raw_nt": 1.0000000000000002,
+          "raw_conditional": 0.4571428571428572
+        }
+      ]
+    }
+  },
+  "sensitivities": {
+    "bat_capture": {
+      "m5": {
+        "scored": true,
+        "support": {
+          "comparisons": 62,
+          "pairs": 10,
+          "genera": 5,
+          "blocks": 43,
+          "units": 11
+        },
+        "equal_genus": {
+          "rank": 0.5604992225155518,
+          "nt": 0.4883475591577437,
+          "conditional": 0.6238855839064605,
+          "raw": 0.6324462170204577,
+          "raw_nt": 1.0000000000000007,
+          "raw_conditional": 0.6324462170204576
+        },
+        "equal_pair": {
+          "rank": 0.5520258923638416,
+          "nt": 0.4871567216082131,
+          "conditional": 0.6067949800468574,
+          "raw": 0.6105363984674327,
+          "raw_nt": 0.9999999999999997,
+          "raw_conditional": 0.6105363984674327
+        }
+      },
+      "m10": {
+        "scored": true,
+        "support": {
+          "comparisons": 62,
+          "pairs": 10,
+          "genera": 5,
+          "blocks": 43,
+          "units": 11
+        },
+        "equal_genus": {
+          "rank": 0.5380210584155884,
+          "nt": 0.6641557726090652,
+          "conditional": 0.5572472001052204,
+          "raw": 0.6324462170204577,
+          "raw_nt": 1.0000000000000007,
+          "raw_conditional": 0.6324462170204576
+        },
+        "equal_pair": {
+          "rank": 0.5174251029586838,
+          "nt": 0.6618109740988293,
+          "conditional": 0.5263294258340323,
+          "raw": 0.6105363984674327,
+          "raw_nt": 0.9999999999999997,
+          "raw_conditional": 0.6105363984674327
+        }
+      }
+    },
+    "bat_acoustic": {
+      "m5": {
+        "scored": true,
+        "support": {
+          "comparisons": 7,
+          "pairs": 5,
+          "genera": 4,
+          "blocks": 5,
+          "units": 6
+        },
+        "equal_genus": {
+          "rank": 0.5919511378781724,
+          "nt": 0.4219908715813885,
+          "conditional": 0.7178984050853764,
+          "raw": 0.5,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.5
+        },
+        "equal_pair": {
+          "rank": 0.583529815784914,
+          "nt": 0.40534320645428007,
+          "conditional": 0.7060718286500642,
+          "raw": 0.5,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.5
+        }
+      },
+      "m10": {
+        "scored": true,
+        "support": {
+          "comparisons": 7,
+          "pairs": 5,
+          "genera": 4,
+          "blocks": 5,
+          "units": 6
+        },
+        "equal_genus": {
+          "rank": 0.6086969704006611,
+          "nt": 0.5910666018882249,
+          "conditional": 0.6838996993797604,
+          "raw": 0.5,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.5
+        },
+        "equal_pair": {
+          "rank": 0.6052164915001441,
+          "nt": 0.5848463061276387,
+          "conditional": 0.6799045157638071,
+          "raw": 0.5,
+          "raw_nt": 0.9999999999999999,
+          "raw_conditional": 0.5
+        }
+      }
+    },
+    "B2": {
+      "m5": {
+        "scored": false,
+        "support": {
+          "comparisons": 1,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 1,
+          "units": 2
+        },
+        "equal_genus": {
+          "rank": 0.6794380311673587,
+          "nt": 0.4432708065783263,
+          "conditional": 0.9048045314611799,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        "equal_pair": {
+          "rank": 0.6794380311673587,
+          "nt": 0.4432708065783263,
+          "conditional": 0.9048045314611799,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        }
+      },
+      "m10": {
+        "scored": false,
+        "support": {
+          "comparisons": 1,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 1,
+          "units": 2
+        },
+        "equal_genus": {
+          "rank": 0.8483143142631275,
+          "nt": 0.7514119376598495,
+          "conditional": 0.9635464208193124,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        "equal_pair": {
+          "rank": 0.8483143142631275,
+          "nt": 0.7514119376598495,
+          "conditional": 0.9635464208193124,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        }
+      }
+    },
+    "B4_banana": {
+      "m5": {
+        "scored": false,
+        "support": {
+          "comparisons": 1,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 1,
+          "units": 2
+        },
+        "equal_genus": {
+          "rank": 0.9650041849053463,
+          "nt": 0.9419309151904136,
+          "conditional": 0.9936712208998306,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        "equal_pair": {
+          "rank": 0.9650041849053463,
+          "nt": 0.9419309151904136,
+          "conditional": 0.9936712208998306,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        }
+      },
+      "m10": {
+        "scored": false,
+        "support": {
+          "comparisons": 1,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 1,
+          "units": 2
+        },
+        "equal_genus": {
+          "rank": 0.9980002724004927,
+          "nt": 0.9967434292684068,
+          "conditional": 0.9996273441862734,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        "equal_pair": {
+          "rank": 0.9980002724004927,
+          "nt": 0.9967434292684068,
+          "conditional": 0.9996273441862734,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        }
+      }
+    },
+    "M2": {
+      "m5": {
+        "scored": false,
+        "support": {
+          "comparisons": 5,
+          "pairs": 3,
+          "genera": 1,
+          "blocks": 3,
+          "units": 3
+        },
+        "equal_genus": {
+          "rank": 0.643254112832092,
+          "nt": 0.5741579627616402,
+          "conditional": 0.7495029628136733,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        "equal_pair": {
+          "rank": 0.664645661436598,
+          "nt": 0.6215128857484279,
+          "conditional": 0.7649110987269896,
+          "raw": 0.9999999999999998,
+          "raw_nt": 0.9999999999999998,
+          "raw_conditional": 0.9999999999999999
+        }
+      },
+      "m10": {
+        "scored": false,
+        "support": {
+          "comparisons": 5,
+          "pairs": 3,
+          "genera": 1,
+          "blocks": 3,
+          "units": 3
+        },
+        "equal_genus": {
+          "rank": 0.7602865814142604,
+          "nt": 0.7318249631095722,
+          "conditional": 0.8556678092918362,
+          "raw": 1,
+          "raw_nt": 1,
+          "raw_conditional": 1
+        },
+        "equal_pair": {
+          "rank": 0.775910493822703,
+          "nt": 0.7740127241354016,
+          "conditional": 0.8564676460983305,
+          "raw": 0.9999999999999998,
+          "raw_nt": 0.9999999999999998,
+          "raw_conditional": 0.9999999999999999
+        }
+      }
+    },
+    "N6": {
+      "scored": false,
+      "reason": "G1 m10 support stop",
+      "support": {
+        "cells": 17,
+        "panels": 5,
+        "contexts": 4,
+        "context_units": 4,
+        "participating_taxa": 3,
+        "distinct_pairs": 2,
+        "comparisons": 4
+      }
+    },
+    "P1": {
+      "m5": {
+        "scored": false,
+        "support": {
+          "comparisons": 3,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 3,
+          "units": 3
+        },
+        "equal_genus": {
+          "rank": 0.5,
+          "nt": 0,
+          "conditional": null,
+          "raw": 0.5,
+          "raw_nt": 0,
+          "raw_conditional": null
+        },
+        "equal_pair": {
+          "rank": 0.5,
+          "nt": 0,
+          "conditional": null,
+          "raw": 0.5,
+          "raw_nt": 0,
+          "raw_conditional": null
+        }
+      },
+      "m10": {
+        "scored": false,
+        "support": {
+          "comparisons": 3,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 3,
+          "units": 3
+        },
+        "equal_genus": {
+          "rank": 0.5,
+          "nt": 0,
+          "conditional": null,
+          "raw": 0.5,
+          "raw_nt": 0,
+          "raw_conditional": null
+        },
+        "equal_pair": {
+          "rank": 0.5,
+          "nt": 0,
+          "conditional": null,
+          "raw": 0.5,
+          "raw_nt": 0,
+          "raw_conditional": null
+        }
+      }
+    },
+    "H1": {
+      "m5": {
+        "scored": false,
+        "support": {
+          "comparisons": 3,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 3,
+          "units": 3
+        },
+        "equal_genus": {
+          "rank": 0.510609932692619,
+          "nt": 0.5179748589460018,
+          "conditional": 0.5204834897087642,
+          "raw": 0.46153846153846156,
+          "raw_nt": 1,
+          "raw_conditional": 0.46153846153846156
+        },
+        "equal_pair": {
+          "rank": 0.510609932692619,
+          "nt": 0.5179748589460018,
+          "conditional": 0.5204834897087642,
+          "raw": 0.46153846153846156,
+          "raw_nt": 1,
+          "raw_conditional": 0.46153846153846156
+        }
+      },
+      "m10": {
+        "scored": false,
+        "support": {
+          "comparisons": 3,
+          "pairs": 1,
+          "genera": 1,
+          "blocks": 3,
+          "units": 3
+        },
+        "equal_genus": {
+          "rank": 0.5052537546124618,
+          "nt": 0.6673967007263734,
+          "conditional": 0.5078720116637433,
+          "raw": 0.46153846153846156,
+          "raw_nt": 1,
+          "raw_conditional": 0.46153846153846156
+        },
+        "equal_pair": {
+          "rank": 0.5052537546124618,
+          "nt": 0.6673967007263734,
+          "conditional": 0.5078720116637433,
+          "raw": 0.46153846153846156,
+          "raw_nt": 1,
+          "raw_conditional": 0.46153846153846156
+        }
+      }
+    }
+  },
+  "artibeus_descriptive_share_of_original_excess": 0.8986695281469352
+}

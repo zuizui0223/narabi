@@ -1,0 +1,18 @@
+name: G2 standalone numerical verification
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g2-verify.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify G1 exact digest and reproduce only new G2
+        run: |
+          mkdir -p /tmp/g2-verify
+          node prospective/taxonomic_rank/g2.cjs prospective/taxonomic_rank/G1_RESULT.json /tmp/g2-verify/G2_RESULT.json
+          node prospective/taxonomic_rank/g2_verify.cjs prospective/taxonomic_rank/G2_RESULT.json /tmp/g2-verify/G2_RESULT.json
