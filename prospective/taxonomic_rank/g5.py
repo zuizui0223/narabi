@@ -32,13 +32,29 @@ def train_logistic(x,t,w,lam,intercept):
     if intercept:
         mu=clip(wavg(t,w));b0[0]=np.log(mu/(1-mu))
     opt=minimize(fun,b0,jac=True,method="L-BFGS-B",options=dict(ftol=1e-13,gtol=1e-9,maxiter=500))
-    grad=float(np.max(np.abs(fun(opt.x)[1])))
-    assert opt.success and grad<2e-6,(str(opt.message),grad)
+    b=opt.x.copy();fallback=not opt.success
+    if fallback:
+        # Same convex objective, exact Hessian; verify a numerically stationary
+        # solution despite L-BFGS line-search status. No model/gate modification.
+        for _ in range(50):
+            val,g=fun(b)
+            p=expit(xx@b)
+            H=xx.T@(xx*(w*p*(1-p))[:,None])+np.diag(penalty)
+            step=np.linalg.solve(H,g)
+            alpha=1.
+            while alpha>=2**-30 and fun(b-alpha*step)[0]>val+1e-14:
+                alpha*=.5
+            assert alpha>=2**-30,"Newton line search"
+            b=b-alpha*step
+            if np.max(np.abs(fun(b)[1]))<1e-9:break
+        assert np.linalg.eigvalsh(H).min()>0,"Nonconvex Hessian"
+    grad=float(np.max(np.abs(fun(b)[1])))
+    assert grad<2e-6,(str(opt.message),grad)
     def predict(z):
         zz=z[:,use]/sc[use]
         if intercept:zz=np.column_stack([np.ones(len(zz)),zz])
-        return clip(expit(zz@opt.x))
-    return predict,grad
+        return clip(expit(zz@b))
+    return predict,grad,fallback
 def complete_rows(rows,f):
     out=[]
     for r in rows:
@@ -56,7 +72,7 @@ def crossfit(c,mode,lam):
     folds=C.defaultdict(list)
     for i,r in enumerate(c):folds[(groupset(r),r["unit"] if mode=="strict" else "")].append(i)
     predictions={k:np.full((n,2),np.nan) for k in NAMES}
-    stops=C.Counter();gradmax=0;fits=0;fold_ledger=[];symchecks=0
+    stops=C.Counter();gradmax=0;fits=0;fold_ledger=[];symchecks=0;fallbacks=0
     for (gg,unit),ii in folds.items():
         ids=np.array([j for j,r in enumerate(c) if r["ga"] not in gg and r["gb"] not in gg and (mode!="strict" or r["unit"]!=unit)],int)
         train=[c[j] for j in ids]
@@ -81,11 +97,11 @@ def crossfit(c,mode,lam):
         assert np.allclose(pq,fq[0](np.abs(-X[ii])),atol=1e-12,rtol=0)
         for k,qp,dp in (("B0",bq,bd),("Bq",pq,bd),("Bd",bq,pd),("Bqd",pq,pd),("Bqd_mid",pm,pd)):
             predictions[k][ii]=np.column_stack([qp,dp])
-        symchecks+=2*len(ii);fits+=3;gradmax=max(gradmax,fq[1],fd[1],fm[1])
+        symchecks+=2*len(ii);fits+=3;fallbacks+=sum(int(z[2]) for z in (fq,fd,fm));gradmax=max(gradmax,fq[1],fd[1],fm[1])
         fold_ledger.append(dict(genera=list(gg),unit=unit,test_rows=len(ii),train=ts,conditional_train=ds,q0=float(q0),stop=None))
     ok=np.isfinite(predictions["B0"][:,0]);assert all(np.array_equal(ok,np.isfinite(p[:,0])) for p in predictions.values())
     rr=[r for r,b in zip(c,ok) if b];ss=support(rr);retained=float(w[ok].sum())
-    ret=dict(mode=mode,lambda_=lam,support=ss,retained_weight=retained,stops=dict(stops),scored=gate(ss) and retained>=.5,fit_checks=fits,max_gradient=gradmax,symmetry_checks=symchecks,fold_ledger=fold_ledger)
+    ret=dict(mode=mode,lambda_=lam,support=ss,retained_weight=retained,stops=dict(stops),scored=gate(ss) and retained>=.5,fit_checks=fits,solver_fallbacks=fallbacks,max_gradient=gradmax,symmetry_checks=symchecks,fold_ledger=fold_ledger)
     if not ret["scored"]:return ret
     ww=weights(rr);q=q[ok];y=y[ok];cond=cond[ok];truth=categorical(q,cond);assert np.max(np.abs(truth.sum(axis=1)-1))<1e-12
     assert np.max(np.abs(truth[:,2]-truth[:,0]-y))<1e-10
