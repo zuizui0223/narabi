@@ -1,0 +1,60 @@
+{
+  "study": "M2",
+  "source_doi": "10.1017/S0007485324000816",
+  "field_campaigns": 1,
+  "forest_count": 1,
+  "site_count": 2,
+  "paired_nights": 19,
+  "source_rows": 4368,
+  "identified": 4367,
+  "species": 165,
+  "families": 11,
+  "temporal_primary": {
+    "status": "support_stop",
+    "shared_species_by_site": [
+      [
+        6,
+        2,
+        8
+      ],
+      [
+        5,
+        3,
+        3
+      ]
+    ]
+  },
+  "spatial_secondary": {
+    "rank": 0.7964387464387462,
+    "raw_rank": 0.8086894586894585,
+    "rank_null_mean": 0.4987112522219544,
+    "p_holm": 0.0006,
+    "family_p_holm": 0.0024,
+    "genus_p_exploratory": 0.004,
+    "genus_movable_cells": 39,
+    "total_eligible_cells": 101,
+    "phase_shared_species": [
+      13,
+      10,
+      13
+    ],
+    "pair_comparisons": 201,
+    "unique_pairs": 192,
+    "gap_ratio": 0.7253111052663539,
+    "gap_p": 0.8452,
+    "rank_night_omission_range": [
+      0.7717948717948718,
+      0.8227920227920228
+    ]
+  },
+  "archive": {
+    "path": "M2_ANALYSIS.tar.xz",
+    "sha256": "ceee41242e2bc72f8c6a4b1560860f50fafc5efb361aaac58c5a6a420c7853db",
+    "git_blob": "1db136b133587fa95ccc6d351f0f70cbaa5cdceb"
+  },
+  "readback": {
+    "checks": 54,
+    "max_error": 8.881784197001252e-16
+  },
+  "batter_changed": false
+}
