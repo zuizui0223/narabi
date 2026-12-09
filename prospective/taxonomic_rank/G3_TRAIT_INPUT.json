@@ -1,0 +1,749 @@
+{
+  "protocol": "G3",
+  "source_G1_blob": "30d3759988cf9a2463e930babae40f738dafede3",
+  "bat_sources": [
+    {
+      "repo": "zuizui0223/batter",
+      "ref": "7d8a88083d9c1c2dc01d60281d12ce9dbf09072b",
+      "path": "prospective/macro_community_fd/wing_call_transfer/functional_layer_manuscript/traits.csv",
+      "blob": "4918c802c8eced5472e6e6bf791ee597abd6973f"
+    },
+    {
+      "repo": "zuizui0223/batter",
+      "ref": "7d8a88083d9c1c2dc01d60281d12ce9dbf09072b",
+      "path": "prospective/resource_access_context_pcc5/sources/reported_traits.csv",
+      "blob": "8a3a615e08a42f15df6baf319bd5393d13d801fa"
+    }
+  ],
+  "moth_source": {
+    "DOI": "10.1017/S0007485324000816",
+    "artifact": 16252258446,
+    "workbook": "S0007485324000816sup002.xlsx",
+    "sha256": "edfc7f1642bd51f59d2e276185b2dd1d07c4904c9adc0c965430b2e8869eb8e5",
+    "worksheet": "SpeciesPerSite",
+    "column": "mean fore wing length [mm]",
+    "note": "Extracted exact twelve matched species labels from locally verified original workbook, 165 species rows; no imputation or synonym corrections."
+  },
+  "bat": {
+    "artibeus_concolor": {
+      "mass": 19.675,
+      "flag": "False",
+      "mass_raw": 19.675,
+      "AR": 6.46,
+      "AR_source": "reported_traits",
+      "AR_reference": "72",
+      "PF": 37.21,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        10,
+        0,
+        0
+      ]
+    },
+    "artibeus_fimbriatus": {
+      "mass": null,
+      "flag": null,
+      "mass_raw": null,
+      "AR": 5.6,
+      "AR_source": "reported_traits",
+      "AR_reference": "73",
+      "PF": null,
+      "PF_source": null,
+      "PF_reference": null,
+      "diet": null
+    },
+    "artibeus_lituratus": {
+      "mass": 46.1,
+      "flag": "False",
+      "mass_raw": 46.1,
+      "AR": 6.1,
+      "AR_source": "reported_traits",
+      "AR_reference": "5",
+      "PF": 62.06,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        10,
+        0,
+        0
+      ]
+    },
+    "artibeus_obscurus": {
+      "mass": 45.65,
+      "flag": "False",
+      "mass_raw": 45.65,
+      "AR": 6.45,
+      "AR_source": "reported_traits",
+      "AR_reference": "72",
+      "PF": 68.88,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        10,
+        0,
+        0
+      ]
+    },
+    "artibeus_planirostris": {
+      "mass": 47,
+      "flag": "False",
+      "mass_raw": 47,
+      "AR": 6.39,
+      "AR_source": "reported_traits",
+      "AR_reference": "72",
+      "PF": 65,
+      "PF_source": "reported_traits",
+      "PF_reference": "90",
+      "diet": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        10,
+        0,
+        0
+      ]
+    },
+    "carollia_brevicauda": {
+      "mass": 14.85,
+      "flag": "False",
+      "mass_raw": 14.85,
+      "AR": 5.5,
+      "AR_source": "reported_traits",
+      "AR_reference": "5",
+      "PF": 85,
+      "PF_source": "reported_traits",
+      "PF_reference": "90",
+      "diet": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0
+      ]
+    },
+    "carollia_perspicillata": {
+      "mass": 16.4,
+      "flag": "False",
+      "mass_raw": 16.4,
+      "AR": 6.1,
+      "AR_source": "reported_traits",
+      "AR_reference": "5",
+      "PF": 63.83,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0
+      ]
+    },
+    "dermanura_cinerea": {
+      "mass": null,
+      "flag": null,
+      "mass_raw": null,
+      "AR": 5.4,
+      "AR_source": "reported_traits",
+      "AR_reference": "71",
+      "PF": 60.46,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": null
+    },
+    "dermanura_gnoma": {
+      "mass": null,
+      "flag": null,
+      "mass_raw": null,
+      "AR": 6.05,
+      "AR_source": "reported_traits",
+      "AR_reference": "72",
+      "PF": 60.66,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": null
+    },
+    "myotis_bechsteinii": {
+      "mass": 9.985,
+      "flag": "False",
+      "mass_raw": 9.985,
+      "AR": 5.957818182,
+      "AR_source": "traits.AR",
+      "AR_reference": null,
+      "PF": 46.11,
+      "PF_source": "traits.PF",
+      "PF_reference": null,
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "myotis_daubentonii": {
+      "mass": 7.902,
+      "flag": "False",
+      "mass_raw": 7.902,
+      "AR": 6.275918367,
+      "AR_source": "traits.AR",
+      "AR_reference": null,
+      "PF": 46.98,
+      "PF_source": "traits.PF",
+      "PF_reference": null,
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "myotis_emarginatus": {
+      "mass": 9.28,
+      "flag": "False",
+      "mass_raw": 9.28,
+      "AR": 5.791759506,
+      "AR_source": "traits.AR",
+      "AR_reference": null,
+      "PF": 60.75,
+      "PF_source": "traits.PF",
+      "PF_reference": null,
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "myotis_myotis": {
+      "mass": 27.07,
+      "flag": "False",
+      "mass_raw": 27.07,
+      "AR": 6.295665236,
+      "AR_source": "traits.AR",
+      "AR_reference": null,
+      "PF": 35.45,
+      "PF_source": "traits.PF",
+      "PF_reference": null,
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "myotis_nattereri": {
+      "mass": 7.5,
+      "flag": "False",
+      "mass_raw": 7.5,
+      "AR": 6.356106195,
+      "AR_source": "traits.AR",
+      "AR_reference": null,
+      "PF": 46.95,
+      "PF_source": "traits.PF",
+      "PF_reference": null,
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "peropteryx_kappleri": {
+      "mass": 9.85,
+      "flag": "False",
+      "mass_raw": 9.85,
+      "AR": 9,
+      "AR_source": "reported_traits",
+      "AR_reference": "79",
+      "PF": 32,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "peropteryx_macrotis": {
+      "mass": null,
+      "flag": "True",
+      "mass_raw": 230.99,
+      "AR": 5.8,
+      "AR_source": "reported_traits",
+      "AR_reference": "79",
+      "PF": 37.35,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "phyllostomus_elongatus": {
+      "mass": 35.6,
+      "flag": "False",
+      "mass_raw": 35.6,
+      "AR": 6.61,
+      "AR_source": "reported_traits",
+      "AR_reference": "72",
+      "PF": 57.5,
+      "PF_source": "reported_traits",
+      "PF_reference": "90",
+      "diet": [
+        70,
+        0,
+        10,
+        0,
+        0,
+        0,
+        10,
+        10,
+        0,
+        0
+      ]
+    },
+    "phyllostomus_hastatus": {
+      "mass": 82.6,
+      "flag": "False",
+      "mass_raw": 82.6,
+      "AR": 7.6,
+      "AR_source": "reported_traits",
+      "AR_reference": "5",
+      "PF": 48.68,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        40,
+        0,
+        50,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    "pipistrellus_nathusii": {
+      "mass": 8.72,
+      "flag": "False",
+      "mass_raw": 8.72,
+      "AR": 7.158358209,
+      "AR_source": "traits.AR",
+      "AR_reference": null,
+      "PF": 41.4,
+      "PF_source": "traits.PF",
+      "PF_reference": null,
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pipistrellus_pipistrellus": {
+      "mass": 5,
+      "flag": "False",
+      "mass_raw": 5,
+      "AR": 7.131822955,
+      "AR_source": "traits.AR",
+      "AR_reference": null,
+      "PF": 47.61,
+      "PF_source": "traits.PF",
+      "PF_reference": null,
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pipistrellus_pygmaeus": {
+      "mass": 5,
+      "flag": "False",
+      "mass_raw": 5,
+      "AR": null,
+      "AR_source": null,
+      "AR_reference": null,
+      "PF": null,
+      "PF_source": null,
+      "PF_reference": null,
+      "diet": null
+    },
+    "saccopteryx_bilineata": {
+      "mass": 7.9,
+      "flag": "False",
+      "mass_raw": 7.9,
+      "AR": 6.1,
+      "AR_source": "reported_traits",
+      "AR_reference": "5",
+      "PF": 45.76,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "saccopteryx_leptura": {
+      "mass": 4.72,
+      "flag": "False",
+      "mass_raw": 4.72,
+      "AR": 7.1,
+      "AR_source": "reported_traits",
+      "AR_reference": "79",
+      "PF": 49.54,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "sturnira_lilium": {
+      "mass": 20,
+      "flag": "False",
+      "mass_raw": 20,
+      "AR": 6.5,
+      "AR_source": "reported_traits",
+      "AR_reference": "5",
+      "PF": 88.06,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0
+      ]
+    },
+    "sturnira_tildae": {
+      "mass": 22.445,
+      "flag": "False",
+      "mass_raw": 22.445,
+      "AR": 7,
+      "AR_source": "reported_traits",
+      "AR_reference": "71",
+      "PF": 55.93,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0
+      ]
+    },
+    "uroderma_bilobatum": {
+      "mass": 16.24,
+      "flag": "False",
+      "mass_raw": 16.24,
+      "AR": 6.3,
+      "AR_source": "reported_traits",
+      "AR_reference": "5",
+      "PF": 92.35,
+      "PF_source": "reported_traits",
+      "PF_reference": "2",
+      "diet": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        10,
+        0,
+        0
+      ]
+    },
+    "uroderma_magnirostrum": {
+      "mass": null,
+      "flag": null,
+      "mass_raw": null,
+      "AR": 6.42,
+      "AR_source": "reported_traits",
+      "AR_reference": "72",
+      "PF": null,
+      "PF_source": null,
+      "PF_reference": null,
+      "diet": null
+    }
+  },
+  "moth": {
+    "Amphipyra pyramidea": 21.6,
+    "Amphipyra tragopoginis": 16.3,
+    "Eilema complana": 16,
+    "Eilema lurideola": 14.8,
+    "Idaea aversata": 14.2,
+    "Idaea fuscovenosa": 9.3,
+    "Noctua comes": 19,
+    "Noctua fimbriata": 24.4,
+    "Noctua janthina": 15.7,
+    "Noctua pronuba": 24.7,
+    "Xestia c-nigrum": 16.8,
+    "Xestia xanthographa": 15.2
+  },
+  "coverage": {
+    "bat_capture_m5": {
+      "mass": {
+        "comparisons": 145,
+        "pairs": 10,
+        "genera": [
+          "artibeus",
+          "carollia",
+          "phyllostomus",
+          "saccopteryx",
+          "sturnira"
+        ],
+        "distinct_distances": 10,
+        "positive_distance_genera": [
+          "artibeus",
+          "carollia",
+          "phyllostomus",
+          "saccopteryx",
+          "sturnira"
+        ]
+      },
+      "AR": {
+        "comparisons": 148,
+        "pairs": 13,
+        "genera": [
+          "artibeus",
+          "carollia",
+          "phyllostomus",
+          "saccopteryx",
+          "dermanura",
+          "sturnira",
+          "uroderma"
+        ],
+        "distinct_distances": 13,
+        "positive_distance_genera": [
+          "artibeus",
+          "carollia",
+          "phyllostomus",
+          "saccopteryx",
+          "dermanura",
+          "sturnira",
+          "uroderma"
+        ]
+      },
+      "PF": {
+        "comparisons": 146,
+        "pairs": 11,
+        "genera": [
+          "artibeus",
+          "carollia",
+          "phyllostomus",
+          "saccopteryx",
+          "dermanura",
+          "sturnira"
+        ],
+        "distinct_distances": 11,
+        "positive_distance_genera": [
+          "artibeus",
+          "carollia",
+          "phyllostomus",
+          "saccopteryx",
+          "dermanura",
+          "sturnira"
+        ]
+      },
+      "diet": {
+        "comparisons": 145,
+        "pairs": 10,
+        "genera": [
+          "artibeus",
+          "carollia",
+          "phyllostomus",
+          "saccopteryx",
+          "sturnira"
+        ],
+        "distinct_distances": 2,
+        "positive_distance_genera": [
+          "phyllostomus"
+        ]
+      }
+    },
+    "bat_acoustic_m5": {
+      "mass": {
+        "comparisons": 21,
+        "pairs": 13,
+        "genera": [
+          "myotis",
+          "pipistrellus",
+          "saccopteryx"
+        ],
+        "distinct_distances": 13,
+        "positive_distance_genera": [
+          "myotis",
+          "pipistrellus",
+          "saccopteryx"
+        ]
+      },
+      "AR": {
+        "comparisons": 22,
+        "pairs": 12,
+        "genera": [
+          "myotis",
+          "peropteryx",
+          "saccopteryx"
+        ],
+        "distinct_distances": 12,
+        "positive_distance_genera": [
+          "myotis",
+          "peropteryx",
+          "saccopteryx"
+        ]
+      },
+      "PF": {
+        "comparisons": 22,
+        "pairs": 12,
+        "genera": [
+          "myotis",
+          "peropteryx",
+          "saccopteryx"
+        ],
+        "distinct_distances": 12,
+        "positive_distance_genera": [
+          "myotis",
+          "peropteryx",
+          "saccopteryx"
+        ]
+      },
+      "diet": {
+        "comparisons": 22,
+        "pairs": 12,
+        "genera": [
+          "myotis",
+          "peropteryx",
+          "saccopteryx"
+        ],
+        "distinct_distances": 1,
+        "positive_distance_genera": []
+      }
+    }
+  }
+}
