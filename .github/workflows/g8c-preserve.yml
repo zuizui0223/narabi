@@ -1,0 +1,31 @@
+name: Preserve and verify G8C metric-height result
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['.github/workflows/g8c-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/avian-external-transfer-20261209
+      - name: Verify original ZIP and scalar metrics; no ecological refit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16291873526/zip > results/archives/G8C_RESULT.zip
+          python prospective/avian_external_transfer/g8c_readback.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/G8C_RESULT.zip prospective/avian_external_transfer/results/G8C_RESULT.json prospective/avian_external_transfer/results/G8C_SUMMARY.json prospective/avian_external_transfer/results/G8C_READBACK.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact G8C metric-height archive and scalar readback'
+            git push origin HEAD:refs/heads/analysis/avian-external-transfer-20261209
+          fi
