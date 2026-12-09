@@ -1,0 +1,134 @@
+{
+  "source": "zuizui0223/batter",
+  "destination": "zuizui0223/narabi",
+  "source_branch": "analysis/letter-forest-regime-gate-20261208",
+  "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+  "verified_exact_git_blobs": 17,
+  "files": [
+    {
+      "source_path": "prospective/vertical_spine/CROSS_TAXON_RESOURCE_STRATUM_DECISION.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "290f04fb81a2c3ecca259621acd9e153a245d08b",
+      "destination": "prospective/resource_position/CROSS_TAXON_RESOURCE_STRATUM_DECISION.md",
+      "bytes": 6777
+    },
+    {
+      "source_path": "prospective/vertical_spine/CROSS_TAXON_RESOURCE_STRATUM_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "e3effc0d32e29d8cf09809bef361d50c04119913",
+      "destination": "prospective/resource_position/CROSS_TAXON_RESOURCE_STRATUM_PROTOCOL.md",
+      "bytes": 3753
+    },
+    {
+      "source_path": "prospective/vertical_spine/CROSS_TAXON_RESOURCE_STRATUM_RESULT.json",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "102215dde3d72eb0adacaee27960c782265d5419",
+      "destination": "prospective/resource_position/CROSS_TAXON_RESOURCE_STRATUM_RESULT.json",
+      "bytes": 804189
+    },
+    {
+      "source_path": "prospective/vertical_spine/EXTERNAL_NUTRIENT_STRATUM_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "be92e2426da5f62807dc288c8573abde05d5ebbe",
+      "destination": "prospective/resource_position/EXTERNAL_NUTRIENT_STRATUM_PROTOCOL.md",
+      "bytes": 2213
+    },
+    {
+      "source_path": "prospective/vertical_spine/KILIMANJARO_DISPLAY_HEIGHT_TRANSFER_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "f378340c6ef48417666effd8e089c657de0cf55c",
+      "destination": "prospective/resource_position/KILIMANJARO_DISPLAY_HEIGHT_TRANSFER_PROTOCOL.md",
+      "bytes": 4712
+    },
+    {
+      "source_path": "prospective/vertical_spine/KILIMANJARO_HELD_PLOT_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "b5bbeb8139eefbb36c34cf005d35863240247b7d",
+      "destination": "prospective/resource_position/KILIMANJARO_HELD_PLOT_PROTOCOL.md",
+      "bytes": 2121
+    },
+    {
+      "source_path": "prospective/vertical_spine/KILIMANJARO_RESOURCE_DISPLAY_DECISION.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "25332aa79a45d20ad2e1be0aabcb68a0d7e92f4a",
+      "destination": "prospective/resource_position/KILIMANJARO_RESOURCE_DISPLAY_DECISION.md",
+      "bytes": 6680
+    },
+    {
+      "source_path": "prospective/vertical_spine/KILIMANJARO_RESOURCE_DISPLAY_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "faa3015b93981486dde93def03a722b8aca1d914",
+      "destination": "prospective/resource_position/KILIMANJARO_RESOURCE_DISPLAY_PROTOCOL.md",
+      "bytes": 5019
+    },
+    {
+      "source_path": "prospective/vertical_spine/MACRO_NUTRIENT_STRATUM_DECISION.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "255a7d56a5a651bd56de246264a6f36c839cbe5e",
+      "destination": "prospective/resource_position/MACRO_NUTRIENT_STRATUM_DECISION.md",
+      "bytes": 6869
+    },
+    {
+      "source_path": "prospective/vertical_spine/MACRO_NUTRIENT_STRATUM_DIAGNOSTIC_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "91bfc09ec45dbcb03a149da13e8e85f16b94ca11",
+      "destination": "prospective/resource_position/MACRO_NUTRIENT_STRATUM_DIAGNOSTIC_PROTOCOL.md",
+      "bytes": 1392
+    },
+    {
+      "source_path": "prospective/vertical_spine/MACRO_NUTRIENT_STRATUM_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "847a26c1b70cc46fba2168b24bc53e70e76b70fe",
+      "destination": "prospective/resource_position/MACRO_NUTRIENT_STRATUM_PROTOCOL.md",
+      "bytes": 5139
+    },
+    {
+      "source_path": "prospective/vertical_spine/MALIAU_NUTRIENT_RECORDED_BAIT_SCOPE.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "beb10247c9f23d363f291a107051df749eea8b57",
+      "destination": "prospective/resource_position/MALIAU_NUTRIENT_RECORDED_BAIT_SCOPE.md",
+      "bytes": 2576
+    },
+    {
+      "source_path": "prospective/vertical_spine/MALIAU_NUTRIENT_STRATUM_DECISION.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "f295dfc8f831d02aa155af849bdf1dde18a16c80",
+      "destination": "prospective/resource_position/MALIAU_NUTRIENT_STRATUM_DECISION.md",
+      "bytes": 6021
+    },
+    {
+      "source_path": "prospective/vertical_spine/PERU_SAME_RESOURCE_STRATUM_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "fd853fa5c39578125aa067201f1512e0019a7b59",
+      "destination": "prospective/resource_position/PERU_SAME_RESOURCE_STRATUM_PROTOCOL.md",
+      "bytes": 3529
+    },
+    {
+      "source_path": "prospective/vertical_spine/PERU_WITHIN_RESOURCE_TRANSFER_DECISION.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "ce3398f9156503a37c81d9df8a126d1c78779c6b",
+      "destination": "prospective/resource_position/PERU_WITHIN_RESOURCE_TRANSFER_DECISION.md",
+      "bytes": 5618
+    },
+    {
+      "source_path": "prospective/vertical_spine/PERU_WITHIN_RESOURCE_TRANSFER_PROTOCOL.md",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "44da586304e1d4377ef4938f0dc3edc6efbbcb7f",
+      "destination": "prospective/resource_position/PERU_WITHIN_RESOURCE_TRANSFER_PROTOCOL.md",
+      "bytes": 3869
+    },
+    {
+      "source_path": "prospective/vertical_spine/cross_taxon_resource_stratum.cjs",
+      "source_commit": "4d63703b79ddcab8800887d5ac006cac3627fdab",
+      "source_blob": "50c78fd781ebf715e886f5df85afe330ef1ad983",
+      "destination": "prospective/resource_position/cross_taxon_resource_stratum.cjs",
+      "bytes": 6362
+    }
+  ],
+  "scope": "Non-bat and cross-taxon resource-position companion track; not a rank/gap meta-analysis; no new fits.",
+  "limitations": [
+    "Only repository-tracked source files copied. Historical local execution archives not recovered here.",
+    "Permission-restricted raw data are excluded.",
+    "Kilimanjaro display-height transfer is protocol only at this snapshot."
+  ]
+}
