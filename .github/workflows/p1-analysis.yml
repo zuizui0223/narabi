@@ -1,0 +1,26 @@
+name: P1 paired observer rank-gap
+on:
+  push:
+    branches: [analysis/panama-birds-height-20261209]
+    paths: ['.github/workflows/p1-analysis.yml','prospective/panama_birds/p1.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: panama-exact-source
+          run-id: 48269404925
+          github-token: ${{ github.token }}
+          path: panama
+      - run: pip install numpy pandas
+      - run: python prospective/panama_birds/p1.py panama/birds.csv results/P1_RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p1-results
+          path: results/P1_RESULT.json
