@@ -1,0 +1,16 @@
+name: Verify imported rank-gap evidence
+on:
+  push:
+    branches: [main]
+    paths: ['MIGRATION_MANIFEST.json','provenance/**','prospective/**','results/archives/**','.github/workflows/verify-archive.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source blobs and restore frozen results offline
+        run: python3 provenance/verify_migration.py
