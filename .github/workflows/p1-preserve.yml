@@ -1,0 +1,46 @@
+name: Preserve verified P1 original result
+on:
+  push:
+    branches: [analysis/panama-birds-height-20261209]
+    paths: ['.github/workflows/p1-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/panama-birds-height-20261209
+      - name: Verify and preserve exact original result
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16273627991/zip > results/archives/P1_RESULT.zip
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path('results/archives/P1_RESULT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='c31324b952dfea492dc5c407ddbaaf66f6b0e3ac6f4d0c6a0637ff8ca8d8435b'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              m=[n for n in z.namelist() if n.rsplit('/',1)[-1]=='P1_RESULT.json']
+              assert len(m)==1
+              raw=z.read(m[0])
+          assert hashlib.sha256(raw).hexdigest()=='e46fe525c75362c485cc2f5767bc8d27bb30a691e4be8eb638955dda6b0b738e'
+          d=json.loads(raw);p1=d['arms']['primary']
+          assert p1['support']['comparisons']==2623 and abs(p1['mean_rank']-.8605823679687188)<1e-12
+          pathlib.Path('prospective/panama_birds/P1_RESULT.json').write_bytes(raw)
+          print('PASS: ZIP SHA256, CRC, JSON SHA256, primary readback.')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/P1_RESULT.zip prospective/panama_birds/P1_RESULT.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact P1 result archive and complete ledgers'
+            git push origin HEAD:refs/heads/analysis/panama-birds-height-20261209
+          fi
+          git rev-parse HEAD
