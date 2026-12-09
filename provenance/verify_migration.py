@@ -13,9 +13,12 @@ def git_blob(raw):
     return hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest()
 
 def main():
-    manifest = json.loads((ROOT / "MIGRATION_MANIFEST.json").read_text())
-    files = manifest["files"]
-    assert len(files) == manifest["verified_exact_git_blobs"], "manifest count mismatch"
+    files = []
+    for name in ("MIGRATION_MANIFEST.json", "provenance/RESOURCE_POSITION_MIGRATION.json"):
+        manifest = json.loads((ROOT / name).read_text())
+        rows = manifest["files"]
+        assert len(rows) == manifest["verified_exact_git_blobs"], f"manifest count mismatch: {name}"
+        files.extend(rows)
     assert len({r["destination"] for r in files}) == len(files), "duplicate destinations"
     for r in files:
         path = ROOT / r["destination"]

@@ -17,6 +17,7 @@ This repository is the canonical home of cross-taxon rank/gap research formerly 
 - prospective/macro_community_fd/.../field_inventory.csv: exact pinned derived archive used by rank/gap scripts.
 - provenance/workflows: archived workflow definitions (inactive until dependency and permission review).
 - MIGRATION_MANIFEST.json: source commit and Git blob for every imported file.
+- [prospective/resource_position](prospective/resource_position): separated Kenya, Peru, Brazilian/Maliau ant and Kilimanjaro resource-position companion track. Different estimands from rank/gap; provenance in `provenance/RESOURCE_POSITION_MIGRATION.json`.
 - [results/archives](results/archives): seven original derived result and readback ZIPs, with SHA256 and Git blob verification in [provenance/ARTIFACT_INDEX.json](provenance/ARTIFACT_INDEX.json). Offline verification: `python provenance/restore_results.py --verify-only`.
 
 ## Next work
