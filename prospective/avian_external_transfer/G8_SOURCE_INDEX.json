@@ -1,0 +1,530 @@
+{
+  "scope": "Bibliographic index of source studies only; no species-level measurements or inference of independent sites. Source metadata may contain inconsistencies; retain verbatim.",
+  "source": {
+    "repo": "schefferslab/Vert-Strata-Meta",
+    "commit": "a68a2fca81407800855ea482f94104b425911232",
+    "path": "data/stripped_data/curation/sites.csv",
+    "blob": "92004cec07440762aa1182d9d5453a74f0388dd3"
+  },
+  "bird_records": 35,
+  "studies": [
+    {
+      "id": "Acharya_2017",
+      "reference": "Acharya, B. K., & Vijayan, L. (2017). Vertical stratification of birds in different vegetation types along an elevation gradient in the Eastern Himalaya, India. Ornithological Science, 16(2), 131-140.",
+      "doi": "https://doi.org/10.2326/osj.16.131",
+      "records": [
+        {
+          "link": "Acharya_2017 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "30",
+          "season": "Sampling combined",
+          "forest_type": "Tropical semi-deciduous",
+          "study_start_date": "2003",
+          "study_end_date": "2006"
+        },
+        {
+          "link": "Acharya_2017 _ 2",
+          "sites": "2",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "30",
+          "season": "Sampling combined",
+          "forest_type": "Tropical moist and broadleaf",
+          "study_start_date": "2003",
+          "study_end_date": "2006"
+        },
+        {
+          "link": "Acharya_2017 _ 3",
+          "sites": "3",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "30",
+          "season": "Sampling combined",
+          "forest_type": "Temperate broadleaf",
+          "study_start_date": "2003",
+          "study_end_date": "2006"
+        },
+        {
+          "link": "Acharya_2017 _ 4",
+          "sites": "4",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "30",
+          "season": "Sampling combined",
+          "forest_type": "Temperate coniferous",
+          "study_start_date": "2003",
+          "study_end_date": "2006"
+        }
+      ]
+    },
+    {
+      "id": "Altamirano_1989",
+      "reference": "Altamirano, M. A., & Morales, J. E. (1998). Distribución vertical de la avifauna en un bosque templado de Zinacatán, Chiapas, México. Acta Zoológica Mexicana (nueva serie), (75), 125-142.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Altamirano_1989 _ 1",
+          "sites": "1",
+          "method": "Mist nets + Human observation",
+          "country": "Mexico",
+          "canopy_height": "45",
+          "season": "Sampling combined",
+          "forest_type": "Pine forest",
+          "study_start_date": "2/1/1993",
+          "study_end_date": "12/15/1993"
+        }
+      ]
+    },
+    {
+      "id": "Bell_1982",
+      "reference": "Bell, H. L. (1982). A bird community of New Guinean lowland rainforest. 3 Vertical distribution of the avifauna. Emu-Austral Ornithology, 82(3), 143-162.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Bell_1982 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Papua New Guinea",
+          "canopy_height": "40",
+          "season": "Sampling combined",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "12/1/1975",
+          "study_end_date": "12/1/1977"
+        }
+      ]
+    },
+    {
+      "id": "Chmel_2016",
+      "reference": "Chmel, K., Riegert, J., Paul, L., & Novotný, V. (2016). Vertical stratification of an avian community in New Guinean tropical rainforest. Population Ecology, 58(4), 535-547.",
+      "doi": "doi:10.1007/s10144-016-0561-2",
+      "records": [
+        {
+          "link": "Chmel_2016 _ 1",
+          "sites": "1",
+          "method": "Mist nets",
+          "country": "Papua New Guinea",
+          "canopy_height": "35",
+          "season": "Sampling combined",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "6/1/2013",
+          "study_end_date": "11/1/2013"
+        }
+      ]
+    },
+    {
+      "id": "Derlindati_2005",
+      "reference": "Derlindati, E. J., & Caziani, S. M. (2005). Using canopy and understory mist nets and point counts to study bird assemblages in Chaco forests. The Wilson Journal of Ornithology, 117(1), 92-99.",
+      "doi": "10.1676/03-063",
+      "records": [
+        {
+          "link": "Derlindati_2005 _ 3",
+          "sites": "3",
+          "method": "Mist nets",
+          "country": "Argentina",
+          "canopy_height": "12",
+          "season": "Dry",
+          "forest_type": "Semi-deciduousforest",
+          "study_start_date": "12/1/1998",
+          "study_end_date": "9/25/2000"
+        },
+        {
+          "link": "Derlindati_2005 _ 4",
+          "sites": "4",
+          "method": "Human observation",
+          "country": "Argentina",
+          "canopy_height": "12",
+          "season": "Dry",
+          "forest_type": "Semi-deciduousforest",
+          "study_start_date": "12/1/1998",
+          "study_end_date": "9/25/2000"
+        }
+      ]
+    },
+    {
+      "id": "Jayson_2003",
+      "reference": "Jayson, E. A., & Mathew, D. N. (2003). Vertical stratification and its relation to foliage in tropical forest birds in Western Ghats (India). Acta Chiropterologica, 38(2), 111-116.",
+      "doi": "http://dx.doi.org/10.3161/068.038.0207",
+      "records": [
+        {
+          "link": "Jayson_2003 _ 2",
+          "sites": "2",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "35",
+          "season": "Sampling combined",
+          "forest_type": "Moist deciduous forest",
+          "study_start_date": "1988",
+          "study_end_date": "1993"
+        },
+        {
+          "link": "Jayson_2003 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "35",
+          "season": "Sampling combined",
+          "forest_type": "Tropical evergreen forest",
+          "study_start_date": "1988",
+          "study_end_date": "1993"
+        }
+      ]
+    },
+    {
+      "id": "Karr_1971",
+      "reference": "Karr, J. R. (1971). Structure of avian communities in selected Panama and Illinois habitats. Ecological Monographs, 41(3), 207-233.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Karr_1971 _ 1",
+          "sites": "1",
+          "method": "Mist nets + Human observation",
+          "country": "Panama",
+          "canopy_height": "35",
+          "season": "Sampling combined",
+          "forest_type": "Tropical rainforest",
+          "study_start_date": "7/1/1968",
+          "study_end_date": "7/30/1969"
+        }
+      ]
+    },
+    {
+      "id": "Latta_1998",
+      "reference": "Latta, S. C., & Wunderle Jr, J. M. (1998). The Assemblage of Birds Foraging in Native West Indian Pine (Pinus occidentalis) Forests of the Dominican Republic during the Nonbreeding Season 1. Biotropica, 30(4), 645-656.",
+      "doi": "10.1111/j.1744-7429.1998.tb00104.x",
+      "records": [
+        {
+          "link": "Latta_1998 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Dominican Republic",
+          "canopy_height": "20",
+          "season": "Sampling combined",
+          "forest_type": "Pine forest",
+          "study_start_date": "10/1/1993",
+          "study_end_date": "4/1/1995"
+        }
+      ]
+    },
+    {
+      "id": "Lentijo_2005",
+      "reference": "Lentijo, G. M., & Kattan, G. H. (2005). Estratificación vertical de las aves en una plantación mono específica y en bosque nativo en la cordillera central de Colombia. Ornitología Colombiana, 3, 51-61.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Lentijo_2005 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Colombia",
+          "canopy_height": "33",
+          "season": "Sampling combined",
+          "forest_type": "Humid forest",
+          "study_start_date": "11/1/2001",
+          "study_end_date": "4/1/2002"
+        }
+      ]
+    },
+    {
+      "id": "Orians_1969",
+      "reference": "Orians, G. H. (1969). The number of bird species in some tropical forests. Ecology, 50(5), 783-801.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Orians_1969 _ 2",
+          "sites": "2",
+          "method": "Human observation",
+          "country": "Costa Rica",
+          "canopy_height": "40",
+          "season": "Dry",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "3/1/1968",
+          "study_end_date": "6/1/1968"
+        },
+        {
+          "link": "Orians_1969 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Costa Rica",
+          "canopy_height": "35",
+          "season": "Wet",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "3/1/1968",
+          "study_end_date": "6/1/1968"
+        },
+        {
+          "link": "Orians_1969 _ 4",
+          "sites": "4",
+          "method": "Human observation",
+          "country": "Costa Rica",
+          "canopy_height": "35",
+          "season": "Wet",
+          "forest_type": "Tropical moist forest",
+          "study_start_date": "3/1/1968",
+          "study_end_date": "6/1/1968"
+        },
+        {
+          "link": "Orians_1969 _ 5",
+          "sites": "5",
+          "method": "Human observation",
+          "country": "Costa Rica",
+          "canopy_height": "30",
+          "season": "Wet",
+          "forest_type": "Tropical dry forest",
+          "study_start_date": "3/1/1968",
+          "study_end_date": "6/1/1968"
+        },
+        {
+          "link": "Orians_1969 _ 7",
+          "sites": "7",
+          "method": "Human observation",
+          "country": "Costa Rica",
+          "canopy_height": "26",
+          "season": "Wet",
+          "forest_type": "Montane rainforest",
+          "study_start_date": "3/1/1968",
+          "study_end_date": "6/1/1968"
+        },
+        {
+          "link": "Orians_1969 _ 3",
+          "sites": "3",
+          "method": "Human observation",
+          "country": "Costa Rica",
+          "canopy_height": "25",
+          "season": "Wet",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "3/1/1968",
+          "study_end_date": "6/1/1968"
+        },
+        {
+          "link": "Orians_1969 _ 6",
+          "sites": "6",
+          "method": "Human observation",
+          "country": "Costa Rica",
+          "canopy_height": "20",
+          "season": "Wet",
+          "forest_type": "Montane rainforest",
+          "study_start_date": "3/1/1968",
+          "study_end_date": "6/1/1968"
+        }
+      ]
+    },
+    {
+      "id": "Pearson_1971",
+      "reference": "Pearson, D. L. (1971). Vertical stratification of birds in a tropical dry forest. The Condor, 73(1), 46-55.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Pearson_1971 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Peru",
+          "canopy_height": "40",
+          "season": "Dry",
+          "forest_type": "Tropical dry forest",
+          "study_start_date": "6/12/1968",
+          "study_end_date": "8/22/1968"
+        }
+      ]
+    },
+    {
+      "id": "Pearson_1977",
+      "reference": "Pearson, D. L. (1977). A pantropical comparison of bird community structure on six lowland forest sites. The Condor, 79(2), 232-244.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Pearson_1977 _ 4",
+          "sites": "4",
+          "method": "Human observation",
+          "country": "Indonesia",
+          "canopy_height": "50",
+          "season": "Dry",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "7/25/1974",
+          "study_end_date": "9/4/1974"
+        },
+        {
+          "link": "Pearson_1977 _ 5",
+          "sites": "5",
+          "method": "Human observation",
+          "country": "Papua New Guinea",
+          "canopy_height": "45",
+          "season": "Wet",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "9/30/1974",
+          "study_end_date": "11/3/1974"
+        },
+        {
+          "link": "Pearson_1977 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Ecuador",
+          "canopy_height": "40",
+          "season": "Sampling combined",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "7/19/1971",
+          "study_end_date": "4/19/1972"
+        },
+        {
+          "link": "Pearson_1977 _ 2",
+          "sites": "2",
+          "method": "Human observation",
+          "country": "Peru",
+          "canopy_height": "40",
+          "season": "Dry",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "6/2/1972",
+          "study_end_date": "9/5/1972"
+        },
+        {
+          "link": "Pearson_1977 _ 3",
+          "sites": "3",
+          "method": "Human observation",
+          "country": "Bolivia",
+          "canopy_height": "40",
+          "season": "Wet",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "9/14/1972",
+          "study_end_date": "11/15/1972"
+        },
+        {
+          "link": "Pearson_1977 _ 6",
+          "sites": "6",
+          "method": "Human observation",
+          "country": "Gabon",
+          "canopy_height": "40",
+          "season": "Wet",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "9/28/1976",
+          "study_end_date": "11/14/1976"
+        }
+      ]
+    },
+    {
+      "id": "Rajaonarivelo_2020",
+      "reference": "Rajaonarivelo, J. A., Andrianarisima, A., Raherilalao, M. J., & Goodman, S. (2020). Vertical distribution and daily patterns of birds in the dry deciduous forests of central western Madagascar. Tropical Zoology, 33(1).",
+      "doi": "10.4081/tz.2020.66",
+      "records": [
+        {
+          "link": "Rajaonarivelo_2020 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Madagascar",
+          "canopy_height": "20",
+          "season": "Wet",
+          "forest_type": "Dry deciduous",
+          "study_start_date": "1/25/2018",
+          "study_end_date": "2/17/2018"
+        }
+      ]
+    },
+    {
+      "id": "Walther_2002",
+      "reference": "Walther, B. A. (2002). Vertical stratification and use of vegetation and light habitats by Neotropical forest birds. Journal für Ornithologie, 143(1), 64-81.",
+      "doi": "10.1046/j.1439-0361.2002.01007.x",
+      "records": [
+        {
+          "link": "Walther_2002 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Venezuela",
+          "canopy_height": "33",
+          "season": "Sampling combined",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "5/1/1998",
+          "study_end_date": "4/1/1999"
+        }
+      ]
+    },
+    {
+      "id": "Frith_1984",
+      "reference": "Frith, D. W. (1984). Foraging ecology of birds in an upland tropical rainforest in north Queensland. Wildlife Research, 11(2), 325-347.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Frith_1984 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Australia",
+          "canopy_height": "35",
+          "season": "Sampling combined",
+          "forest_type": "Upland rainforest",
+          "study_start_date": "8/1/1978",
+          "study_end_date": "4/30/1979"
+        }
+      ]
+    },
+    {
+      "id": "Thivyanathan_2016",
+      "reference": "Thivyanathan, N. (2016). Foraging patterns of birds in resource partitioning in tropical mixed dry deciduous forest, India. Journal of Energy and Natural Resources, 5(2), 16-29.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Thivyanathan_2016 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "11",
+          "season": "Sampling combined",
+          "forest_type": "Dry deciduous Forest",
+          "study_start_date": "5/1/1999",
+          "study_end_date": "5/25/2002"
+        }
+      ]
+    },
+    {
+      "id": "Terborgh_1980",
+      "reference": "Terborgh, J. (1980). Vertical stratification of a Neotropical forest bird community. Acta XVII Congr. Int. Orn. Berlin, 1978, 1005-1012.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Terborgh_1980 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Peru",
+          "canopy_height": "40",
+          "season": "Sampling combined",
+          "forest_type": "Submontane moist forest",
+          "study_start_date": "1968",
+          "study_end_date": "1972"
+        }
+      ]
+    },
+    {
+      "id": "Karr_1976",
+      "reference": "Karr, J. R. (1976). Within‐and between‐habitat avian diversity in African and Neotropical lowland habitats. Ecological Monographs, 46(4), 457-481.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Karr_1976 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "Liberia",
+          "canopy_height": "30",
+          "season": "Wet",
+          "forest_type": "Lowland rainforest",
+          "study_start_date": "8/1/1971",
+          "study_end_date": "10/15/1971"
+        }
+      ]
+    },
+    {
+      "id": "Gokula_2007",
+      "reference": "Gokula, V., & Vijayan, L. (2007). Foraging strategies of birds in partitioning of food resources in dry deciduous forest of Mudumalai Wildlife Sanctuary, Tamil Nadu, India. Journal of Scientific Transaction in Environment and Technovation, 1(1), 36-42.",
+      "doi": "NA",
+      "records": [
+        {
+          "link": "Gokula_2007 _ 1",
+          "sites": "1",
+          "method": "Human observation",
+          "country": "India",
+          "canopy_height": "11",
+          "season": "Dry",
+          "forest_type": "Dry deciduous Forest",
+          "study_start_date": "2006",
+          "study_end_date": "2006"
+        }
+      ]
+    }
+  ]
+}
