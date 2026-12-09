@@ -1,0 +1,25 @@
+name: N5 bird temporal rank and gap
+on:
+  push:
+    branches: ['analysis/cross-taxon-moth-rank-gap-20261208']
+    paths: ['prospective/cross_taxon_nonvolant/n5.py','.github/workflows/nonvolant-n5.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 openpyxl
+      - run: python prospective/cross_taxon_nonvolant/n5.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n5-results
+          path: n5_results.json

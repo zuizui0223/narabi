@@ -1,0 +1,35 @@
+name: N3 continuous ant readback
+on:
+  push:
+    branches: ['analysis/cross-taxon-moth-rank-gap-20261208']
+    paths: ['prospective/cross_taxon_nonvolant/n3_readback.py','.github/workflows/nonvolant-n3-readback.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: alternate-height-source
+          run-id: 48049491144
+          github-token: ${{ github.token }}
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          name: n3-results
+          run-id: 48051178910
+          github-token: ${{ github.token }}
+          path: .
+      - run: pip install numpy==1.26.4 openpyxl
+      - run: python prospective/cross_taxon_nonvolant/n3_readback.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n3-readback
+          path: n3_readback.json

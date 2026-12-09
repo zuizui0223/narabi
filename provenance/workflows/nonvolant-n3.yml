@@ -1,0 +1,32 @@
+name: N3 continuous arboreal ant order and spacing
+on:
+  push:
+    branches: ['analysis/cross-taxon-moth-rank-gap-20261208']
+    paths: ['prospective/cross_taxon_nonvolant/n3.py','.github/workflows/nonvolant-n3.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: alternate-height-source
+          run-id: 48049491144
+          github-token: ${{ github.token }}
+          path: intake
+      - run: pip install numpy==1.26.4 openpyxl xlrd
+      - run: python prospective/cross_taxon_nonvolant/n3.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n3-results
+          path: n3_results.json

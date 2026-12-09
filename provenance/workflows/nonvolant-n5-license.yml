@@ -1,0 +1,17 @@
+name: N5 data reuse license audit
+on:
+  push:
+    branches: ['analysis/cross-taxon-moth-rank-gap-20261208']
+    paths: ['prospective/cross_taxon_nonvolant/n5_license.py','.github/workflows/nonvolant-n5-license.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python prospective/cross_taxon_nonvolant/n5_license.py

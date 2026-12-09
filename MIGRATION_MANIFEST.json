@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-09 JST",
+  "source": "zuizui0223/batter",
+  "destination": "zuizui0223/narabi",
+  "verified_exact_git_blobs": 64,
+  "files": [
+    {
+      "source_path": ".github/workflows/butterfly-b4-intake.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "51b0249ce44e88e2ef97245431b45c318fc4fec9",
+      "destination": "provenance/workflows/butterfly-b4-intake.yml"
+    },
+    {
+      "source_path": ".github/workflows/butterfly-b4a-readback.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "35902489531f60cb1464305f344f324492a4d2c6",
+      "destination": "provenance/workflows/butterfly-b4a-readback.yml"
+    },
+    {
+      "source_path": ".github/workflows/butterfly-b4a.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "18c179df3f00eaab4121cce8bf55c9d862d2efcc",
+      "destination": "provenance/workflows/butterfly-b4a.yml"
+    },
+    {
+      "source_path": ".github/workflows/butterfly-b4b.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "f3c8f8fec16d5b480532b9d8697b524ad63be8e4",
+      "destination": "provenance/workflows/butterfly-b4b.yml"
+    },
+    {
+      "source_path": ".github/workflows/cross-taxon-moth-rank-gap.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "ad1b07d289f82266c4c21aec4149c8e7e6403000",
+      "destination": "provenance/workflows/cross-taxon-moth-rank-gap.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-intake.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "d47555ac863d8f19bba0f7aa5474839418e59ef3",
+      "destination": "provenance/workflows/nonvolant-intake.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n1.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "ba8af09d7f18bcdc98ffb063f76d13fce4f3d216",
+      "destination": "provenance/workflows/nonvolant-n1.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n2.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "7137843b4438738693c343e6c6d0a540a77d84fa",
+      "destination": "provenance/workflows/nonvolant-n2.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n3-readback.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "0e43c2e44ea76b247c9c7778d0301271b7941fb3",
+      "destination": "provenance/workflows/nonvolant-n3-readback.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n3.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "04cc86a6e698d96f938ced2a243c02429c6e686b",
+      "destination": "provenance/workflows/nonvolant-n3.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n4-intake.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "23a716633b071eb347d5af5fd8d8da53c5408910",
+      "destination": "provenance/workflows/nonvolant-n4-intake.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n5-intake.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "57c2906de5a1329baf87de93f2ffe7762082bb18",
+      "destination": "provenance/workflows/nonvolant-n5-intake.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n5-license.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "236474e9c3acdbfaadbd889f45460b30e9a8edd8",
+      "destination": "provenance/workflows/nonvolant-n5-license.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-n5.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "265dbab38b96cfc95229d08e8a9019a3faa9ef45",
+      "destination": "provenance/workflows/nonvolant-n5.yml"
+    },
+    {
+      "source_path": ".github/workflows/nonvolant-schema.yml",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "d5891f21eb747a2ccc7a831d4bdb0f20af041db9",
+      "destination": "provenance/workflows/nonvolant-schema.yml"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B1_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "9c026bd83da73b575cbd9437993725e7c395ceb9",
+      "destination": "prospective/cross_taxon_butterfly/B1_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B2_B3_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "724e13c66747ab7564b65c911c244fb885c755a2",
+      "destination": "prospective/cross_taxon_butterfly/B2_B3_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B2_PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "8ea1b244efdba821d291f71c577000360a0fc201",
+      "destination": "prospective/cross_taxon_butterfly/B2_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B2_RESULTS.json",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "82882466a1afdbcb3827d707fb14d5e885f1f20c",
+      "destination": "prospective/cross_taxon_butterfly/B2_RESULTS.json"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B3_COSTA_RICA_TABLE2.csv",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "3579709eb3a29b37998feea07e001f1381e4bbf1",
+      "destination": "prospective/cross_taxon_butterfly/B3_COSTA_RICA_TABLE2.csv"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B4A_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "116df4f51daca9b817f8fcae64d7265f6c353d4e",
+      "destination": "prospective/cross_taxon_butterfly/B4A_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B4A_PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "648101f1ea1bf01575a61ecbd6618da7934b47b7",
+      "destination": "prospective/cross_taxon_butterfly/B4A_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B4A_READBACK_SCOPE.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "b9f29d6d82cade288bb6d8c0fd4e934c096c7095",
+      "destination": "prospective/cross_taxon_butterfly/B4A_READBACK_SCOPE.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B4B_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "a5ec996f973f64101153e6c3d39c4c48210de4ce",
+      "destination": "prospective/cross_taxon_butterfly/B4B_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/B4B_PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "236a36f893bacc21752b6e0cb36d02e73e20945a",
+      "destination": "prospective/cross_taxon_butterfly/B4B_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/TABLE1.csv",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "03ef6679af5300bea34a85dfb21a2db8322e6d46",
+      "destination": "prospective/cross_taxon_butterfly/TABLE1.csv"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/b2.cjs",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "843a253992521551c654de706c3caf94641634d5",
+      "destination": "prospective/cross_taxon_butterfly/b2.cjs"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/b4_intake.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "8e29d2e340a557e00173666a66de2cee1186d14e",
+      "destination": "prospective/cross_taxon_butterfly/b4_intake.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/b4a.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "e7b695b898241f968fbe0b56bbf69c6a77fb4081",
+      "destination": "prospective/cross_taxon_butterfly/b4a.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/b4a_readback.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "62e974884e1e5175243dcc53e92b341cf13656c6",
+      "destination": "prospective/cross_taxon_butterfly/b4a_readback.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_butterfly/b4b.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "8407b629acc0ea01ce7ea81701847585987ed542",
+      "destination": "prospective/cross_taxon_butterfly/b4b.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_moth/PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "9c6e89cee68c8308f00d2acb94c1f6342aa598b2",
+      "destination": "prospective/cross_taxon_moth/PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_moth/analyze.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "cc1871cb3ce91ae2ff5551dbd1a8b1853c0339ab",
+      "destination": "prospective/cross_taxon_moth/analyze.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N1A_N2B_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "b8edfe1ba4a654c31f1a45a742e250ecd701887c",
+      "destination": "prospective/cross_taxon_nonvolant/N1A_N2B_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N1A_SCOPE.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "baccfa3c8724cfe7eaed37e4229d44a4544c0005",
+      "destination": "prospective/cross_taxon_nonvolant/N1A_SCOPE.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N1_PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "151f745e2df61c03d6b77ad16a791710c8525f81",
+      "destination": "prospective/cross_taxon_nonvolant/N1_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N2B_SCOPE.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "23f0e4365eca7f3104b4a6170dd5d3e1ef55f77f",
+      "destination": "prospective/cross_taxon_nonvolant/N2B_SCOPE.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N2_PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "c10402a6f1998421da112d7661ac8deda189bf9d",
+      "destination": "prospective/cross_taxon_nonvolant/N2_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N3A_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "7468994f2a10ddddd33c3dcbd8d49869a4fd8711",
+      "destination": "prospective/cross_taxon_nonvolant/N3A_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N3A_SCOPE.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "09d4dd0921742170637b6efbc7136ed2f358350f",
+      "destination": "prospective/cross_taxon_nonvolant/N3A_SCOPE.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N3_PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "dd1ac71261c10d64ab5d3458836273eb80494e2b",
+      "destination": "prospective/cross_taxon_nonvolant/N3_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N4_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "618f91ac4ce2063f8a3394958978331cd8348ea5",
+      "destination": "prospective/cross_taxon_nonvolant/N4_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N5_DECISION.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "55453b7955d13c95af270f1205571a7af4ec9bf0",
+      "destination": "prospective/cross_taxon_nonvolant/N5_DECISION.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/N5_PROTOCOL.md",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "fff815c8c2023e144b5957255e90d42f6c48c480",
+      "destination": "prospective/cross_taxon_nonvolant/N5_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/alternate_intake.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "f62f478db6fd2b6ff03428b3999178c40b0a2e83",
+      "destination": "prospective/cross_taxon_nonvolant/alternate_intake.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/continuous_intake.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "762e1c83a084d2be7e1439c799ed9232865eabd3",
+      "destination": "prospective/cross_taxon_nonvolant/continuous_intake.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/intake.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "9806d95d016b9aac24d9ae025268b5a4937e2980",
+      "destination": "prospective/cross_taxon_nonvolant/intake.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n1.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "93984fff9981d1c410ed8f9296ebeee5a54f1cc1",
+      "destination": "prospective/cross_taxon_nonvolant/n1.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n2.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "028aae982ac038964eaa7ec4722cf57861c0c20d",
+      "destination": "prospective/cross_taxon_nonvolant/n2.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n3.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "fc3b92efc531aadbc21371fc8e0bfc169e924d49",
+      "destination": "prospective/cross_taxon_nonvolant/n3.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n3_readback.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "247368a06d8693bbfd3776a922c64f79802c8072",
+      "destination": "prospective/cross_taxon_nonvolant/n3_readback.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n4_intake.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "81d735e76e60ec2858642383cb9780ad877f480d",
+      "destination": "prospective/cross_taxon_nonvolant/n4_intake.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n5.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "9c1c2592dba29465fd8d35deb05b7f693ec60471",
+      "destination": "prospective/cross_taxon_nonvolant/n5.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n5_intake.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "1c941dc0f6fcb929817abd690cc9ce1ea73fd2d7",
+      "destination": "prospective/cross_taxon_nonvolant/n5_intake.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/n5_license.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "a5534aa8e685ac9a8318289983a5bb4d8e98e5fd",
+      "destination": "prospective/cross_taxon_nonvolant/n5_license.py"
+    },
+    {
+      "source_path": "prospective/cross_taxon_nonvolant/schema.py",
+      "source_commit": "f9eb2c2c869684ec6073131a3b9693d18e380ea9",
+      "source_blob": "b96cfeccca2c8d2b7a3f9a382af0996879b386f9",
+      "destination": "prospective/cross_taxon_nonvolant/schema.py"
+    },
+    {
+      "source_path": "prospective/vertical_spine/RANK_GAP_HARMONIZATION_DECISION.md",
+      "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+      "source_blob": "fd3f0a30fdddf1f0aa44c2d5d09a7ef59655a770",
+      "destination": "prospective/vertical_spine/RANK_GAP_HARMONIZATION_DECISION.md"
+    },
+    {
+      "source_path": "prospective/vertical_spine/RANK_GAP_HARMONIZATION_PROTOCOL.md",
+      "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+      "source_blob": "62a76dd36cedbadc79376ff319d8e140a917de5e",
+      "destination": "prospective/vertical_spine/RANK_GAP_HARMONIZATION_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/vertical_spine/RANK_GAP_HARMONIZED_RESULT.json",
+      "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+      "source_blob": "40eeafa0826a8c385188c772d1561ae0f5463d73",
+      "destination": "prospective/vertical_spine/RANK_GAP_HARMONIZED_RESULT.json"
+    },
+    {
+      "source_path": "prospective/vertical_spine/RANK_GAP_INFLUENCE_PROTOCOL.md",
+      "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+      "source_blob": "90cdb63d8ab5e189c014ae90a8f334b1e0d4f816",
+      "destination": "prospective/vertical_spine/RANK_GAP_INFLUENCE_PROTOCOL.md"
+    },
+    {
+      "source_path": "prospective/vertical_spine/RANK_GAP_INFLUENCE_RESULT.json",
+      "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+      "source_blob": "443303efcf8c0a55f793ffb56e21f6fd2ee89a02",
+      "destination": "prospective/vertical_spine/RANK_GAP_INFLUENCE_RESULT.json"
+    },
+    {
+      "source_path": "prospective/vertical_spine/rank_gap_harmonized.cjs",
+      "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+      "source_blob": "07838e3c2829baf76f978b110ef363b7eeb65ad2",
+      "destination": "prospective/vertical_spine/rank_gap_harmonized.cjs"
+    },
+    {
+      "source_path": "prospective/vertical_spine/rank_gap_influence.cjs",
+      "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+      "source_blob": "c15fad5cc4a50b36368092fc54e3830ad8abc728",
+      "destination": "prospective/vertical_spine/rank_gap_influence.cjs"
+    },
+    {
+      "source_path": "prospective/macro_community_fd/wing_call_transfer/functional_layer_manuscript/all_pair_layer_transfer/field_inventory.csv",
+      "source_commit": "51ac6769d90101a1c5a75e80ed57738927feb6fe",
+      "source_blob": "e5a8e8e7ca22604c4d9805e2ab46a0655d397d3d",
+      "destination": "prospective/macro_community_fd/wing_call_transfer/functional_layer_manuscript/all_pair_layer_transfer/field_inventory.csv"
+    }
+  ],
+  "limitations": [
+    "Original Actions artifacts are not copied by this source-file migration; availability remains to be checked.",
+    "Third-party raw data with unresolved permission not redistributed.",
+    "Workflow definitions archived inactive; not a claim of standalone reproduction.",
+    "Original source branches preserved; no destructive history rewrite."
+  ]
+}

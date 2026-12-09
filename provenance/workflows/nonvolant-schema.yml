@@ -1,0 +1,29 @@
+name: Nonvolant schema and count audit
+on:
+  push:
+    branches: ['analysis/cross-taxon-moth-rank-gap-20261208']
+    paths: ['prospective/cross_taxon_nonvolant/schema.py','.github/workflows/nonvolant-schema.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: public-source-intake
+          run-id: 48046855712
+          github-token: ${{ github.token }}
+          path: intake
+      - run: pip install openpyxl
+      - run: python prospective/cross_taxon_nonvolant/schema.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audited-nonvolant-source
+          path: intake/

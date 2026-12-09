@@ -1,0 +1,595 @@
+forest,method,condition,species,low,high,effort_ratio,source,source_species,records,tree_match
+Aargau,acoustic,pooled,hypsugo_savii,0,3,1,core,hypsugo_savii,3,False
+Aargau,acoustic,pooled,myotis_bechsteinii,2,3,1,core,myotis_bechsteinii,5,True
+Aargau,acoustic,pooled,myotis_brandtii,33,29,1,core,myotis_brandtii,62,True
+Aargau,acoustic,pooled,myotis_daubentonii,570,280,1,core,myotis_daubentonii,850,True
+Aargau,acoustic,pooled,myotis_emarginatus,228,137,1,core,myotis_emarginatus,365,True
+Aargau,acoustic,pooled,myotis_myotis,578,24,1,core,myotis_myotis,602,True
+Aargau,acoustic,pooled,myotis_mystacinus,132,19,1,core,myotis_mystacinus,151,True
+Aargau,acoustic,pooled,myotis_nattereri,13,0,1,core,myotis_nattereri,13,True
+Aargau,acoustic,pooled,pipistrellus_kuhlii,436,413,1,core,pipistrellus_kuhlii,849,True
+Aargau,acoustic,pooled,pipistrellus_nathusii,1271,773,1,core,pipistrellus_nathusii,2044,True
+Aargau,acoustic,pooled,pipistrellus_pipistrellus,38402,33827,1,core,pipistrellus_pipistrellus,72229,True
+Aargau,acoustic,pooled,pipistrellus_pygmaeus,130,75,1,core,pipistrellus_pygmaeus,205,True
+Aargau,acoustic,pooled,vespertilio_murinus,0,0,1,core,vespertilio_murinus,0,True
+Amana,acoustic,pooled,cormura_brevirostris,0,38,1.113532934,core,cormura_brevirostris,38,True
+Amana,acoustic,pooled,diclidurus_albus,0,9,1.113532934,core,diclidurus_albus,9,True
+Amana,acoustic,pooled,diclidurus_ingens,0,28,1.113532934,core,diclidurus_ingens,28,True
+Amana,acoustic,pooled,diclidurus_scutatus,0,138,1.113532934,core,diclidurus_scutatus,138,True
+Amana,acoustic,pooled,eptesicus_brasiliensis,10,149,1.113532934,core,eptesicus_brasiliensis,159,True
+Amana,acoustic,pooled,eptesicus_furinalis,1,17,1.113532934,core,eptesicus_furinalis,18,True
+Amana,acoustic,pooled,lasiurus_blossevillii,0,2,1.113532934,core,lasiurus_blossevillii,2,False
+Amana,acoustic,pooled,lasiurus_ega,0,2,1.113532934,core,lasiurus_ega,2,False
+Amana,acoustic,pooled,molossus_currentium,0,11,1.113532934,core,molossus_currentium,11,True
+Amana,acoustic,pooled,molossus_molossus,0,13,1.113532934,core,molossus_molossus,13,True
+Amana,acoustic,pooled,molossus_rufus,0,15,1.113532934,core,molossus_rufus,15,True
+Amana,acoustic,pooled,myotis_albescens,0,3,1.113532934,core,myotis_albescens,3,True
+Amana,acoustic,pooled,myotis_nigricans,0,9,1.113532934,core,myotis_nigricans,9,True
+Amana,acoustic,pooled,myotis_riparius,101,4,1.113532934,core,myotis_riparius,105,True
+Amana,acoustic,pooled,peropteryx_kappleri,0,9,1.113532934,core,peropteryx_kappleri,9,True
+Amana,acoustic,pooled,peropteryx_macrotis,0,36,1.113532934,core,peropteryx_macrotis,36,True
+Amana,acoustic,pooled,peropteryx_trinitatis,0,0,1.113532934,core,peropteryx_trinitatis,0,False
+Amana,acoustic,pooled,promops_centralis,2,31,1.113532934,core,promops_centralis,33,True
+Amana,acoustic,pooled,rhynchonycteris_naso,1,2,1.113532934,core,rhynchonycteris_naso,3,False
+Amana,acoustic,pooled,saccopteryx_bilineata,54,327,1.113532934,core,saccopteryx_bilineata,381,True
+Amana,acoustic,pooled,saccopteryx_canescens,7,30,1.113532934,core,saccopteryx_canescens,37,True
+Amana,acoustic,pooled,saccopteryx_leptura,9,318,1.113532934,core,saccopteryx_leptura,327,True
+Apennines,acoustic,pooled,barbastella_barbastellus,88,178,1,italy_passes,barbastella_barbastellus,266,True
+Apennines,acoustic,pooled,eptesicus_serotinus,2,3,1,italy_passes,eptesicus_serotinus,5,True
+Apennines,acoustic,pooled,hypsugo_savii,2,0,1,italy_passes,hypsugo_savii,2,False
+Apennines,acoustic,pooled,myotis_crypticus,12,7,1,italy_passes,myotis_crypticus,19,False
+Apennines,acoustic,pooled,nyctalus_leisleri,17,24,1,italy_passes,nyctalus_leisleri,41,True
+Apennines,acoustic,pooled,nyctalus_noctula,0,4,1,italy_passes,nyctalus_noctula,4,False
+Apennines,acoustic,pooled,pipistrellus_pipistrellus,284,101,1,italy_passes,pipistrellus_pipistrellus,385,True
+Apennines,acoustic,pooled,pipistrellus_pygmaeus,2,0,1,italy_passes,pipistrellus_pygmaeus,2,True
+Apennines,acoustic,pooled,rhinolophus_hipposideros,1,0,1,italy_passes,rhinolophus_hipposideros,1,False
+Apennines,acoustic,pooled,tadarida_teniotis,6,1,1,italy_passes,tadarida_teniotis,7,True
+BDFFP,acoustic,pooled,cormura_brevirostris,259,3317,1,core,cormura_brevirostris,3576,True
+BDFFP,acoustic,pooled,eptesicus_brasiliensis,29,945,1,core,eptesicus_brasiliensis,974,True
+BDFFP,acoustic,pooled,furipterus_horrens,10,13,1,core,furipterus_horrens,23,True
+BDFFP,acoustic,pooled,myotis_riparius,148,1390,1,core,myotis_riparius,1538,True
+BDFFP,acoustic,pooled,peropteryx_kappleri,22,3717,1,core,peropteryx_kappleri,3739,True
+BDFFP,acoustic,pooled,peropteryx_macrotis,195,5238,1,core,peropteryx_macrotis,5433,True
+BDFFP,acoustic,pooled,pteronotus_alitonus,4444,4020,1,core,pteronotus_alitonus,8464,False
+BDFFP,acoustic,pooled,pteronotus_gymnonotus,72,143,1,core,pteronotus_gymnonotus,215,True
+BDFFP,acoustic,pooled,saccopteryx_bilineata,2416,30319,1,core,saccopteryx_bilineata,32735,True
+BDFFP,acoustic,pooled,saccopteryx_leptura,651,16344,1,core,saccopteryx_leptura,16995,True
+Bavarian,acoustic,pooled,barbastella_barbastellus,2,0,1,core,barbastella_barbastellus,2,True
+Bavarian,acoustic,pooled,eptesicus_nilssonii,1,24,1,core,eptesicus_nilssonii,25,True
+Bavarian,acoustic,pooled,eptesicus_serotinus,0,0,1,core,eptesicus_serotinus,0,True
+Bavarian,acoustic,pooled,myotis_bechsteinii,13,19,1,core,myotis_bechsteinii,32,True
+Bavarian,acoustic,pooled,myotis_daubentonii,13,0,1,core,myotis_daubentonii,13,True
+Bavarian,acoustic,pooled,myotis_myotis,3,2,1,core,myotis_myotis,5,True
+Bavarian,acoustic,pooled,myotis_nattereri,1,2,1,core,myotis_nattereri,3,True
+Bavarian,acoustic,pooled,nyctalus_leisleri,2,0,1,core,nyctalus_leisleri,2,True
+Bavarian,acoustic,pooled,nyctalus_noctula,0,2,1,core,nyctalus_noctula,2,False
+Bavarian,acoustic,pooled,pipistrellus_nathusii,0,1,1,core,pipistrellus_nathusii,1,True
+Bavarian,acoustic,pooled,pipistrellus_pipistrellus,79,18,1,core,pipistrellus_pipistrellus,97,True
+Bavarian,acoustic,pooled,vespertilio_murinus,0,8,1,core,vespertilio_murinus,8,True
+Belarus_E1,acoustic,pooled,barbastella_barbastellus,2,0,1,core,barbastella_barbastellus,2,True
+Belarus_E1,acoustic,pooled,eptesicus_nilssonii,0,0,1,core,eptesicus_nilssonii,0,True
+Belarus_E1,acoustic,pooled,eptesicus_serotinus,0,0,1,core,eptesicus_serotinus,0,True
+Belarus_E1,acoustic,pooled,myotis_alcathoe,0,0,1,core,myotis_alcathoe,0,True
+Belarus_E1,acoustic,pooled,myotis_dasycneme,1,0,1,core,myotis_dasycneme,1,False
+Belarus_E1,acoustic,pooled,myotis_daubentonii,3,0,1,core,myotis_daubentonii,3,True
+Belarus_E1,acoustic,pooled,myotis_nattereri,7,1,1,core,myotis_nattereri,8,True
+Belarus_E1,acoustic,pooled,nyctalus_leisleri,0,0,1,core,nyctalus_leisleri,0,True
+Belarus_E1,acoustic,pooled,nyctalus_noctula,0,0,1,core,nyctalus_noctula,0,False
+Belarus_E1,acoustic,pooled,pipistrellus_nathusii,1,7,1,core,pipistrellus_nathusii,8,True
+Belarus_E1,acoustic,pooled,pipistrellus_pipistrellus,0,0,1,core,pipistrellus_pipistrellus,0,True
+Belarus_E1,acoustic,pooled,pipistrellus_pygmaeus,6,4,1,core,pipistrellus_pygmaeus,10,True
+Belarus_E1,acoustic,pooled,vespertilio_murinus,0,1,1,core,vespertilio_murinus,1,True
+Greensboro,acoustic,pooled,eptesicus_fuscus,1666,3240,1,external,eptesicus_fuscus,4906,True
+Greensboro,acoustic,pooled,lasionycteris_noctivagans,843,1394,1,external,lasionycteris_noctivagans,2237,True
+Greensboro,acoustic,pooled,lasiurus_borealis,412,2591,1,external,lasiurus_borealis,3003,True
+Greensboro,acoustic,pooled,lasiurus_cinereus,798,1357,1,external,lasiurus_cinereus,2155,True
+Greensboro,acoustic,pooled,nycticeius_humeralis,686,1827,1,external,nycticeius_humeralis,2513,True
+Greensboro,acoustic,pooled,perimyotis_subflavus,27,449,1,external,perimyotis_subflavus,476,True
+Greensboro,acoustic,pooled,tadarida_brasiliensis,659,2169,1,external,tadarida_brasiliensis,2828,True
+Nouragues,acoustic,pooled,cormura_brevirostris,4,269,1,external,cormura_brevirostris,273,True
+Nouragues,acoustic,pooled,myotis_riparius,27,2,1,external,myotis_riparius,29,True
+Nouragues,acoustic,pooled,peropteryx_kappleri,237,1072,1,external,peropteryx_kappleri,1309,True
+Nouragues,acoustic,pooled,peropteryx_macrotis,0,3781,1,external,peropteryx_macrotis,3781,True
+Nouragues,acoustic,pooled,saccopteryx_bilineata,368,3100,1,external,saccopteryx_bilineata,3468,True
+Nouragues,acoustic,pooled,saccopteryx_leptura,2,587,1,external,saccopteryx_leptura,589,True
+Thayatal,acoustic,pooled,barbastella_barbastellus,38,13,1,core,barbastella_barbastellus,51,True
+Thayatal,acoustic,pooled,eptesicus_nilssonii,5,1,1,core,eptesicus_nilssonii,6,True
+Thayatal,acoustic,pooled,eptesicus_serotinus,26,5,1,core,eptesicus_serotinus,31,True
+Thayatal,acoustic,pooled,myotis_alcathoe,35,91,1,core,myotis_alcathoe,126,True
+Thayatal,acoustic,pooled,myotis_bechsteinii,20,40,1,core,myotis_bechsteinii,60,True
+Thayatal,acoustic,pooled,myotis_daubentonii,54,12,1,core,myotis_daubentonii,66,True
+Thayatal,acoustic,pooled,myotis_emarginatus,4,5,1,core,myotis_emarginatus,9,True
+Thayatal,acoustic,pooled,myotis_myotis,13,0,1,core,myotis_myotis,13,True
+Thayatal,acoustic,pooled,myotis_nattereri,7,0,1,core,myotis_nattereri,7,True
+Thayatal,acoustic,pooled,nyctalus_leisleri,1,4,1,core,nyctalus_leisleri,5,True
+Thayatal,acoustic,pooled,nyctalus_noctula,0,2,1,core,nyctalus_noctula,2,False
+Thayatal,acoustic,pooled,pipistrellus_pipistrellus,568,182,1,core,pipistrellus_pipistrellus,750,True
+Thayatal,acoustic,pooled,pipistrellus_pygmaeus,64,30,1,core,pipistrellus_pygmaeus,94,True
+Thayatal,acoustic,pooled,rhinolophus_hipposideros,0,2,1,core,rhinolophus_hipposideros,2,False
+Thayatal,acoustic,pooled,vespertilio_murinus,0,1,1,core,vespertilio_murinus,1,True
+Amana,capture,pooled,ametrida_centurio,0,1,0.3,archived_exact_capture,ametrida_centurio,1,True
+Amana,capture,pooled,artibeus_concolor,1,5,0.3,archived_exact_capture,artibeus_concolor,6,True
+Amana,capture,pooled,artibeus_lituratus,3,6,0.3,archived_exact_capture,artibeus_lituratus,9,True
+Amana,capture,pooled,artibeus_obscurus,38,12,0.3,archived_exact_capture,artibeus_obscurus,50,True
+Amana,capture,pooled,artibeus_planirostris,92,54,0.3,archived_exact_capture,artibeus_planirostris,146,True
+Amana,capture,pooled,artibeus_watsoni,2,7,0.3,archived_exact_capture,artibeus_watsoni,9,False
+Amana,capture,pooled,carollia_brevicauda,8,1,0.3,archived_exact_capture,carollia_brevicauda,9,True
+Amana,capture,pooled,carollia_castanea,15,2,0.3,archived_exact_capture,carollia_castanea,17,True
+Amana,capture,pooled,carollia_perspicillata,118,33,0.3,archived_exact_capture,carollia_perspicillata,151,True
+Amana,capture,pooled,chiroderma_trinitatum,0,2,0.3,archived_exact_capture,chiroderma_trinitatum,2,True
+Amana,capture,pooled,chiroderma_villosum,1,1,0.3,archived_exact_capture,chiroderma_villosum,2,True
+Amana,capture,pooled,chrotopterus_auritus,6,0,0.3,archived_exact_capture,chrotopterus_auritus,6,True
+Amana,capture,pooled,cormura_brevirostris,3,0,0.3,archived_exact_capture,cormura_brevirostris,3,True
+Amana,capture,pooled,dermanura_cinerea,0,1,0.3,archived_exact_capture,artibeus_cinereus,1,True
+Amana,capture,pooled,dermanura_glauca,1,6,0.3,archived_exact_capture,artibeus_glaucus,7,True
+Amana,capture,pooled,dermanura_gnoma,1,4,0.3,archived_exact_capture,artibeus_gnomus,5,True
+Amana,capture,pooled,dermanura_phaeotis,0,1,0.3,archived_exact_capture,artibeus_phaeotis,1,False
+Amana,capture,pooled,desmodus_rotundus,7,0,0.3,archived_exact_capture,desmodus_rotundus,7,True
+Amana,capture,pooled,glossophaga_commissarisi,1,0,0.3,archived_exact_capture,glossophaga_commissarisi,1,False
+Amana,capture,pooled,glossophaga_soricina,30,23,0.3,archived_exact_capture,glossophaga_soricina,53,True
+Amana,capture,pooled,glyphonycteris_daviesi,2,0,0.3,archived_exact_capture,glyphonycteris_daviesi,2,False
+Amana,capture,pooled,glyphonycteris_sylvestris,1,1,0.3,archived_exact_capture,glyphonycteris_sylvestris,2,False
+Amana,capture,pooled,lampronycteris_brachyotis,0,3,0.3,archived_exact_capture,lampronycteris_brachyotis,3,True
+Amana,capture,pooled,lophostoma_brasiliense,1,0,0.3,archived_exact_capture,lophostoma_brasiliense,1,True
+Amana,capture,pooled,lophostoma_carrikeri,1,1,0.3,archived_exact_capture,lophostoma_carrikeri,2,False
+Amana,capture,pooled,lophostoma_silvicolum,20,0,0.3,archived_exact_capture,tonatia_silvicola,20,True
+Amana,capture,pooled,mesophylla_macconnelli,28,9,0.3,archived_exact_capture,mesophylla_macconnelli,37,True
+Amana,capture,pooled,micronycteris_megalotis,2,0,0.3,archived_exact_capture,micronycteris_megalotis,2,True
+Amana,capture,pooled,micronycteris_microtis,1,0,0.3,archived_exact_capture,micronycteris_microtis,1,False
+Amana,capture,pooled,micronycteris_minuta,2,1,0.3,archived_exact_capture,micronycteris_minuta,3,True
+Amana,capture,pooled,micronycteris_schmidtorum,2,1,0.3,archived_exact_capture,micronycteris_schmidtorum,3,False
+Amana,capture,pooled,mimon_crenulatum,9,1,0.3,archived_exact_capture,mimon_crenulatum,10,True
+Amana,capture,pooled,myotis_albescens,6,2,0.3,archived_exact_capture,myotis_albescens,8,True
+Amana,capture,pooled,myotis_nigricans,3,0,0.3,archived_exact_capture,myotis_nigricans,3,True
+Amana,capture,pooled,myotis_riparius,3,0,0.3,archived_exact_capture,myotis_riparius,3,True
+Amana,capture,pooled,peropteryx_leucoptera,1,1,0.3,archived_exact_capture,peropteryx_leucoptera,2,False
+Amana,capture,pooled,peropteryx_macrotis,0,1,0.3,archived_exact_capture,peropteryx_macrotis,1,True
+Amana,capture,pooled,phylloderma_stenops,4,1,0.3,archived_exact_capture,phylloderma_stenops,5,True
+Amana,capture,pooled,phyllostomus_discolor,1,1,0.3,archived_exact_capture,phyllostomus_discolor,2,True
+Amana,capture,pooled,phyllostomus_elongatus,91,0,0.3,archived_exact_capture,phyllostomus_elongatus,91,True
+Amana,capture,pooled,phyllostomus_hastatus,4,6,0.3,archived_exact_capture,phyllostomus_hastatus,10,True
+Amana,capture,pooled,platyrrhinus_helleri,9,15,0.3,archived_exact_capture,platyrrhinus_helleri,24,True
+Amana,capture,pooled,rhinophylla_pumilio,31,14,0.3,archived_exact_capture,rhinophylla_pumilio,45,True
+Amana,capture,pooled,rhynchonycteris_naso,1,0,0.3,archived_exact_capture,rhynchonycteris_naso,1,False
+Amana,capture,pooled,saccopteryx_bilineata,13,5,0.3,archived_exact_capture,saccopteryx_bilineata,18,True
+Amana,capture,pooled,saccopteryx_canescens,3,1,0.3,archived_exact_capture,saccopteryx_canescens,4,True
+Amana,capture,pooled,saccopteryx_leptura,2,3,0.3,archived_exact_capture,saccopteryx_leptura,5,True
+Amana,capture,pooled,sturnira_tildae,10,4,0.3,archived_exact_capture,sturnira_tildae,14,True
+Amana,capture,pooled,thyroptera_discifera,1,0,0.3,archived_exact_capture,thyroptera_discifera,1,False
+Amana,capture,pooled,tonatia_saurophila,17,6,0.3,archived_exact_capture,tonatia_saurophila,23,True
+Amana,capture,pooled,trachops_cirrhosus,33,0,0.3,archived_exact_capture,trachops_cirrhosus,33,True
+Amana,capture,pooled,trinycteris_nicefori,1,0,0.3,archived_exact_capture,trinycteris_nicefori,1,True
+Amana,capture,pooled,uroderma_bilobatum,4,10,0.3,archived_exact_capture,uroderma_bilobatum,14,True
+Amana,capture,pooled,vampyressa_pusila,3,1,0.3,archived_exact_capture,vampyressa_pusila,4,False
+Amana,capture,pooled,vampyriscus_brocki,3,12,0.3,archived_exact_capture,vampyriscus_brocki,15,True
+Amana,capture,pooled,vampyrum_spectrum,5,0,0.3,archived_exact_capture,vampyrum_spectrum,5,True
+BDFFP,capture,pooled,ametrida_centurio,3,20,0.4627636677,archived_exact_capture,ametrida_centurio,23,True
+BDFFP,capture,pooled,artibeus_concolor,25,161,0.4627636677,archived_exact_capture,artibeus_concolor,186,True
+BDFFP,capture,pooled,artibeus_lituratus,9,17,0.4627636677,archived_exact_capture,artibeus_lituratus,26,True
+BDFFP,capture,pooled,artibeus_obscurus,24,12,0.4627636677,archived_exact_capture,artibeus_obscurus,36,True
+BDFFP,capture,pooled,carollia_brevicauda,27,0,0.4627636677,archived_exact_capture,carollia_brevicauda,27,True
+BDFFP,capture,pooled,carollia_perspicillata,244,27,0.4627636677,archived_exact_capture,carollia_perspicillata,271,True
+BDFFP,capture,pooled,choeroniscus_minor,4,2,0.4627636677,archived_exact_capture,choeroniscus_minor,6,True
+BDFFP,capture,pooled,cormura_brevirostris,1,4,0.4627636677,archived_exact_capture,cormura_brevirostris,5,True
+BDFFP,capture,pooled,dermanura_cinerea,9,49,0.4627636677,archived_exact_capture,artibeus_cinereus,58,True
+BDFFP,capture,pooled,dermanura_gnoma,3,19,0.4627636677,archived_exact_capture,artibeus_gnomus,22,True
+BDFFP,capture,pooled,lophostoma_silvicolum,16,1,0.4627636677,archived_exact_capture,tonatia_silvicola,17,True
+BDFFP,capture,pooled,mesophylla_macconnelli,1,4,0.4627636677,archived_exact_capture,mesophylla_macconnelli,5,True
+BDFFP,capture,pooled,mimon_crenulatum,8,1,0.4627636677,archived_exact_capture,mimon_crenulatum,9,True
+BDFFP,capture,pooled,phylloderma_stenops,5,1,0.4627636677,archived_exact_capture,phylloderma_stenops,6,True
+BDFFP,capture,pooled,phyllostomus_elongatus,9,0,0.4627636677,archived_exact_capture,phyllostomus_elongatus,9,True
+BDFFP,capture,pooled,phyllostomus_hastatus,0,7,0.4627636677,archived_exact_capture,phyllostomus_hastatus,7,True
+BDFFP,capture,pooled,pteronotus_parnellii,15,0,0.4627636677,archived_exact_capture,pteronotus_parnellii,15,True
+BDFFP,capture,pooled,rhinophylla_pumilio,72,13,0.4627636677,archived_exact_capture,rhinophylla_pumilio,85,True
+BDFFP,capture,pooled,saccopteryx_canescens,0,5,0.4627636677,archived_exact_capture,saccopteryx_canescens,5,True
+BDFFP,capture,pooled,sturnira_lilium,6,2,0.4627636677,archived_exact_capture,sturnira_lilium,8,True
+BDFFP,capture,pooled,sturnira_tildae,5,2,0.4627636677,archived_exact_capture,sturnira_tildae,7,True
+BDFFP,capture,pooled,tonatia_saurophila,14,6,0.4627636677,archived_exact_capture,tonatia_saurophila,20,True
+BDFFP,capture,pooled,trachops_cirrhosus,6,0,0.4627636677,archived_exact_capture,trachops_cirrhosus,6,True
+BDFFP,capture,pooled,vampyriscus_bidens,0,13,0.4627636677,archived_exact_capture,vampyressa_bidens,13,True
+Caparu,capture,pooled,anoura_geoffroyi,0,1,1,hdl:1992/21935,anoura_geoffroyi,1,True
+Caparu,capture,pooled,artibeus_jamaicensis_sensu_2005,1,0,1,hdl:1992/21935,artibeus_jamaicensis_sensu_2005,1,False
+Caparu,capture,pooled,artibeus_lituratus,6,7,1,hdl:1992/21935,artibeus_lituratus,13,True
+Caparu,capture,pooled,artibeus_obscurus,11,7,1,hdl:1992/21935,artibeus_obscurus,18,True
+Caparu,capture,pooled,carollia_perspicillata,1,0,1,hdl:1992/21935,carollia_perspicillata,1,True
+Caparu,capture,pooled,cormura_brevirostris,0,1,1,hdl:1992/21935,cormura_brevirostris,1,True
+Caparu,capture,pooled,lonchophylla_thomasi,0,1,1,hdl:1992/21935,lonchophylla_thomasi,1,True
+Caparu,capture,pooled,mesophylla_macconnelli,2,7,1,hdl:1992/21935,mesophylla_macconnelli,9,True
+Caparu,capture,pooled,phyllostomus_elongatus,2,0,1,hdl:1992/21935,phyllostomus_elongatus,2,True
+Caparu,capture,pooled,phyllostomus_hastatus,0,1,1,hdl:1992/21935,phyllostomus_hastatus,1,True
+Caparu,capture,pooled,rhinophylla_pumilio,3,8,1,hdl:1992/21935,rhinophylla_pumilio,11,True
+Caparu,capture,pooled,sturnira_lilium_sensu_2005,0,2,1,hdl:1992/21935,sturnira_lilium_sensu_2005,2,False
+Caparu,capture,pooled,sturnira_magna,1,14,1,hdl:1992/21935,sturnira_magna,15,True
+Caparu,capture,pooled,sturnira_tildae,0,3,1,hdl:1992/21935,sturnira_tildae,3,True
+Caparu,capture,pooled,thyroptera_tricolor,1,0,1,hdl:1992/21935,thyroptera_tricolor,1,False
+Catuaba,capture,pooled,artibeus_lituratus,4,1,0.25,archived_exact_capture,artibeus_lituratus,5,True
+Catuaba,capture,pooled,artibeus_obscurus,0,1,0.25,archived_exact_capture,artibeus_obscurus,1,True
+Catuaba,capture,pooled,artibeus_planirostris,4,2,0.25,archived_exact_capture,artibeus_planirostris,6,True
+Catuaba,capture,pooled,dermanura_cinerea,2,0,0.25,archived_exact_capture,artibeus_cinereus,2,True
+Catuaba,capture,pooled,desmodus_rotundus,1,2,0.25,archived_exact_capture,desmodus_rotundus,3,True
+Catuaba,capture,pooled,glossophaga_soricina,4,1,0.25,archived_exact_capture,glossophaga_soricina,5,True
+Catuaba,capture,pooled,glyphonycteris_sylvestris,2,0,0.25,archived_exact_capture,glyphonycteris_sylvestris,2,False
+Catuaba,capture,pooled,lampronycteris_brachyotis,4,1,0.25,archived_exact_capture,lampronycteris_brachyotis,5,True
+Catuaba,capture,pooled,lophostoma_brasiliense,1,0,0.25,archived_exact_capture,lophostoma_brasiliense,1,True
+Catuaba,capture,pooled,lophostoma_silvicolum,5,1,0.25,archived_exact_capture,tonatia_silvicola,6,True
+Catuaba,capture,pooled,mesophylla_macconnelli,2,0,0.25,archived_exact_capture,mesophylla_macconnelli,2,True
+Catuaba,capture,pooled,micronycteris_hirsuta,3,0,0.25,archived_exact_capture,micronycteris_hirsuta,3,False
+Catuaba,capture,pooled,mimon_crenulatum,1,2,0.25,archived_exact_capture,mimon_crenulatum,3,True
+Catuaba,capture,pooled,phyllostomus_elongatus,3,2,0.25,archived_exact_capture,phyllostomus_elongatus,5,True
+Catuaba,capture,pooled,phyllostomus_hastatus,1,5,0.25,archived_exact_capture,phyllostomus_hastatus,6,True
+Catuaba,capture,pooled,platyrrhinus_brachycephalus,0,1,0.25,archived_exact_capture,platyrrhinus_brachycephalus,1,False
+Catuaba,capture,pooled,sturnira_lilium,1,0,0.25,archived_exact_capture,sturnira_lilium,1,True
+Catuaba,capture,pooled,sturnira_tildae,4,0,0.25,archived_exact_capture,sturnira_tildae,4,True
+Catuaba,capture,pooled,tonatia_saurophila,3,3,0.25,archived_exact_capture,tonatia_saurophila,6,True
+Catuaba,capture,pooled,trachops_cirrhosus,2,0,0.25,archived_exact_capture,trachops_cirrhosus,2,True
+Catuaba,capture,pooled,uroderma_bilobatum,0,1,0.25,archived_exact_capture,uroderma_bilobatum,1,True
+Catuaba,capture,pooled,vampyressa_thyone,1,0,0.25,archived_exact_capture,vampyressa_thyone,1,True
+Catuaba,capture,pooled,vampyriscus_bidens,2,0,0.25,archived_exact_capture,vampyressa_bidens,2,True
+Dzibilchaltun,capture,pooled,artibeus_intermedius,5,1,1,archived_exact_capture,artibeus_intermedius,6,False
+Dzibilchaltun,capture,pooled,artibeus_jamaicensis,55,25,1,archived_exact_capture,artibeus_jamaicensis,80,True
+Dzibilchaltun,capture,pooled,artibeus_lituratus,1,0,1,archived_exact_capture,artibeus_lituratus,1,True
+Dzibilchaltun,capture,pooled,carollia_sowelli,10,0,1,archived_exact_capture,carollia_sowelli,10,True
+Dzibilchaltun,capture,pooled,centurio_senex,1,0,1,archived_exact_capture,centurio_senex,1,False
+Dzibilchaltun,capture,pooled,dermanura_phaeotis,2,0,1,archived_exact_capture,dermanura_phaeotis,2,False
+Dzibilchaltun,capture,pooled,desmodus_rotundus,7,0,1,archived_exact_capture,desmodus_rotundus,7,True
+Dzibilchaltun,capture,pooled,diphylla_ecaudata,4,2,1,archived_exact_capture,diphylla_ecaudata,6,True
+Dzibilchaltun,capture,pooled,glossophaga_soricina,18,2,1,archived_exact_capture,glossophaga_soricina,20,True
+Dzibilchaltun,capture,pooled,micronycteris_microtis,1,0,1,archived_exact_capture,micronycteris_microtis,1,False
+Dzibilchaltun,capture,pooled,myotis_elegans,0,1,1,archived_exact_capture,myotis_elegans,1,False
+Dzibilchaltun,capture,pooled,sturnira_lilium,15,1,1,archived_exact_capture,sturnira_lilium,16,True
+Guacharacal,capture,pooled,artibeus_lituratus,2,4,0.71428571429,archived_exact_capture,artibeus_lituratus,6,True
+Guacharacal,capture,pooled,artibeus_planirostris,33,68,0.71428571429,archived_exact_capture,artibeus_planirostris,101,True
+Guacharacal,capture,pooled,carollia_brevicauda,12,11,0.71428571429,archived_exact_capture,carollia_brevicauda,23,True
+Guacharacal,capture,pooled,carollia_castanea,2,0,0.71428571429,archived_exact_capture,carollia_castanea,2,True
+Guacharacal,capture,pooled,carollia_perspicillata,1,0,0.71428571429,archived_exact_capture,carollia_perspicillata,1,True
+Guacharacal,capture,pooled,dermanura_anderseni,2,0,0.71428571429,archived_exact_capture,dermanura_anderseni,2,True
+Guacharacal,capture,pooled,lophostoma_silvicolum,4,0,0.71428571429,archived_exact_capture,lophostoma_silvicolum,4,True
+Guacharacal,capture,pooled,phyllostomus_elongatus,1,0,0.71428571429,archived_exact_capture,phyllostomus_elongatus,1,True
+Guacharacal,capture,pooled,phyllostomus_hastatus,0,1,0.71428571429,archived_exact_capture,phyllostomus_hastatus,1,True
+Guacharacal,capture,pooled,platyrrhinus_helleri,0,2,0.71428571429,archived_exact_capture,platyrrhinus_helleri,2,True
+Guacharacal,capture,pooled,rhogeessa_io,0,1,0.71428571429,archived_exact_capture,rhogeessa_io,1,False
+Guacharacal,capture,pooled,sturnira_lilium,0,6,0.71428571429,archived_exact_capture,sturnira_lilium,6,True
+Guacharacal,capture,pooled,uroderma_bilobatum,3,17,0.71428571429,archived_exact_capture,uroderma_bilobatum,20,True
+Madre_Selva,capture,pooled,artibeus_concolor,0,1,1,madre_selva_table4.csv,Artibeus concolor,1,True
+Madre_Selva,capture,pooled,artibeus_lituratus,5,15,1,madre_selva_table4.csv,Artibeus lituratus,20,True
+Madre_Selva,capture,pooled,artibeus_obscurus,4,8,1,madre_selva_table4.csv,Artibeus obscurus,12,True
+Madre_Selva,capture,pooled,artibeus_planirostris,14,33,1,madre_selva_table4.csv,Artibeus planirostris,47,True
+Madre_Selva,capture,pooled,carollia_brevicauda,10,8,1,madre_selva_table4.csv,Carollia brevicauda,18,True
+Madre_Selva,capture,pooled,carollia_castanea,0,2,1,madre_selva_table4.csv,Carollia castanea,2,True
+Madre_Selva,capture,pooled,carollia_perspicillata,6,15,1,madre_selva_table4.csv,Carollia perspicillata,21,True
+Madre_Selva,capture,pooled,chiroderma_salvini,0,1,1,madre_selva_table4.csv,Chiroderma salvini,1,False
+Madre_Selva,capture,pooled,chiroderma_villosum,0,3,1,madre_selva_table4.csv,Chiroderma villosum,3,True
+Madre_Selva,capture,pooled,choeroniscus_minor,1,0,1,madre_selva_table4.csv,Choeroniscus minor,1,True
+Madre_Selva,capture,pooled,chrotopterus_auritus,0,1,1,madre_selva_table4.csv,Chrotopterus auritus,1,True
+Madre_Selva,capture,pooled,dermanura_anderseni,1,9,1,madre_selva_table4.csv,Artibeus anderseni,10,True
+Madre_Selva,capture,pooled,dermanura_glauca,0,1,1,madre_selva_table4.csv,Artibeus glaucus,1,True
+Madre_Selva,capture,pooled,dermanura_gnoma,2,9,1,madre_selva_table4.csv,Artibeus gnomus,11,True
+Madre_Selva,capture,pooled,glossophaga_soricina,2,0,1,madre_selva_table4.csv,Glossophaga soricina,2,True
+Madre_Selva,capture,pooled,lonchophylla_thomasi,1,1,1,madre_selva_table4.csv,Lonchophylla thomasi,2,True
+Madre_Selva,capture,pooled,lophostoma_silvicolum,1,1,1,madre_selva_table4.csv,Lophostoma silvicolum,2,True
+Madre_Selva,capture,pooled,mesophylla_macconnelli,0,3,1,madre_selva_table4.csv,Mesophylla macconnelli,3,True
+Madre_Selva,capture,pooled,phyllostomus_discolor,0,2,1,madre_selva_table4.csv,Phyllostomus discolor,2,True
+Madre_Selva,capture,pooled,phyllostomus_hastatus,5,4,1,madre_selva_table4.csv,Phyllostomus hastatus,9,True
+Madre_Selva,capture,pooled,platyrrhinus_brachycephalus,0,1,1,madre_selva_table4.csv,Platyrrhinus brachycephalus,1,False
+Madre_Selva,capture,pooled,platyrrhinus_helleri,4,11,1,madre_selva_table4.csv,Platyrrhinus helleri,15,True
+Madre_Selva,capture,pooled,rhinophylla_fischerae,0,2,1,madre_selva_table4.csv,Rhinophylla fischerae,2,True
+Madre_Selva,capture,pooled,rhinophylla_pumilio,3,6,1,madre_selva_table4.csv,Rhinophylla pumilio,9,True
+Madre_Selva,capture,pooled,saccopteryx_leptura,0,1,1,madre_selva_table4.csv,Saccopteryx leptura,1,True
+Madre_Selva,capture,pooled,sturnira_lilium,0,3,1,madre_selva_table4.csv,Sturnira lilium,3,True
+Madre_Selva,capture,pooled,sturnira_tildae,0,1,1,madre_selva_table4.csv,Sturnira tildae,1,True
+Madre_Selva,capture,pooled,uroderma_bilobatum,1,8,1,madre_selva_table4.csv,Uroderma bilobatum,9,True
+Madre_Selva,capture,pooled,uroderma_magnirostrum,0,1,1,madre_selva_table4.csv,Uroderma magnirostrum,1,True
+Madre_Selva,capture,pooled,vampyressa_thyone,0,4,1,madre_selva_table4.csv,Vampyressa thyone,4,True
+Madre_Selva,capture,pooled,vampyriscus_bidens,1,0,1,madre_selva_table4.csv,Vampyressa bidens,1,True
+Madre_Selva,capture,pooled,vampyriscus_brocki,2,3,1,madre_selva_table4.csv,Vampyressa brocki,5,True
+Makiling,capture,pooled,cynopterus_brachyotis,0,192,3.240740741,archived_exact_capture,cynopterus_brachyotis,192,True
+Makiling,capture,pooled,eonycteris_spelaea,0,6,3.240740741,archived_exact_capture,eonycteris_spelaea,6,True
+Makiling,capture,pooled,haplonycteris_fischeri,0,13,3.240740741,archived_exact_capture,haplonycteris_fischeri,13,True
+Makiling,capture,pooled,hipposideros_diadema,0,8,3.240740741,archived_exact_capture,hipposideros_diadema,8,True
+Makiling,capture,pooled,hipposideros_obscurus,0,1,3.240740741,archived_exact_capture,hipposideros_obscurus,1,False
+Makiling,capture,pooled,macroglossus_minimus,2,21,3.240740741,archived_exact_capture,macroglossus_minimus,23,True
+Makiling,capture,pooled,megaderma_spasma,4,0,3.240740741,archived_exact_capture,megaderma_spasma,4,False
+Makiling,capture,pooled,murina_cyclotis,1,0,3.240740741,archived_exact_capture,murina_cyclotis,1,False
+Makiling,capture,pooled,myotis_horsfieldii,0,1,3.240740741,archived_exact_capture,myotis_horsfieldii,1,False
+Makiling,capture,pooled,myotis_muricola,1,5,3.240740741,archived_exact_capture,myotis_muricola,6,True
+Makiling,capture,pooled,philetor_brachypterus,0,2,3.240740741,archived_exact_capture,philetor_brachypterus,2,False
+Makiling,capture,pooled,pipistrellus_javanicus,0,12,3.240740741,archived_exact_capture,pipistrellus_javanicus,12,True
+Makiling,capture,pooled,ptenochirus_jagori,1,1012,3.240740741,archived_exact_capture,ptenochirus_jagori,1013,True
+Makiling,capture,pooled,rhinolophus_arcuatus,3,6,3.240740741,archived_exact_capture,rhinolophus_arcuatus,9,True
+Makiling,capture,pooled,rhinolophus_macrotis,0,2,3.240740741,archived_exact_capture,rhinolophus_macrotis,2,False
+Makiling,capture,pooled,rhinolophus_rufus,0,1,3.240740741,archived_exact_capture,rhinolophus_rufus,1,False
+Makiling,capture,pooled,rhinolophus_subrufus,0,26,3.240740741,archived_exact_capture,rhinolophus_subrufus,26,True
+Makiling,capture,pooled,rhinolophus_virgo,0,1,3.240740741,archived_exact_capture,rhinolophus_virgo,1,False
+Makiling,capture,pooled,rousettus_amplexicaudatus,0,4,3.240740741,archived_exact_capture,rousettus_amplexicaudatus,4,True
+Mocoa,capture,pooled,anoura_geoffroyi,0,2,1,10.31687/saremMN.26.33.01.09.e1131,anoura_geoffroyi,2,True
+Mocoa,capture,pooled,artibeus_lituratus,1,10,1,10.31687/saremMN.26.33.01.09.e1131,artibeus_lituratus,11,True
+Mocoa,capture,pooled,artibeus_obscurus,5,33,1,10.31687/saremMN.26.33.01.09.e1131,artibeus_obscurus,38,True
+Mocoa,capture,pooled,artibeus_planirostris,0,5,1,10.31687/saremMN.26.33.01.09.e1131,artibeus_planirostris,5,True
+Mocoa,capture,pooled,carollia_brevicauda,4,2,1,10.31687/saremMN.26.33.01.09.e1131,carollia_brevicauda,6,True
+Mocoa,capture,pooled,carollia_castanea,1,0,1,10.31687/saremMN.26.33.01.09.e1131,carollia_castanea,1,True
+Mocoa,capture,pooled,carollia_perspicillata,12,5,1,10.31687/saremMN.26.33.01.09.e1131,carollia_perspicillata,17,True
+Mocoa,capture,pooled,hsunycteris_thomasi,1,0,1,10.31687/saremMN.26.33.01.09.e1131,hsunycteris_thomasi,1,False
+Mocoa,capture,pooled,mesophylla_macconnelli,2,4,1,10.31687/saremMN.26.33.01.09.e1131,mesophylla_macconnelli,6,True
+Mocoa,capture,pooled,molossus_pretiosus,7,0,1,10.31687/saremMN.26.33.01.09.e1131,molossus_pretiosus,7,True
+Mocoa,capture,pooled,molossus_rufus,2,0,1,10.31687/saremMN.26.33.01.09.e1131,molossus_rufus,2,True
+Mocoa,capture,pooled,myotis_nigricans,36,0,1,10.31687/saremMN.26.33.01.09.e1131,myotis_nigricans,36,True
+Mocoa,capture,pooled,neoeptesicus_cf_orinocensis,12,0,1,10.31687/saremMN.26.33.01.09.e1131,neoeptesicus_cf_orinocensis,12,False
+Mocoa,capture,pooled,nyctinomops_cf_laticaudatus,1,0,1,10.31687/saremMN.26.33.01.09.e1131,nyctinomops_cf_laticaudatus,1,False
+Mocoa,capture,pooled,platyrrhinus_angustirostris,2,10,1,10.31687/saremMN.26.33.01.09.e1131,platyrrhinus_angustirostris,12,False
+Mocoa,capture,pooled,platyrrhinus_infuscus,4,5,1,10.31687/saremMN.26.33.01.09.e1131,platyrrhinus_infuscus,9,True
+Mocoa,capture,pooled,sturnira_giannae,2,6,1,10.31687/saremMN.26.33.01.09.e1131,sturnira_giannae,8,False
+Mocoa,capture,pooled,vampyressa_thyone,0,5,1,10.31687/saremMN.26.33.01.09.e1131,vampyressa_thyone,5,True
+Mocoa,capture,pooled,vampyriscus_bidens,0,1,1,10.31687/saremMN.26.33.01.09.e1131,vampyriscus_bidens,1,True
+Mocoa,capture,pooled,vampyrodes_major,0,1,1,10.31687/saremMN.26.33.01.09.e1131,vampyrodes_major,1,False
+Palanan,capture,pooled,cynopterus_luzoniensis,37,198,0.3148148148,archived_exact_capture,cynopterus_luzoniensis,235,True
+Palanan,capture,pooled,eonycteris_robusta,17,487,0.3148148148,archived_exact_capture,eonycteris_robusta,504,True
+Palanan,capture,pooled,eonycteris_spelaea,0,7,0.3148148148,archived_exact_capture,eonycteris_spelaea,7,True
+Palanan,capture,pooled,haplonycteris_fischeri,1,51,0.3148148148,archived_exact_capture,haplonycteris_fischeri,52,True
+Palanan,capture,pooled,macroglossus_minimus,19,45,0.3148148148,archived_exact_capture,macroglossus_minimus,64,True
+Palanan,capture,pooled,ptenochirus_jagori,12,117,0.3148148148,archived_exact_capture,ptenochirus_jagori,129,True
+Palanan,capture,pooled,pteropus_leucopterus,0,16,0.3148148148,archived_exact_capture,desmalopex_leucopterus,16,True
+Palanan,capture,pooled,rousettus_amplexicaudatus,5,231,0.3148148148,archived_exact_capture,rousettus_amplexicaudatus,236,True
+Paracou,capture,pooled,ametrida_centurio,6,4,0.10906759627,archived_exact_capture,ametrida_centurio,10,True
+Paracou,capture,pooled,anoura_caudifera,1,0,0.10906759627,archived_exact_capture,anoura_caudifera,1,False
+Paracou,capture,pooled,artibeus_concolor,22,2,0.10906759627,archived_exact_capture,artibeus_concolor,24,True
+Paracou,capture,pooled,artibeus_jamaicensis,71,2,0.10906759627,archived_exact_capture,artibeus_jamaicensis,73,True
+Paracou,capture,pooled,artibeus_lituratus,40,12,0.10906759627,archived_exact_capture,artibeus_lituratus,52,True
+Paracou,capture,pooled,artibeus_obscurus,104,7,0.10906759627,archived_exact_capture,artibeus_obscurus,111,True
+Paracou,capture,pooled,carollia_perspicillata,1049,18,0.10906759627,archived_exact_capture,carollia_perspicillata,1067,True
+Paracou,capture,pooled,chiroderma_trinitatum,11,2,0.10906759627,archived_exact_capture,chiroderma_trinitatum,13,True
+Paracou,capture,pooled,chiroderma_villosum,4,4,0.10906759627,archived_exact_capture,chiroderma_villosum,8,True
+Paracou,capture,pooled,choeroniscus_minor,7,0,0.10906759627,archived_exact_capture,choeroniscus_minor,7,True
+Paracou,capture,pooled,chrotopterus_auritus,5,0,0.10906759627,archived_exact_capture,chrotopterus_auritus,5,True
+Paracou,capture,pooled,cormura_brevirostris,7,12,0.10906759627,archived_exact_capture,cormura_brevirostris,19,True
+Paracou,capture,pooled,dermanura_cinerea,37,1,0.10906759627,archived_exact_capture,artibeus_cinereus,38,True
+Paracou,capture,pooled,dermanura_gnoma,51,4,0.10906759627,archived_exact_capture,artibeus_gnomus,55,True
+Paracou,capture,pooled,desmodus_rotundus,5,0,0.10906759627,archived_exact_capture,desmodus_rotundus,5,True
+Paracou,capture,pooled,diaemus_youngi,2,1,0.10906759627,archived_exact_capture,diaemus_youngi,3,False
+Paracou,capture,pooled,diclidurus_scutatus,0,1,0.10906759627,archived_exact_capture,diclidurus_scutatus,1,True
+Paracou,capture,pooled,ectophylla_macconnelli,1,0,0.10906759627,archived_exact_capture,ectophylla_macconnelli,1,False
+Paracou,capture,pooled,eptesicus_chiriquinus,2,4,0.10906759627,archived_exact_capture,eptesicus_chiriquinus,6,True
+Paracou,capture,pooled,eptesicus_furinalis,14,8,0.10906759627,archived_exact_capture,eptesicus_furinalis,22,True
+Paracou,capture,pooled,eumops_auripendulus,0,3,0.10906759627,archived_exact_capture,eumops_auripendulus,3,False
+Paracou,capture,pooled,eumops_hansae,0,1,0.10906759627,archived_exact_capture,eumops_hansae,1,False
+Paracou,capture,pooled,glossophaga_soricina,45,0,0.10906759627,archived_exact_capture,glossophaga_soricina,45,True
+Paracou,capture,pooled,glyphonycteris_daviesi,2,0,0.10906759627,archived_exact_capture,glyphonycteris_daviesi,2,False
+Paracou,capture,pooled,glyphonycteris_sylvestris,1,0,0.10906759627,archived_exact_capture,glyphonycteris_sylvestris,1,False
+Paracou,capture,pooled,lasiurus_blossevillii,1,1,0.10906759627,archived_exact_capture,lasiurus_blossevillii,2,False
+Paracou,capture,pooled,lichonycteris_obscura,1,0,0.10906759627,archived_exact_capture,lichonycteris_obscura,1,False
+Paracou,capture,pooled,lonchophylla_thomasi,36,1,0.10906759627,archived_exact_capture,lonchophylla_thomasi,37,True
+Paracou,capture,pooled,lophostoma_brasiliense,9,0,0.10906759627,archived_exact_capture,tonatia_brasiliense,9,True
+Paracou,capture,pooled,lophostoma_schulzi,7,0,0.10906759627,archived_exact_capture,tonatia_schulzi,7,True
+Paracou,capture,pooled,lophostoma_silvicolum,11,0,0.10906759627,archived_exact_capture,tonatia_silvicola,11,True
+Paracou,capture,pooled,micronycteris_brosseti,1,0,0.10906759627,archived_exact_capture,micronycteris_brosseti,1,False
+Paracou,capture,pooled,micronycteris_hirsuta,3,0,0.10906759627,archived_exact_capture,micronycteris_hirsuta,3,False
+Paracou,capture,pooled,micronycteris_homezi,0,1,0.10906759627,archived_exact_capture,micronycteris_homezi,1,False
+Paracou,capture,pooled,micronycteris_megalotis,8,0,0.10906759627,archived_exact_capture,micronycteris_megalotis,8,True
+Paracou,capture,pooled,micronycteris_microtis,3,0,0.10906759627,archived_exact_capture,micronycteris_microtis,3,False
+Paracou,capture,pooled,micronycteris_minuta,6,0,0.10906759627,archived_exact_capture,micronycteris_minuta,6,True
+Paracou,capture,pooled,micronycteris_schmidtorum,2,0,0.10906759627,archived_exact_capture,micronycteris_schmidtorum,2,False
+Paracou,capture,pooled,mimon_bennettii,1,0,0.10906759627,archived_exact_capture,mimon_bennettii,1,True
+Paracou,capture,pooled,mimon_crenulatum,17,0,0.10906759627,archived_exact_capture,mimon_crenulatum,17,True
+Paracou,capture,pooled,molossops_abrasus,0,1,0.10906759627,archived_exact_capture,molossops_abrasus,1,False
+Paracou,capture,pooled,molossops_paranus,0,1,0.10906759627,archived_exact_capture,molossops_paranus,1,False
+Paracou,capture,pooled,molossus_barnesi,2,0,0.10906759627,archived_exact_capture,molossus_barnesi,2,False
+Paracou,capture,pooled,molossus_molossus,93,104,0.10906759627,archived_exact_capture,molossus_molossus,197,True
+Paracou,capture,pooled,molossus_rufus,19,28,0.10906759627,archived_exact_capture,molossus_rufus,47,True
+Paracou,capture,pooled,molossus_sinaloae,0,12,0.10906759627,archived_exact_capture,molossus_sinaloae,12,True
+Paracou,capture,pooled,myotis_nigricans,25,4,0.10906759627,archived_exact_capture,myotis_nigricans,29,True
+Paracou,capture,pooled,myotis_riparius,11,0,0.10906759627,archived_exact_capture,myotis_riparius,11,True
+Paracou,capture,pooled,noctilio_albiventris,1,0,0.10906759627,archived_exact_capture,noctilio_albiventris,1,False
+Paracou,capture,pooled,noctilio_leporinus,3,0,0.10906759627,archived_exact_capture,noctilio_leporinus,3,False
+Paracou,capture,pooled,peropteryx_kappleri,4,5,0.10906759627,archived_exact_capture,peropteryx_kappleri,9,True
+Paracou,capture,pooled,peropteryx_leucoptera,1,0,0.10906759627,archived_exact_capture,peropteryx_leucoptera,1,False
+Paracou,capture,pooled,phylloderma_stenops,8,0,0.10906759627,archived_exact_capture,phylloderma_stenops,8,True
+Paracou,capture,pooled,phyllostomus_discolor,14,3,0.10906759627,archived_exact_capture,phyllostomus_discolor,17,True
+Paracou,capture,pooled,phyllostomus_elongatus,157,1,0.10906759627,archived_exact_capture,phyllostomus_elongatus,158,True
+Paracou,capture,pooled,phyllostomus_hastatus,34,22,0.10906759627,archived_exact_capture,phyllostomus_hastatus,56,True
+Paracou,capture,pooled,platyrrhinus_helleri,11,3,0.10906759627,archived_exact_capture,platyrrhinus_helleri,14,True
+Paracou,capture,pooled,promops_centralis,0,2,0.10906759627,archived_exact_capture,promops_centralis,2,True
+Paracou,capture,pooled,pteronotus_parnellii,18,0,0.10906759627,archived_exact_capture,pteronotus_parnellii,18,True
+Paracou,capture,pooled,rhinophylla_pumilio,106,2,0.10906759627,archived_exact_capture,rhinophylla_pumilio,108,True
+Paracou,capture,pooled,saccopteryx_bilineata,14,11,0.10906759627,archived_exact_capture,saccopteryx_bilineata,25,True
+Paracou,capture,pooled,saccopteryx_gymnura,2,0,0.10906759627,archived_exact_capture,saccopteryx_gymnura,2,False
+Paracou,capture,pooled,saccopteryx_leptura,10,6,0.10906759627,archived_exact_capture,saccopteryx_leptura,16,True
+Paracou,capture,pooled,sturnira_lilium,83,0,0.10906759627,archived_exact_capture,sturnira_lilium,83,True
+Paracou,capture,pooled,sturnira_tildae,51,3,0.10906759627,archived_exact_capture,sturnira_tildae,54,True
+Paracou,capture,pooled,thyroptera_tricolor,3,1,0.10906759627,archived_exact_capture,thyroptera_tricolor,4,False
+Paracou,capture,pooled,tonatia_carrikeri,1,0,0.10906759627,archived_exact_capture,tonatia_carrikeri,1,False
+Paracou,capture,pooled,tonatia_saurophila,60,1,0.10906759627,archived_exact_capture,tonatia_saurophila,61,True
+Paracou,capture,pooled,trachops_cirrhosus,52,0,0.10906759627,archived_exact_capture,trachops_cirrhosus,52,True
+Paracou,capture,pooled,trinycteris_nicefori,9,0,0.10906759627,archived_exact_capture,trinycteris_nicefori,9,True
+Paracou,capture,pooled,uroderma_bilobatum,21,0,0.10906759627,archived_exact_capture,uroderma_bilobatum,21,True
+Paracou,capture,pooled,vampyriscus_brocki,4,3,0.10906759627,archived_exact_capture,vampyressa_brocki,7,True
+Paracou,capture,pooled,vampyrum_spectrum,4,0,0.10906759627,archived_exact_capture,vampyrum_spectrum,4,True
+Paranapiacaba,capture,pooled,anoura_caudifer,3,0,1,archived_exact_capture,anoura_caudifer,3,True
+Paranapiacaba,capture,pooled,artibeus_fimbriatus,7,4,1,archived_exact_capture,artibeus_fimbriatus,11,True
+Paranapiacaba,capture,pooled,artibeus_lituratus,13,8,1,archived_exact_capture,artibeus_lituratus,21,True
+Paranapiacaba,capture,pooled,artibeus_obscurus,2,0,1,archived_exact_capture,artibeus_obscurus,2,True
+Paranapiacaba,capture,pooled,carollia_perspicillata,17,0,1,archived_exact_capture,carollia_perspicillata,17,True
+Paranapiacaba,capture,pooled,desmodus_rotundus,1,0,1,archived_exact_capture,desmodus_rotundus,1,True
+Paranapiacaba,capture,pooled,eptesicus_brasiliensis,0,2,1,archived_exact_capture,eptesicus_brasiliensis,2,True
+Paranapiacaba,capture,pooled,histiotus_velatus,1,0,1,archived_exact_capture,histiotus_velatus,1,False
+Paranapiacaba,capture,pooled,myotis_albescens,1,0,1,archived_exact_capture,myotis_albescens,1,True
+Paranapiacaba,capture,pooled,myotis_nigricans,1,0,1,archived_exact_capture,myotis_nigricans,1,True
+Paranapiacaba,capture,pooled,platyrrhinus_lineatus,1,3,1,archived_exact_capture,platyrrhinus_lineatus,4,False
+Paranapiacaba,capture,pooled,pygoderma_bilabiatum,3,2,1,archived_exact_capture,pygoderma_bilabiatum,5,True
+Paranapiacaba,capture,pooled,sturnira_lilium,14,4,1,archived_exact_capture,sturnira_lilium,18,True
+PedrasGrandes,capture,pooled,anoura_caudifer,10,5,0.98327759197,archived_exact_capture,anoura_caudifer,15,True
+PedrasGrandes,capture,pooled,anoura_geoffroyi,6,16,0.98327759197,archived_exact_capture,anoura_geoffroyi,22,True
+PedrasGrandes,capture,pooled,artibeus_fimbriatus,2,18,0.98327759197,archived_exact_capture,artibeus_fimbriatus,20,True
+PedrasGrandes,capture,pooled,artibeus_lituratus,68,37,0.98327759197,archived_exact_capture,artibeus_lituratus,105,True
+PedrasGrandes,capture,pooled,artibeus_obscurus,5,10,0.98327759197,archived_exact_capture,artibeus_obscurus,15,True
+PedrasGrandes,capture,pooled,carollia_perspicillata,29,1,0.98327759197,archived_exact_capture,carollia_perspicillata,30,True
+PedrasGrandes,capture,pooled,desmodus_rotundus,6,2,0.98327759197,archived_exact_capture,desmodus_rotundus,8,True
+PedrasGrandes,capture,pooled,diphylla_ecaudata,0,1,0.98327759197,archived_exact_capture,diphylla_ecaudata,1,True
+PedrasGrandes,capture,pooled,eptesicus_brasiliensis,0,1,0.98327759197,archived_exact_capture,eptesicus_brasiliensis,1,True
+PedrasGrandes,capture,pooled,eptesicus_diminutus,2,10,0.98327759197,archived_exact_capture,eptesicus_diminutus,12,True
+PedrasGrandes,capture,pooled,eptesicus_furinalis,0,4,0.98327759197,archived_exact_capture,eptesicus_furinalis,4,True
+PedrasGrandes,capture,pooled,glossophaga_soricina,0,2,0.98327759197,archived_exact_capture,glossophaga_soricina,2,True
+PedrasGrandes,capture,pooled,lasiurus_blossevillii,0,1,0.98327759197,archived_exact_capture,lasiurus_blossevillii,1,False
+PedrasGrandes,capture,pooled,mimon_bennettii,6,1,0.98327759197,archived_exact_capture,mimon_bennettii,7,True
+PedrasGrandes,capture,pooled,myotis_dinellii,0,1,0.98327759197,archived_exact_capture,myotis_dinellii,1,False
+PedrasGrandes,capture,pooled,myotis_nigricans,11,3,0.98327759197,archived_exact_capture,myotis_nigricans,14,True
+PedrasGrandes,capture,pooled,myotis_riparius,1,4,0.98327759197,archived_exact_capture,myotis_riparius,5,True
+PedrasGrandes,capture,pooled,myotis_ruber,9,6,0.98327759197,archived_exact_capture,myotis_ruber,15,True
+PedrasGrandes,capture,pooled,platyrrhinus_recifinus,0,1,0.98327759197,archived_exact_capture,platyrrhinus_recifinus,1,True
+PedrasGrandes,capture,pooled,pygoderma_bilabiatum,0,5,0.98327759197,archived_exact_capture,pygoderma_bilabiatum,5,True
+PedrasGrandes,capture,pooled,sturnira_lilium,18,29,0.98327759197,archived_exact_capture,sturnira_lilium,47,True
+PedrasGrandes,capture,pooled,vampyressa_pusilla,0,1,0.98327759197,archived_exact_capture,vampyressa_pusilla,1,True
+Pinkaiti,capture,logged,ametrida_centurio,0,0,0.2803030303,pinkaiti_table1.csv,Ametrida centurio,0,True
+Pinkaiti,capture,logged,artibeus_concolor,0,2,0.2803030303,pinkaiti_table1.csv,Artibeus concolor,2,True
+Pinkaiti,capture,logged,artibeus_lituratus,63,194,0.2803030303,pinkaiti_table1.csv,Artibeus lituratus,257,True
+Pinkaiti,capture,logged,artibeus_obscurus,14,10,0.2803030303,pinkaiti_table1.csv,Artibeus obscurus,24,True
+Pinkaiti,capture,logged,artibeus_planirostris,13,20,0.2803030303,pinkaiti_table1.csv,Artibeus planirostris,33,True
+Pinkaiti,capture,logged,artibeus_sp.,3,1,0.2803030303,pinkaiti_table1.csv,Artibeus sp.,4,False
+Pinkaiti,capture,logged,carollia_brevicauda,2,0,0.2803030303,pinkaiti_table1.csv,Carollia brevicauda,2,True
+Pinkaiti,capture,logged,carollia_perspicillata,30,12,0.2803030303,pinkaiti_table1.csv,Carollia perspicillata,42,True
+Pinkaiti,capture,logged,centronycteris_maximiliani,0,0,0.2803030303,pinkaiti_table1.csv,Centronycteris maximiliani,0,False
+Pinkaiti,capture,logged,chiroderma_trinitatum,1,0,0.2803030303,pinkaiti_table1.csv,Chiroderma trinitatum,1,True
+Pinkaiti,capture,logged,chiroderma_villosum,2,0,0.2803030303,pinkaiti_table1.csv,Chiroderma villosum,2,True
+Pinkaiti,capture,logged,choeroniscus_minor,0,0,0.2803030303,pinkaiti_table1.csv,Choeroniscus minor,0,True
+Pinkaiti,capture,logged,chrotopterus_auritus,1,0,0.2803030303,pinkaiti_table1.csv,Chrotopterus auritus,1,True
+Pinkaiti,capture,logged,dermanura_cinerea,9,1,0.2803030303,pinkaiti_table1.csv,Artibeus cinereus,10,True
+Pinkaiti,capture,logged,dermanura_glauca,1,1,0.2803030303,pinkaiti_table1.csv,Artibeus glaucus,2,True
+Pinkaiti,capture,logged,dermanura_gnoma,0,2,0.2803030303,pinkaiti_table1.csv,Artibeus gnomus,2,True
+Pinkaiti,capture,logged,desmodus_rotundus,0,0,0.2803030303,pinkaiti_table1.csv,Desmodus rotundus,0,True
+Pinkaiti,capture,logged,glossophaga_soricina,,,0.2803030303,pinkaiti_table1.csv,Glossophaga soricina,,True
+Pinkaiti,capture,logged,glyphonycteris_daviesi,0,0,0.2803030303,pinkaiti_table1.csv,Glyphonycteris daviesi,0,False
+Pinkaiti,capture,logged,lasiurus_blossevillii,0,0,0.2803030303,pinkaiti_table1.csv,Lasiurus blossevillii,0,False
+Pinkaiti,capture,logged,lionycteris_spurelli,1,0,0.2803030303,pinkaiti_table1.csv,Lionycteris spurelli,1,False
+Pinkaiti,capture,logged,lonchophylla_thomasi,0,10,0.2803030303,pinkaiti_table1.csv,Lonchophylla thomasi,10,True
+Pinkaiti,capture,logged,lophostoma_brasiliense,1,0,0.2803030303,pinkaiti_table1.csv,Lophostoma brasiliense,1,True
+Pinkaiti,capture,logged,lophostoma_silvicolum,3,0,0.2803030303,pinkaiti_table1.csv,Lophostoma silvicolum,3,True
+Pinkaiti,capture,logged,mesophylla_macconnelli,2,0,0.2803030303,pinkaiti_table1.csv,Mesophylla macconnelli,2,True
+Pinkaiti,capture,logged,micronycteris_brosseti,0,0,0.2803030303,pinkaiti_table1.csv,Micronycteris brosseti,0,False
+Pinkaiti,capture,logged,micronycteris_homezi,0,1,0.2803030303,pinkaiti_table1.csv,Micronycteris homezi,1,False
+Pinkaiti,capture,logged,molossops_neglectus,0,1,0.2803030303,pinkaiti_table1.csv,Molossops neglectus,1,False
+Pinkaiti,capture,logged,myotis_albescens,0,0,0.2803030303,pinkaiti_table1.csv,Myotis albescens,0,True
+Pinkaiti,capture,logged,myotis_nigricans,3,2,0.2803030303,pinkaiti_table1.csv,Myotis nigricans,5,True
+Pinkaiti,capture,logged,myotis_riparius,0,0,0.2803030303,pinkaiti_table1.csv,Myotis riparius,0,True
+Pinkaiti,capture,logged,phyllostomus_elongatus,0,0,0.2803030303,pinkaiti_table1.csv,Phyllostomus elongatus,0,True
+Pinkaiti,capture,logged,phyllostomus_hastatus,0,0,0.2803030303,pinkaiti_table1.csv,Phyllostomus hastatus,0,True
+Pinkaiti,capture,logged,platyrrhinus_helleri,6,4,0.2803030303,pinkaiti_table1.csv,Platyrrhinus helleri,10,True
+Pinkaiti,capture,logged,pteronotus_parnellii,0,0,0.2803030303,pinkaiti_table1.csv,Pteronotus parnellii,0,True
+Pinkaiti,capture,logged,rhinophylla_fischerae,2,0,0.2803030303,pinkaiti_table1.csv,Rhinophylla fischerae,2,True
+Pinkaiti,capture,logged,rhinophylla_pumilio,1,1,0.2803030303,pinkaiti_table1.csv,Rhinophylla pumilio,2,True
+Pinkaiti,capture,logged,rhogeessa_hussoni,0,1,0.2803030303,pinkaiti_table1.csv,Rhogeessa hussoni,1,False
+Pinkaiti,capture,logged,saccopteryx_bilineata,0,1,0.2803030303,pinkaiti_table1.csv,Saccopteryx bilineata,1,True
+Pinkaiti,capture,logged,saccopteryx_leptura,0,3,0.2803030303,pinkaiti_table1.csv,Saccopteryx leptura,3,True
+Pinkaiti,capture,logged,sturnira_lilium,3,3,0.2803030303,pinkaiti_table1.csv,Sturnira lilium,6,True
+Pinkaiti,capture,logged,sturnira_tildae,8,0,0.2803030303,pinkaiti_table1.csv,Sturnira tildae,8,True
+Pinkaiti,capture,logged,tonatia_saurophila,0,0,0.2803030303,pinkaiti_table1.csv,Tonatia saurophila,0,True
+Pinkaiti,capture,logged,trachops_cirrhosus,2,0,0.2803030303,pinkaiti_table1.csv,Trachops cirrhosus,2,True
+Pinkaiti,capture,logged,trinycteris_nicefori,0,3,0.2803030303,pinkaiti_table1.csv,Trinycteris nicefori,3,True
+Pinkaiti,capture,logged,uroderma_bilobatum,32,24,0.2803030303,pinkaiti_table1.csv,Uroderma bilobatum,56,True
+Pinkaiti,capture,logged,uroderma_magnirostrum,4,3,0.2803030303,pinkaiti_table1.csv,Uroderma magnirostrum,7,True
+Pinkaiti,capture,logged,vampyriscus_brocki,0,0,0.2803030303,pinkaiti_table1.csv,Vampyressa brocki,0,True
+Pinkaiti,capture,logged,vampyrodes_caraccioli,1,1,0.2803030303,pinkaiti_table1.csv,Vampyrodes caraccioli,2,True
+Pinkaiti,capture,unlogged,ametrida_centurio,0,1,0.31070889894,pinkaiti_table1.csv,Ametrida centurio,1,True
+Pinkaiti,capture,unlogged,artibeus_concolor,5,7,0.31070889894,pinkaiti_table1.csv,Artibeus concolor,12,True
+Pinkaiti,capture,unlogged,artibeus_lituratus,88,202,0.31070889894,pinkaiti_table1.csv,Artibeus lituratus,290,True
+Pinkaiti,capture,unlogged,artibeus_obscurus,14,9,0.31070889894,pinkaiti_table1.csv,Artibeus obscurus,23,True
+Pinkaiti,capture,unlogged,artibeus_planirostris,11,14,0.31070889894,pinkaiti_table1.csv,Artibeus planirostris,25,True
+Pinkaiti,capture,unlogged,artibeus_sp.,0,1,0.31070889894,pinkaiti_table1.csv,Artibeus sp.,1,False
+Pinkaiti,capture,unlogged,carollia_brevicauda,1,0,0.31070889894,pinkaiti_table1.csv,Carollia brevicauda,1,True
+Pinkaiti,capture,unlogged,carollia_perspicillata,23,12,0.31070889894,pinkaiti_table1.csv,Carollia perspicillata,35,True
+Pinkaiti,capture,unlogged,centronycteris_maximiliani,1,0,0.31070889894,pinkaiti_table1.csv,Centronycteris maximiliani,1,False
+Pinkaiti,capture,unlogged,chiroderma_trinitatum,0,0,0.31070889894,pinkaiti_table1.csv,Chiroderma trinitatum,0,True
+Pinkaiti,capture,unlogged,chiroderma_villosum,1,0,0.31070889894,pinkaiti_table1.csv,Chiroderma villosum,1,True
+Pinkaiti,capture,unlogged,choeroniscus_minor,0,1,0.31070889894,pinkaiti_table1.csv,Choeroniscus minor,1,True
+Pinkaiti,capture,unlogged,chrotopterus_auritus,1,0,0.31070889894,pinkaiti_table1.csv,Chrotopterus auritus,1,True
+Pinkaiti,capture,unlogged,dermanura_cinerea,11,1,0.31070889894,pinkaiti_table1.csv,Artibeus cinereus,12,True
+Pinkaiti,capture,unlogged,dermanura_glauca,0,0,0.31070889894,pinkaiti_table1.csv,Artibeus glaucus,0,True
+Pinkaiti,capture,unlogged,dermanura_gnoma,0,1,0.31070889894,pinkaiti_table1.csv,Artibeus gnomus,1,True
+Pinkaiti,capture,unlogged,desmodus_rotundus,1,1,0.31070889894,pinkaiti_table1.csv,Desmodus rotundus,2,True
+Pinkaiti,capture,unlogged,glossophaga_soricina,,,0.31070889894,pinkaiti_table1.csv,Glossophaga soricina,,True
+Pinkaiti,capture,unlogged,glyphonycteris_daviesi,0,1,0.31070889894,pinkaiti_table1.csv,Glyphonycteris daviesi,1,False
+Pinkaiti,capture,unlogged,lasiurus_blossevillii,1,0,0.31070889894,pinkaiti_table1.csv,Lasiurus blossevillii,1,False
+Pinkaiti,capture,unlogged,lionycteris_spurelli,0,0,0.31070889894,pinkaiti_table1.csv,Lionycteris spurelli,0,False
+Pinkaiti,capture,unlogged,lonchophylla_thomasi,2,0,0.31070889894,pinkaiti_table1.csv,Lonchophylla thomasi,2,True
+Pinkaiti,capture,unlogged,lophostoma_brasiliense,0,0,0.31070889894,pinkaiti_table1.csv,Lophostoma brasiliense,0,True
+Pinkaiti,capture,unlogged,lophostoma_silvicolum,9,0,0.31070889894,pinkaiti_table1.csv,Lophostoma silvicolum,9,True
+Pinkaiti,capture,unlogged,mesophylla_macconnelli,0,0,0.31070889894,pinkaiti_table1.csv,Mesophylla macconnelli,0,True
+Pinkaiti,capture,unlogged,micronycteris_brosseti,1,0,0.31070889894,pinkaiti_table1.csv,Micronycteris brosseti,1,False
+Pinkaiti,capture,unlogged,micronycteris_homezi,0,0,0.31070889894,pinkaiti_table1.csv,Micronycteris homezi,0,False
+Pinkaiti,capture,unlogged,molossops_neglectus,0,0,0.31070889894,pinkaiti_table1.csv,Molossops neglectus,0,False
+Pinkaiti,capture,unlogged,myotis_albescens,1,0,0.31070889894,pinkaiti_table1.csv,Myotis albescens,1,True
+Pinkaiti,capture,unlogged,myotis_nigricans,1,1,0.31070889894,pinkaiti_table1.csv,Myotis nigricans,2,True
+Pinkaiti,capture,unlogged,myotis_riparius,3,0,0.31070889894,pinkaiti_table1.csv,Myotis riparius,3,True
+Pinkaiti,capture,unlogged,phyllostomus_elongatus,2,0,0.31070889894,pinkaiti_table1.csv,Phyllostomus elongatus,2,True
+Pinkaiti,capture,unlogged,phyllostomus_hastatus,1,0,0.31070889894,pinkaiti_table1.csv,Phyllostomus hastatus,1,True
+Pinkaiti,capture,unlogged,platyrrhinus_helleri,4,4,0.31070889894,pinkaiti_table1.csv,Platyrrhinus helleri,8,True
+Pinkaiti,capture,unlogged,pteronotus_parnellii,16,0,0.31070889894,pinkaiti_table1.csv,Pteronotus parnellii,16,True
+Pinkaiti,capture,unlogged,rhinophylla_fischerae,1,0,0.31070889894,pinkaiti_table1.csv,Rhinophylla fischerae,1,True
+Pinkaiti,capture,unlogged,rhinophylla_pumilio,0,1,0.31070889894,pinkaiti_table1.csv,Rhinophylla pumilio,1,True
+Pinkaiti,capture,unlogged,rhogeessa_hussoni,0,0,0.31070889894,pinkaiti_table1.csv,Rhogeessa hussoni,0,False
+Pinkaiti,capture,unlogged,saccopteryx_bilineata,0,0,0.31070889894,pinkaiti_table1.csv,Saccopteryx bilineata,0,True
+Pinkaiti,capture,unlogged,saccopteryx_leptura,2,0,0.31070889894,pinkaiti_table1.csv,Saccopteryx leptura,2,True
+Pinkaiti,capture,unlogged,sturnira_lilium,0,0,0.31070889894,pinkaiti_table1.csv,Sturnira lilium,0,True
+Pinkaiti,capture,unlogged,sturnira_tildae,0,0,0.31070889894,pinkaiti_table1.csv,Sturnira tildae,0,True
+Pinkaiti,capture,unlogged,tonatia_saurophila,1,0,0.31070889894,pinkaiti_table1.csv,Tonatia saurophila,1,True
+Pinkaiti,capture,unlogged,trachops_cirrhosus,3,0,0.31070889894,pinkaiti_table1.csv,Trachops cirrhosus,3,True
+Pinkaiti,capture,unlogged,trinycteris_nicefori,1,1,0.31070889894,pinkaiti_table1.csv,Trinycteris nicefori,2,True
+Pinkaiti,capture,unlogged,uroderma_bilobatum,3,8,0.31070889894,pinkaiti_table1.csv,Uroderma bilobatum,11,True
+Pinkaiti,capture,unlogged,uroderma_magnirostrum,2,2,0.31070889894,pinkaiti_table1.csv,Uroderma magnirostrum,4,True
+Pinkaiti,capture,unlogged,vampyriscus_brocki,0,2,0.31070889894,pinkaiti_table1.csv,Vampyressa brocki,2,True
+Pinkaiti,capture,unlogged,vampyrodes_caraccioli,2,3,0.31070889894,pinkaiti_table1.csv,Vampyrodes caraccioli,5,True
+RioDoce,capture,pooled,artibeus_lituratus,74,77,0.25,archived_exact_capture,artibeus_lituratus,151,True
+RioDoce,capture,pooled,artibeus_obscurus,8,5,0.25,archived_exact_capture,artibeus_obscurus,13,True
+RioDoce,capture,pooled,artibeus_planirostris,7,6,0.25,archived_exact_capture,artibeus_planirostris,13,True
+RioDoce,capture,pooled,carollia_perspicillata,258,7,0.25,archived_exact_capture,carollia_perspicillata,265,True
+RioDoce,capture,pooled,chiroderma_villosum,0,24,0.25,archived_exact_capture,chiroderma_villosum,24,True
+RioDoce,capture,pooled,desmodus_rotundus,35,2,0.25,archived_exact_capture,desmodus_rotundus,37,True
+RioDoce,capture,pooled,glossophaga_soricina,22,3,0.25,archived_exact_capture,glossophaga_soricina,25,True
+RioDoce,capture,pooled,molossus_aztecus,1,13,0.25,archived_exact_capture,molossus_aztecus,14,True
+RioDoce,capture,pooled,molossus_molossus,0,6,0.25,archived_exact_capture,molossus_molossus,6,True
+RioDoce,capture,pooled,myotis_nigricans,6,1,0.25,archived_exact_capture,myotis_nigricans,7,True
+RioDoce,capture,pooled,nyctinomops_laticaudatus,0,17,0.25,archived_exact_capture,nyctinomops_laticaudatus,17,True
+RioDoce,capture,pooled,sturnira_lilium,4,4,0.25,archived_exact_capture,sturnira_lilium,8,True
+RioDoce,capture,pooled,trachops_cirrhosus,6,0,0.25,archived_exact_capture,trachops_cirrhosus,6,True
+Rio_Itaya,capture,pooled,artibeus_lituratus,5,3,1,itaya_table2.csv,Artibeus lituratus,8,True
+Rio_Itaya,capture,pooled,artibeus_obscurus,19,14,1,itaya_table2.csv,Artibeus obscurus,33,True
+Rio_Itaya,capture,pooled,artibeus_planirostris,5,4,1,itaya_table2.csv,Artibeus planirostris,9,True
+Rio_Itaya,capture,pooled,carollia_brevicauda,6,5,1,itaya_table2.csv,Carollia brevicauda,11,True
+Rio_Itaya,capture,pooled,carollia_perspicillata,12,3,1,itaya_table2.csv,Carollia perspicillata,15,True
+Rio_Itaya,capture,pooled,chiroderma_villosum,1,4,1,itaya_table2.csv,Chiroderma villosum,5,True
+Rio_Itaya,capture,pooled,dermanura_anderseni,1,0,1,itaya_table2.csv,Artibeus anderseni,1,True
+Rio_Itaya,capture,pooled,dermanura_glauca,8,7,1,itaya_table2.csv,Artibeus glaucus,15,True
+Rio_Itaya,capture,pooled,dermanura_phaeotis,2,2,1,itaya_table2.csv,Artibeus phaeotis,4,False
+Rio_Itaya,capture,pooled,mesophylla_macconnelli,1,1,1,itaya_table2.csv,Mesophylla macconelli,2,True
+Rio_Itaya,capture,pooled,rhinophylla_fischerae,9,7,1,itaya_table2.csv,Rhinophylla fischerae,16,True
+Rio_Itaya,capture,pooled,rhinophylla_pumilio,20,14,1,itaya_table2.csv,Rhinophylla pumilio,34,True
+Rio_Itaya,capture,pooled,sturnira_lilium,1,2,1,itaya_table2.csv,Sturnira lilium,3,True
+Rio_Itaya,capture,pooled,sturnira_magna,1,2,1,itaya_table2.csv,Sturnira magna,3,True
+Rio_Itaya,capture,pooled,sturnira_tildae,6,8,1,itaya_table2.csv,Sturnira tildae,14,True
+Rio_Itaya,capture,pooled,uroderma_bilobatum,6,3,1,itaya_table2.csv,Uroderma bilobatum,9,True
+Rio_Itaya,capture,pooled,uroderma_magnirostrum,5,3,1,itaya_table2.csv,Uroderma magnirostrum,8,True
+Rio_Itaya,capture,pooled,vampyressa_pusilla,1,0,1,itaya_table2.csv,Vampiressa pusilla,1,True
+Rio_Itaya,capture,pooled,vampyriscus_bidens,2,1,1,itaya_table2.csv,Vampiressa bidens,3,True
+Rio_Itaya,capture,pooled,vampyriscus_brocki,0,1,1,itaya_table2.csv,Vampiressa brocki,1,True
+SaltoMorato,capture,pooled,anoura_caudifer,27,4,1,archived_exact_capture,anoura_caudifer,31,True
+SaltoMorato,capture,pooled,anoura_geoffroyi,3,8,1,archived_exact_capture,anoura_geoffroyi,11,True
+SaltoMorato,capture,pooled,artibeus_fimbriatus,26,35,1,archived_exact_capture,artibeus_fimbriatus,61,True
+SaltoMorato,capture,pooled,artibeus_lituratus,35,98,1,archived_exact_capture,artibeus_lituratus,133,True
+SaltoMorato,capture,pooled,artibeus_obscurus,60,48,1,archived_exact_capture,artibeus_obscurus,108,True
+SaltoMorato,capture,pooled,carollia_perspicillata,133,6,1,archived_exact_capture,carollia_perspicillata,139,True
+SaltoMorato,capture,pooled,chiroderma_doriae,0,9,1,archived_exact_capture,chiroderma_doriae,9,True
+SaltoMorato,capture,pooled,chrotopterus_auritus,0,1,1,archived_exact_capture,chrotopterus_auritus,1,True
+SaltoMorato,capture,pooled,dermanura_cinerea,33,7,1,archived_exact_capture,dermanura_cinerea,40,True
+SaltoMorato,capture,pooled,desmodus_rotundus,2,0,1,archived_exact_capture,desmodus_rotundus,2,True
+SaltoMorato,capture,pooled,eptesicus_brasiliensis,0,1,1,archived_exact_capture,eptesicus_brasiliensis,1,True
+SaltoMorato,capture,pooled,eptesicus_diminutus,1,0,1,archived_exact_capture,eptesicus_diminutus,1,True
+SaltoMorato,capture,pooled,glyphonycteris_sylvestris,0,1,1,archived_exact_capture,glyphonycteris_sylvestris,1,False
+SaltoMorato,capture,pooled,lampronycteris_brachyotis,0,3,1,archived_exact_capture,lampronycteris_brachyotis,3,True
+SaltoMorato,capture,pooled,mimon_bennettii,2,0,1,archived_exact_capture,mimon_bennettii,2,True
+SaltoMorato,capture,pooled,myotis_nigricans,4,0,1,archived_exact_capture,myotis_nigricans,4,True
+SaltoMorato,capture,pooled,myotis_riparius,7,4,1,archived_exact_capture,myotis_riparius,11,True
+SaltoMorato,capture,pooled,myotis_ruber,0,3,1,archived_exact_capture,myotis_ruber,3,True
+SaltoMorato,capture,pooled,platyrrhinus_recifinus,9,14,1,archived_exact_capture,platyrrhinus_recifinus,23,True
+SaltoMorato,capture,pooled,pygoderma_bilabiatum,0,5,1,archived_exact_capture,pygoderma_bilabiatum,5,True
+SaltoMorato,capture,pooled,sturnira_lilium,33,24,1,archived_exact_capture,sturnira_lilium,57,True
+SaltoMorato,capture,pooled,sturnira_tildae,85,11,1,archived_exact_capture,sturnira_tildae,96,True
+SaltoMorato,capture,pooled,trachops_cirrhosus,7,0,1,archived_exact_capture,trachops_cirrhosus,7,True
+SaltoMorato,capture,pooled,vampyressa_pusilla,5,8,1,archived_exact_capture,vampyressa_pusilla,13,True
+SaltoMorato,capture,pooled,vampyrodes_caraccioli,1,0,1,archived_exact_capture,vampyrodes_caraccioli,1,True

@@ -1,0 +1,23 @@
+name: N5 bird multi-region source audit
+on:
+  push:
+    branches: ['analysis/cross-taxon-moth-rank-gap-20261208']
+    paths: ['prospective/cross_taxon_nonvolant/n5_intake.py','.github/workflows/nonvolant-n5-intake.yml']
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl
+      - run: python prospective/cross_taxon_nonvolant/n5_intake.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n5-bird-source
+          path: intake/
+          if-no-files-found: error
