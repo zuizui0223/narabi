@@ -1,0 +1,6789 @@
+{
+  "audit": {
+    "source_rows": 288,
+    "plants": 25,
+    "taxa": 12,
+    "visits": 1569,
+    "matrix_checks": 36,
+    "missing_resource_rows": 45,
+    "positive_visits_missing_resource_rows": 8
+  },
+  "arms": {
+    "primary": {
+      "bands": [
+        "Low",
+        "Middle",
+        "High"
+      ],
+      "cut": 5,
+      "cap": 30,
+      "eligible_plants": [
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML48",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML82"
+      ],
+      "cells": 38,
+      "support": {
+        "context_pairs": 35,
+        "comparisons": 60,
+        "unique_species_pairs": 12,
+        "participating_taxa": 6,
+        "contributing_plants": 11
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5001657474352015,
+        "p": 0.9354,
+        "central95": [
+          0.37619047619047635,
+          0.6761904761904761
+        ]
+      },
+      "subfamily": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5395136170091162,
+        "p": 0.9952,
+        "central95": [
+          0.4238095238095241,
+          0.6857142857142856
+        ]
+      },
+      "gap": {
+        "obs": 1.188953961679149,
+        "mean": 1.0447882354869853,
+        "p": 0.2878,
+        "central95": [
+          0.34079428530772277,
+          2.7054870927480223
+        ],
+        "ratio": 1.1379855948750865
+      },
+      "holm": {
+        "gap": 0.8634,
+        "rank": 1,
+        "subfamily": 1
+      },
+      "raw_rank": 0.4142857142857143,
+      "ties": 0.0,
+      "raw_ties": 0.08571428571428572,
+      "movable_cells": 30,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3047619047619048,
+          "n": 19,
+          "rank": 0.3906249999999999
+        },
+        "between": {
+          "weight": 0.6952380952380952,
+          "n": 41,
+          "rank": 0.4041095890410959
+        }
+      },
+      "signed_gap": 2.591620099891626,
+      "mean_abs_probability_gap_change": 0.16358435574142358,
+      "wls_residual_max": 1.3988810110276972e-14,
+      "readback": {
+        "checks": 122,
+        "rank_error": 1.6653345369377348e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletions": [
+        {
+          "plant": "ML17",
+          "context_pairs": 28,
+          "comparisons": 51,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3452380952380953,
+          "gap": 1.1624218203282424
+        },
+        {
+          "plant": "ML20",
+          "context_pairs": 25,
+          "comparisons": 39,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.45333333333333325,
+          "gap": 1.3931531348453179
+        },
+        {
+          "plant": "ML26",
+          "context_pairs": 30,
+          "comparisons": 51,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3888888888888889,
+          "gap": 1.0822324875526224
+        },
+        {
+          "plant": "ML27",
+          "context_pairs": 30,
+          "comparisons": 55,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.4333333333333334,
+          "gap": 1.319364506186569
+        },
+        {
+          "plant": "ML34",
+          "context_pairs": 31,
+          "comparisons": 56,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3870967741935484,
+          "gap": 1.2012963053736039
+        },
+        {
+          "plant": "ML40",
+          "context_pairs": 26,
+          "comparisons": 43,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.4102564102564103,
+          "gap": 0.672317128328816
+        },
+        {
+          "plant": "ML44",
+          "context_pairs": 35,
+          "comparisons": 60,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4000000000000001,
+          "gap": 1.188953961679149
+        },
+        {
+          "plant": "ML48",
+          "context_pairs": 32,
+          "comparisons": 57,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.40625,
+          "gap": 1.2947891159823435
+        },
+        {
+          "plant": "ML55",
+          "context_pairs": 25,
+          "comparisons": 37,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3866666666666666,
+          "gap": 1.4580784816240597
+        },
+        {
+          "plant": "ML61",
+          "context_pairs": 28,
+          "comparisons": 45,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3571428571428571,
+          "gap": 1.2053233790095568
+        },
+        {
+          "plant": "ML64",
+          "context_pairs": 35,
+          "comparisons": 60,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4000000000000001,
+          "gap": 1.188953961679149
+        },
+        {
+          "plant": "ML72",
+          "context_pairs": 30,
+          "comparisons": 53,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.4,
+          "gap": 1.08217528286908
+        },
+        {
+          "plant": "ML82",
+          "context_pairs": 30,
+          "comparisons": 53,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.43333333333333335,
+          "gap": 1.2091997040975007
+        }
+      ],
+      "cell_ledger": [
+        {
+          "p": "ML17",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 14,
+          "n": 21,
+          "y": 0.659245628884264,
+          "v": 0.20229885057471264,
+          "raw": 0.6666666666666666
+        },
+        {
+          "p": "ML17",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 25,
+          "upper": 23,
+          "n": 48,
+          "y": -0.08068891125014276,
+          "v": 0.1292423946322715,
+          "raw": 0.4791666666666667
+        },
+        {
+          "p": "ML17",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 20,
+          "upper": 24,
+          "n": 44,
+          "y": 0.17640915042820107,
+          "v": 0.13003874121389136,
+          "raw": 0.5454545454545454
+        },
+        {
+          "p": "ML20",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 2,
+          "n": 28,
+          "y": -2.3608540011180215,
+          "v": 0.4377358490566038,
+          "raw": 0.07142857142857142
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 3,
+          "n": 30,
+          "y": -2.0614230361771577,
+          "v": 0.3220779220779221,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 2,
+          "n": 11,
+          "y": -1.3350010667323402,
+          "v": 0.5052631578947369,
+          "raw": 0.18181818181818182
+        },
+        {
+          "p": "ML20",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 11,
+          "upper": 3,
+          "n": 14,
+          "y": -1.1895840668738362,
+          "v": 0.37267080745341613,
+          "raw": 0.21428571428571427
+        },
+        {
+          "p": "ML26",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML26",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 5,
+          "n": 14,
+          "y": -0.5465437063680699,
+          "v": 0.28708133971291866,
+          "raw": 0.35714285714285715
+        },
+        {
+          "p": "ML26",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 30,
+          "upper": 15,
+          "n": 45,
+          "y": -0.6690496289808848,
+          "v": 0.14401858304297327,
+          "raw": 0.3333333333333333
+        },
+        {
+          "p": "ML27",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 30,
+          "upper": 11,
+          "n": 41,
+          "y": -0.9655562941984878,
+          "v": 0.16151675925057787,
+          "raw": 0.2682926829268293
+        },
+        {
+          "p": "ML27",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 41,
+          "upper": 10,
+          "n": 51,
+          "y": -1.3499267169490157,
+          "v": 0.19730329407748762,
+          "raw": 0.19607843137254902
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 51,
+          "upper": 25,
+          "n": 76,
+          "y": -0.688058111052474,
+          "v": 0.14491608826271624,
+          "raw": 0.32894736842105265
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 15,
+          "upper": 5,
+          "n": 20,
+          "y": -1.0360919316867756,
+          "v": 0.24633431085043989,
+          "raw": 0.25
+        },
+        {
+          "p": "ML40",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 33,
+          "n": 36,
+          "y": 2.2335922215070942,
+          "v": 0.369047619047619,
+          "raw": 0.9166666666666666
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 0,
+          "upper": 5,
+          "n": 5,
+          "y": 2.3978952727983707,
+          "v": 2.1818181818181817,
+          "raw": 1.0
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML40",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 0,
+          "upper": 12,
+          "n": 12,
+          "y": 3.2188758248682006,
+          "v": 2.08,
+          "raw": 1.0
+        },
+        {
+          "p": "ML44",
+          "s": "Threneutes_leucurus",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        },
+        {
+          "p": "ML48",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 1,
+          "upper": 4,
+          "n": 5,
+          "y": 1.0986122886681098,
+          "v": 0.8888888888888888,
+          "raw": 0.8
+        },
+        {
+          "p": "ML48",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML55",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 23,
+          "upper": 22,
+          "n": 45,
+          "y": -0.043017385083690816,
+          "v": 0.12909196067090806,
+          "raw": 0.4888888888888889
+        },
+        {
+          "p": "ML55",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 40,
+          "upper": 14,
+          "n": 54,
+          "y": -1.0097688500973425,
+          "v": 0.16481514907861702,
+          "raw": 0.25925925925925924
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 61,
+          "upper": 37,
+          "n": 98,
+          "y": -0.4831821560737135,
+          "v": 0.1367110532331142,
+          "raw": 0.37755102040816324
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML55",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 19,
+          "upper": 20,
+          "n": 39,
+          "y": 0.04963798109177153,
+          "v": 0.12911175597163435,
+          "raw": 0.5128205128205128
+        },
+        {
+          "p": "ML61",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 13,
+          "n": 16,
+          "y": 1.349926716949016,
+          "v": 0.35978835978835977,
+          "raw": 0.8125
+        },
+        {
+          "p": "ML61",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 4,
+          "n": 7,
+          "y": 0.25131442828090617,
+          "v": 0.5079365079365079,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 16,
+          "upper": 4,
+          "n": 20,
+          "y": -1.2992829841302609,
+          "v": 0.2828282828282828,
+          "raw": 0.2
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 2,
+          "n": 7,
+          "y": -0.7884573603642702,
+          "v": 0.5818181818181818,
+          "raw": 0.2857142857142857
+        },
+        {
+          "p": "ML64",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML72",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 2,
+          "upper": 7,
+          "n": 9,
+          "y": 1.0986122886681098,
+          "v": 0.5333333333333333,
+          "raw": 0.7777777777777778
+        },
+        {
+          "p": "ML72",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 28,
+          "upper": 26,
+          "n": 54,
+          "y": -0.07171530851059311,
+          "v": 0.1291982351654854,
+          "raw": 0.48148148148148145
+        },
+        {
+          "p": "ML72",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 1,
+          "n": 6,
+          "y": -1.2992829841302609,
+          "v": 0.8484848484848484,
+          "raw": 0.16666666666666666
+        },
+        {
+          "p": "ML72",
+          "s": "Topaza_pyra",
+          "family": "Trochilinae",
+          "low": 0,
+          "upper": 6,
+          "n": 6,
+          "y": 2.5649493574615367,
+          "v": 2.1538461538461537,
+          "raw": 1.0
+        },
+        {
+          "p": "ML82",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 20,
+          "n": 37,
+          "y": 0.1572543865222503,
+          "v": 0.1298316111017209,
+          "raw": 0.5405405405405406
+        },
+        {
+          "p": "ML82",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 1,
+          "upper": 5,
+          "n": 6,
+          "y": 1.2992829841302609,
+          "v": 0.8484848484848484,
+          "raw": 0.8333333333333334
+        },
+        {
+          "p": "ML82",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        }
+      ],
+      "context_ledger": [
+        {
+          "a": "ML17",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.3779063835075813,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.0161982538928884,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML40",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.3005893957477358,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0760226629109368,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 3.645331640201059,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 2.7488337910556275,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.9006955622635937,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.03326685681093166,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.2376255838782931,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.14317759116024917,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML40",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 3.2802336822375513,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.1162275592819715,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.6137525051412762,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.5373643326831401,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.8614377537096701,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.5835680392265967,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 7.998183070195082,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.011441578292609764,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 1.052913682546704,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.050608844346212184,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.1906284050242176,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.02203731770988233,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.5659639126678686,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 3.174089529323273,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.0294349005380945,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.026501171166866646,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 1.0,
+          "gap": 0.5948802151608349,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 2.9417470518300206,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 4.988934211976996,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.6638577607252827,
+          "tie": 0.0
+        },
+        {
+          "a": "ML48",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.05246780976064051,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.6052309268791489,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.49137433655934615,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML82",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.6233122609618564,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML72",
+          "n": 3,
+          "shared": 3,
+          "rank": 1.0,
+          "gap": 0.057550079396171155,
+          "tie": 0.0
+        }
+      ]
+    },
+    "min10": {
+      "bands": [
+        "Low",
+        "Middle",
+        "High"
+      ],
+      "cut": 10,
+      "cap": 30,
+      "eligible_plants": [
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML48",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML82"
+      ],
+      "cells": 28,
+      "support": {
+        "context_pairs": 15,
+        "comparisons": 24,
+        "unique_species_pairs": 8,
+        "participating_taxa": 5,
+        "contributing_plants": 8
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.4666666666666667,
+        "mean": 0.4992754106376831,
+        "p": 0.607,
+        "central95": [
+          0.28888888888888886,
+          0.7555555555555556
+        ]
+      },
+      "subfamily": {
+        "obs": 0.4666666666666667,
+        "mean": 0.5208641728345669,
+        "p": 0.7344,
+        "central95": [
+          0.37777777777777777,
+          0.7111111111111111
+        ]
+      },
+      "gap": {
+        "obs": 1.6320504791099082,
+        "mean": 0.8056290013549999,
+        "p": 0.0776,
+        "central95": [
+          0.2004628571989494,
+          2.368120548207698
+        ],
+        "ratio": 2.0258089969017217
+      },
+      "holm": {
+        "gap": 0.2328,
+        "rank": 1,
+        "subfamily": 1
+      },
+      "raw_rank": 0.4666666666666667,
+      "ties": 0.0,
+      "raw_ties": 0.0,
+      "movable_cells": 17,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.26666666666666666,
+          "n": 7,
+          "rank": 0.2916666666666667
+        },
+        "between": {
+          "weight": 0.7333333333333333,
+          "n": 17,
+          "rank": 0.5303030303030303
+        }
+      },
+      "signed_gap": 2.4575388653486483,
+      "mean_abs_probability_gap_change": 0.13101598484988572,
+      "wls_residual_max": 4.085620730620576e-14,
+      "readback": {
+        "checks": 50,
+        "rank_error": 0.0,
+        "gap_error": 0.0
+      },
+      "deletions": [
+        {
+          "plant": "ML17",
+          "context_pairs": 10,
+          "comparisons": 19,
+          "unique_species_pairs": 6,
+          "participating_taxa": 4,
+          "contributing_plants": 6,
+          "scored": false
+        },
+        {
+          "plant": "ML20",
+          "context_pairs": 9,
+          "comparisons": 11,
+          "unique_species_pairs": 7,
+          "participating_taxa": 5,
+          "contributing_plants": 7,
+          "scored": true,
+          "rank": 0.48148148148148145,
+          "gap": 1.6895455760755596
+        },
+        {
+          "plant": "ML26",
+          "context_pairs": 12,
+          "comparisons": 17,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 7,
+          "scored": true,
+          "rank": 0.5555555555555556,
+          "gap": 1.2830327980913252
+        },
+        {
+          "plant": "ML27",
+          "context_pairs": 12,
+          "comparisons": 21,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 7,
+          "scored": true,
+          "rank": 0.5833333333333333,
+          "gap": 2.0170746692639634
+        },
+        {
+          "plant": "ML34",
+          "context_pairs": 13,
+          "comparisons": 22,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 7,
+          "scored": true,
+          "rank": 0.4615384615384616,
+          "gap": 1.7929342073038679
+        },
+        {
+          "plant": "ML40",
+          "context_pairs": 11,
+          "comparisons": 20,
+          "unique_species_pairs": 7,
+          "participating_taxa": 5,
+          "contributing_plants": 7,
+          "scored": true,
+          "rank": 0.4545454545454546,
+          "gap": 0.658878852572536
+        },
+        {
+          "plant": "ML48",
+          "context_pairs": 15,
+          "comparisons": 24,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 8,
+          "scored": true,
+          "rank": 0.4666666666666667,
+          "gap": 1.6320504791099082
+        },
+        {
+          "plant": "ML55",
+          "context_pairs": 9,
+          "comparisons": 11,
+          "unique_species_pairs": 7,
+          "participating_taxa": 5,
+          "contributing_plants": 7,
+          "scored": true,
+          "rank": 0.3333333333333333,
+          "gap": 2.2859178416046313
+        },
+        {
+          "plant": "ML61",
+          "context_pairs": 14,
+          "comparisons": 23,
+          "unique_species_pairs": 7,
+          "participating_taxa": 5,
+          "contributing_plants": 7,
+          "scored": true,
+          "rank": 0.4285714285714285,
+          "gap": 1.4882446818891117
+        },
+        {
+          "plant": "ML64",
+          "context_pairs": 15,
+          "comparisons": 24,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 8,
+          "scored": true,
+          "rank": 0.4666666666666667,
+          "gap": 1.6320504791099082
+        },
+        {
+          "plant": "ML72",
+          "context_pairs": 15,
+          "comparisons": 24,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 8,
+          "scored": true,
+          "rank": 0.4666666666666667,
+          "gap": 1.6320504791099082
+        },
+        {
+          "plant": "ML82",
+          "context_pairs": 15,
+          "comparisons": 24,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 8,
+          "scored": true,
+          "rank": 0.4666666666666667,
+          "gap": 1.6320504791099082
+        }
+      ],
+      "cell_ledger": [
+        {
+          "p": "ML17",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 14,
+          "n": 21,
+          "y": 0.659245628884264,
+          "v": 0.20229885057471264,
+          "raw": 0.6666666666666666
+        },
+        {
+          "p": "ML17",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 25,
+          "upper": 23,
+          "n": 48,
+          "y": -0.08068891125014276,
+          "v": 0.1292423946322715,
+          "raw": 0.4791666666666667
+        },
+        {
+          "p": "ML17",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 20,
+          "upper": 24,
+          "n": 44,
+          "y": 0.17640915042820107,
+          "v": 0.13003874121389136,
+          "raw": 0.5454545454545454
+        },
+        {
+          "p": "ML20",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 2,
+          "n": 28,
+          "y": -2.3608540011180215,
+          "v": 0.4377358490566038,
+          "raw": 0.07142857142857142
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 3,
+          "n": 30,
+          "y": -2.0614230361771577,
+          "v": 0.3220779220779221,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 2,
+          "n": 11,
+          "y": -1.3350010667323402,
+          "v": 0.5052631578947369,
+          "raw": 0.18181818181818182
+        },
+        {
+          "p": "ML20",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 11,
+          "upper": 3,
+          "n": 14,
+          "y": -1.1895840668738362,
+          "v": 0.37267080745341613,
+          "raw": 0.21428571428571427
+        },
+        {
+          "p": "ML26",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML26",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 5,
+          "n": 14,
+          "y": -0.5465437063680699,
+          "v": 0.28708133971291866,
+          "raw": 0.35714285714285715
+        },
+        {
+          "p": "ML26",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 30,
+          "upper": 15,
+          "n": 45,
+          "y": -0.6690496289808848,
+          "v": 0.14401858304297327,
+          "raw": 0.3333333333333333
+        },
+        {
+          "p": "ML27",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 30,
+          "upper": 11,
+          "n": 41,
+          "y": -0.9655562941984878,
+          "v": 0.16151675925057787,
+          "raw": 0.2682926829268293
+        },
+        {
+          "p": "ML27",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 41,
+          "upper": 10,
+          "n": 51,
+          "y": -1.3499267169490157,
+          "v": 0.19730329407748762,
+          "raw": 0.19607843137254902
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 51,
+          "upper": 25,
+          "n": 76,
+          "y": -0.688058111052474,
+          "v": 0.14491608826271624,
+          "raw": 0.32894736842105265
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 15,
+          "upper": 5,
+          "n": 20,
+          "y": -1.0360919316867756,
+          "v": 0.24633431085043989,
+          "raw": 0.25
+        },
+        {
+          "p": "ML40",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 33,
+          "n": 36,
+          "y": 2.2335922215070942,
+          "v": 0.369047619047619,
+          "raw": 0.9166666666666666
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML40",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 0,
+          "upper": 12,
+          "n": 12,
+          "y": 3.2188758248682006,
+          "v": 2.08,
+          "raw": 1.0
+        },
+        {
+          "p": "ML48",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML55",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 23,
+          "upper": 22,
+          "n": 45,
+          "y": -0.043017385083690816,
+          "v": 0.12909196067090806,
+          "raw": 0.4888888888888889
+        },
+        {
+          "p": "ML55",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 40,
+          "upper": 14,
+          "n": 54,
+          "y": -1.0097688500973425,
+          "v": 0.16481514907861702,
+          "raw": 0.25925925925925924
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 61,
+          "upper": 37,
+          "n": 98,
+          "y": -0.4831821560737135,
+          "v": 0.1367110532331142,
+          "raw": 0.37755102040816324
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML55",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 19,
+          "upper": 20,
+          "n": 39,
+          "y": 0.04963798109177153,
+          "v": 0.12911175597163435,
+          "raw": 0.5128205128205128
+        },
+        {
+          "p": "ML61",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 13,
+          "n": 16,
+          "y": 1.349926716949016,
+          "v": 0.35978835978835977,
+          "raw": 0.8125
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 16,
+          "upper": 4,
+          "n": 20,
+          "y": -1.2992829841302609,
+          "v": 0.2828282828282828,
+          "raw": 0.2
+        },
+        {
+          "p": "ML64",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML72",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 28,
+          "upper": 26,
+          "n": 54,
+          "y": -0.07171530851059311,
+          "v": 0.1291982351654854,
+          "raw": 0.48148148148148145
+        },
+        {
+          "p": "ML82",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 20,
+          "n": 37,
+          "y": 0.1572543865222503,
+          "v": 0.1298316111017209,
+          "raw": 0.5405405405405406
+        }
+      ],
+      "context_ledger": [
+        {
+          "a": "ML17",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.3779063835075813,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.0161982538928884,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.25245311332534426,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0760226629109368,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 3.645331640201059,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.03326685681093166,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.2376255838782931,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.14317759116024917,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 7.869118081470254,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.6137525051412762,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 7.998183070195082,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 1.052913682546704,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.02203731770988233,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.0294349005380945,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.113335543360046,
+          "tie": 0.0
+        }
+      ]
+    },
+    "uncapped": {
+      "bands": [
+        "Low",
+        "Middle",
+        "High"
+      ],
+      "cut": 5,
+      "cap": null,
+      "eligible_plants": [
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML48",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML82"
+      ],
+      "cells": 38,
+      "support": {
+        "context_pairs": 35,
+        "comparisons": 60,
+        "unique_species_pairs": 12,
+        "participating_taxa": 6,
+        "contributing_plants": 11
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5008401680336069,
+        "p": 0.9412,
+        "central95": [
+          0.37619047619047635,
+          0.6714285714285714
+        ]
+      },
+      "subfamily": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5412444393640633,
+        "p": 0.9958,
+        "central95": [
+          0.423809523809524,
+          0.6857142857142857
+        ]
+      },
+      "gap": {
+        "obs": 1.1912561833735247,
+        "mean": 1.045385755318547,
+        "p": 0.2986,
+        "central95": [
+          0.31756801401322365,
+          2.6847339571083157
+        ],
+        "ratio": 1.139537416989701
+      },
+      "holm": {
+        "gap": 0.8957999999999999,
+        "rank": 1,
+        "subfamily": 1
+      },
+      "raw_rank": 0.4142857142857143,
+      "ties": 0.0,
+      "raw_ties": 0.08571428571428572,
+      "movable_cells": 30,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3047619047619048,
+          "n": 19,
+          "rank": 0.3906249999999999
+        },
+        "between": {
+          "weight": 0.6952380952380952,
+          "n": 41,
+          "rank": 0.4041095890410959
+        }
+      },
+      "signed_gap": 2.594291626538232,
+      "mean_abs_probability_gap_change": 0.16414010349276725,
+      "wls_residual_max": 5.5067062021407764e-14,
+      "readback": {
+        "checks": 122,
+        "rank_error": 1.6653345369377348e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletions": [
+        {
+          "plant": "ML17",
+          "context_pairs": 28,
+          "comparisons": 51,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3452380952380953,
+          "gap": 1.1656044781856736
+        },
+        {
+          "plant": "ML20",
+          "context_pairs": 25,
+          "comparisons": 39,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.45333333333333325,
+          "gap": 1.3968472211709306
+        },
+        {
+          "plant": "ML26",
+          "context_pairs": 30,
+          "comparisons": 51,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3888888888888889,
+          "gap": 1.0866497217797983
+        },
+        {
+          "plant": "ML27",
+          "context_pairs": 30,
+          "comparisons": 55,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.4333333333333334,
+          "gap": 1.3240641267918074
+        },
+        {
+          "plant": "ML34",
+          "context_pairs": 31,
+          "comparisons": 56,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3870967741935484,
+          "gap": 1.2014311912799926
+        },
+        {
+          "plant": "ML40",
+          "context_pairs": 26,
+          "comparisons": 43,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.4102564102564103,
+          "gap": 0.6695024182655652
+        },
+        {
+          "plant": "ML44",
+          "context_pairs": 35,
+          "comparisons": 60,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4000000000000001,
+          "gap": 1.1912561833735247
+        },
+        {
+          "plant": "ML48",
+          "context_pairs": 32,
+          "comparisons": 57,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.40625,
+          "gap": 1.2969887942987413
+        },
+        {
+          "plant": "ML55",
+          "context_pairs": 25,
+          "comparisons": 37,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3866666666666666,
+          "gap": 1.4620858295626316
+        },
+        {
+          "plant": "ML61",
+          "context_pairs": 28,
+          "comparisons": 45,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.3571428571428571,
+          "gap": 1.207030744585956
+        },
+        {
+          "plant": "ML64",
+          "context_pairs": 35,
+          "comparisons": 60,
+          "unique_species_pairs": 12,
+          "participating_taxa": 6,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4000000000000001,
+          "gap": 1.1912561833735247
+        },
+        {
+          "plant": "ML72",
+          "context_pairs": 30,
+          "comparisons": 53,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.4,
+          "gap": 1.0815752834051648
+        },
+        {
+          "plant": "ML82",
+          "context_pairs": 30,
+          "comparisons": 53,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 10,
+          "scored": true,
+          "rank": 0.43333333333333335,
+          "gap": 1.2138280025089423
+        }
+      ],
+      "cell_ledger": [
+        {
+          "p": "ML17",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 14,
+          "n": 21,
+          "y": 0.659245628884264,
+          "v": 0.20229885057471264,
+          "raw": 0.6666666666666666
+        },
+        {
+          "p": "ML17",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 25,
+          "upper": 23,
+          "n": 48,
+          "y": -0.08167803101426724,
+          "v": 0.08176887776387151,
+          "raw": 0.4791666666666667
+        },
+        {
+          "p": "ML17",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 20,
+          "upper": 24,
+          "n": 44,
+          "y": 0.17824823140631876,
+          "v": 0.0895968143354903,
+          "raw": 0.5454545454545454
+        },
+        {
+          "p": "ML20",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 2,
+          "n": 28,
+          "y": -2.3608540011180215,
+          "v": 0.4377358490566038,
+          "raw": 0.07142857142857142
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 3,
+          "n": 30,
+          "y": -2.0614230361771577,
+          "v": 0.3220779220779221,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 2,
+          "n": 11,
+          "y": -1.3350010667323402,
+          "v": 0.5052631578947369,
+          "raw": 0.18181818181818182
+        },
+        {
+          "p": "ML20",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 11,
+          "upper": 3,
+          "n": 14,
+          "y": -1.1895840668738362,
+          "v": 0.37267080745341613,
+          "raw": 0.21428571428571427
+        },
+        {
+          "p": "ML26",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML26",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 5,
+          "n": 14,
+          "y": -0.5465437063680699,
+          "v": 0.28708133971291866,
+          "raw": 0.35714285714285715
+        },
+        {
+          "p": "ML26",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 30,
+          "upper": 15,
+          "n": 45,
+          "y": -0.676886659688165,
+          "v": 0.09730301427815971,
+          "raw": 0.3333333333333333
+        },
+        {
+          "p": "ML27",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 30,
+          "upper": 11,
+          "n": 41,
+          "y": -0.9753796482441617,
+          "v": 0.11974340698503208,
+          "raw": 0.2682926829268293
+        },
+        {
+          "p": "ML27",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 41,
+          "upper": 10,
+          "n": 51,
+          "y": -1.374318170073175,
+          "v": 0.1193344807802639,
+          "raw": 0.19607843137254902
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 51,
+          "upper": 25,
+          "n": 76,
+          "y": -0.70290335550531,
+          "v": 0.05863316200266514,
+          "raw": 0.32894736842105265
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 15,
+          "upper": 5,
+          "n": 20,
+          "y": -1.0360919316867756,
+          "v": 0.24633431085043989,
+          "raw": 0.25
+        },
+        {
+          "p": "ML40",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 33,
+          "n": 36,
+          "y": 2.2587824703356527,
+          "v": 0.3155650319829424,
+          "raw": 0.9166666666666666
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 0,
+          "upper": 5,
+          "n": 5,
+          "y": 2.3978952727983707,
+          "v": 2.1818181818181817,
+          "raw": 1.0
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML40",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 0,
+          "upper": 12,
+          "n": 12,
+          "y": 3.2188758248682006,
+          "v": 2.08,
+          "raw": 1.0
+        },
+        {
+          "p": "ML44",
+          "s": "Threneutes_leucurus",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        },
+        {
+          "p": "ML48",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 1,
+          "upper": 4,
+          "n": 5,
+          "y": 1.0986122886681098,
+          "v": 0.8888888888888888,
+          "raw": 0.8
+        },
+        {
+          "p": "ML48",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML55",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 23,
+          "upper": 22,
+          "n": 45,
+          "y": -0.04348511193973878,
+          "v": 0.08699763593380615,
+          "raw": 0.4888888888888889
+        },
+        {
+          "p": "ML55",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 40,
+          "upper": 14,
+          "n": 54,
+          "y": -1.0271533246859648,
+          "v": 0.09365687526607067,
+          "raw": 0.25925925925925924
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 61,
+          "upper": 37,
+          "n": 98,
+          "y": -0.49469624183610705,
+          "v": 0.042926829268292686,
+          "raw": 0.37755102040816324
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML55",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 19,
+          "upper": 20,
+          "n": 39,
+          "y": 0.050010420574661416,
+          "v": 0.10006253908692933,
+          "raw": 0.5128205128205128
+        },
+        {
+          "p": "ML61",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 13,
+          "n": 16,
+          "y": 1.349926716949016,
+          "v": 0.35978835978835977,
+          "raw": 0.8125
+        },
+        {
+          "p": "ML61",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 4,
+          "n": 7,
+          "y": 0.25131442828090617,
+          "v": 0.5079365079365079,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 16,
+          "upper": 4,
+          "n": 20,
+          "y": -1.2992829841302609,
+          "v": 0.2828282828282828,
+          "raw": 0.2
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 2,
+          "n": 7,
+          "y": -0.7884573603642702,
+          "v": 0.5818181818181818,
+          "raw": 0.2857142857142857
+        },
+        {
+          "p": "ML64",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML72",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 2,
+          "upper": 7,
+          "n": 9,
+          "y": 1.0986122886681098,
+          "v": 0.5333333333333333,
+          "raw": 0.7777777777777778
+        },
+        {
+          "p": "ML72",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 28,
+          "upper": 26,
+          "n": 54,
+          "y": -0.07275935428242832,
+          "v": 0.07282356835484938,
+          "raw": 0.48148148148148145
+        },
+        {
+          "p": "ML72",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 1,
+          "n": 6,
+          "y": -1.2992829841302609,
+          "v": 0.8484848484848484,
+          "raw": 0.16666666666666666
+        },
+        {
+          "p": "ML72",
+          "s": "Topaza_pyra",
+          "family": "Trochilinae",
+          "low": 0,
+          "upper": 6,
+          "n": 6,
+          "y": 2.5649493574615367,
+          "v": 2.1538461538461537,
+          "raw": 1.0
+        },
+        {
+          "p": "ML82",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 20,
+          "n": 37,
+          "y": 0.15822400521489416,
+          "v": 0.1059233449477352,
+          "raw": 0.5405405405405406
+        },
+        {
+          "p": "ML82",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 1,
+          "upper": 5,
+          "n": 6,
+          "y": 1.2992829841302609,
+          "v": 0.8484848484848484,
+          "raw": 0.8333333333333334
+        },
+        {
+          "p": "ML82",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        }
+      ],
+      "context_ledger": [
+        {
+          "a": "ML17",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.3744371608445565,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.01932440826583589,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML40",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.30216372004250397,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0810998762185683,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 3.6415556149652826,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 2.745554925955896,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.8929053225818557,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.031965751064816535,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.22363483322140087,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.15463250157741001,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML40",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 3.2802336822375513,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.1162275592819715,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.6112212193383467,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.5373643326831401,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.8595008093243052,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.5835680392265967,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 7.953916583436441,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.013179578235976756,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 1.04480400759597,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.050608844346212184,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.1781194752897903,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.021248350808662327,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.5297155467334522,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 3.227206410391999,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.0362056557496324,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.03155492067454685,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 1.0,
+          "gap": 0.5983135137670211,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 2.9809941489824405,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 5.102098248295634,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.6638577607252827,
+          "tie": 0.0
+        },
+        {
+          "a": "ML48",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.06091786299569189,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.5972021473340854,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.4817283716616921,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML82",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.6090796735379037,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML72",
+          "n": 3,
+          "shared": 3,
+          "rank": 1.0,
+          "gap": 0.05782556068088732,
+          "tie": 0.0
+        }
+      ]
+    },
+    "low_middle": {
+      "bands": [
+        "Low",
+        "Middle"
+      ],
+      "cut": 5,
+      "cap": 30,
+      "eligible_plants": [
+        "ML08",
+        "ML13",
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML31",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML47",
+        "ML48",
+        "ML49",
+        "ML50",
+        "ML52",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML76",
+        "ML82",
+        "ML84"
+      ],
+      "cells": 53,
+      "support": {
+        "context_pairs": 67,
+        "comparisons": 105,
+        "unique_species_pairs": 11,
+        "participating_taxa": 6,
+        "contributing_plants": 17
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.5298507462686568,
+        "mean": 0.5002184516505289,
+        "p": 0.2728,
+        "central95": [
+          0.4079601990049749,
+          0.6268656716417909
+        ]
+      },
+      "subfamily": {
+        "obs": 0.5298507462686568,
+        "mean": 0.5918497132262271,
+        "p": 0.9536,
+        "central95": [
+          0.5174129353233828,
+          0.6840796019900498
+        ]
+      },
+      "gap": {
+        "obs": 0.7903804298973213,
+        "mean": 0.8652273466548922,
+        "p": 0.4592,
+        "central95": [
+          0.32681721640453104,
+          2.03369226086728
+        ],
+        "ratio": 0.9134945086433743
+      },
+      "holm": {
+        "rank": 0.8184,
+        "gap": 0.9184,
+        "subfamily": 0.9536
+      },
+      "raw_rank": 0.5373134328358209,
+      "ties": 0.0845771144278607,
+      "raw_ties": 0.10945273631840796,
+      "movable_cells": 36,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3034825870646766,
+          "n": 33,
+          "rank": 0.4508196721311476
+        },
+        "between": {
+          "weight": 0.6965174129353233,
+          "n": 72,
+          "rank": 0.5642857142857144
+        }
+      },
+      "signed_gap": 1.568286083157761,
+      "mean_abs_probability_gap_change": 0.11588395813487368,
+      "wls_residual_max": 4.6407322429331543e-14,
+      "readback": {
+        "checks": 212,
+        "rank_error": 3.3306690738754696e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletions": [
+        {
+          "plant": "ML08",
+          "context_pairs": 52,
+          "comparisons": 67,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5192307692307692,
+          "gap": 0.7751144391273836
+        },
+        {
+          "plant": "ML13",
+          "context_pairs": 60,
+          "comparisons": 98,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5166666666666666,
+          "gap": 0.8549570402732504
+        },
+        {
+          "plant": "ML17",
+          "context_pairs": 58,
+          "comparisons": 92,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5229885057471264,
+          "gap": 0.8171644021060981
+        },
+        {
+          "plant": "ML20",
+          "context_pairs": 52,
+          "comparisons": 76,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5705128205128206,
+          "gap": 0.7882009155613849
+        },
+        {
+          "plant": "ML26",
+          "context_pairs": 60,
+          "comparisons": 92,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5250000000000001,
+          "gap": 0.7655645357311321
+        },
+        {
+          "plant": "ML27",
+          "context_pairs": 60,
+          "comparisons": 98,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5666666666666667,
+          "gap": 0.8545767442227251
+        },
+        {
+          "plant": "ML31",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5298507462686568,
+          "gap": 0.7903804298973213
+        },
+        {
+          "plant": "ML34",
+          "context_pairs": 63,
+          "comparisons": 101,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5317460317460316,
+          "gap": 0.823423921709544
+        },
+        {
+          "plant": "ML40",
+          "context_pairs": 60,
+          "comparisons": 96,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5305555555555556,
+          "gap": 0.6849667510548447
+        },
+        {
+          "plant": "ML44",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5298507462686568,
+          "gap": 0.7903804298973213
+        },
+        {
+          "plant": "ML47",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5241935483870968,
+          "gap": 0.8460306810059398
+        },
+        {
+          "plant": "ML48",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5241935483870968,
+          "gap": 0.8459411060187896
+        },
+        {
+          "plant": "ML49",
+          "context_pairs": 60,
+          "comparisons": 98,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5166666666666666,
+          "gap": 0.73326042262052
+        },
+        {
+          "plant": "ML52",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5298507462686568,
+          "gap": 0.7903804298973213
+        },
+        {
+          "plant": "ML55",
+          "context_pairs": 51,
+          "comparisons": 75,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 15,
+          "scored": true,
+          "rank": 0.5490196078431374,
+          "gap": 0.8509389005216986
+        },
+        {
+          "plant": "ML61",
+          "context_pairs": 57,
+          "comparisons": 86,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.49415204678362573,
+          "gap": 0.7779015818303061
+        },
+        {
+          "plant": "ML64",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5298507462686568,
+          "gap": 0.7903804298973213
+        },
+        {
+          "plant": "ML72",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5403225806451613,
+          "gap": 0.6895305190691089
+        },
+        {
+          "plant": "ML76",
+          "context_pairs": 58,
+          "comparisons": 92,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.49999999999999994,
+          "gap": 0.7611346953303446
+        },
+        {
+          "plant": "ML82",
+          "context_pairs": 66,
+          "comparisons": 104,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5378787878787878,
+          "gap": 0.7999186462114338
+        },
+        {
+          "plant": "ML84",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5403225806451613,
+          "gap": 0.7715693795342249
+        }
+      ],
+      "cell_ledger": [
+        {
+          "p": "ML08",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 4,
+          "n": 7,
+          "y": 0.25131442828090617,
+          "v": 0.5079365079365079,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML08",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 13,
+          "upper": 8,
+          "n": 21,
+          "y": -0.46262352194811296,
+          "v": 0.19172113289760348,
+          "raw": 0.38095238095238093
+        },
+        {
+          "p": "ML08",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 17,
+          "upper": 11,
+          "n": 28,
+          "y": -0.419853845560264,
+          "v": 0.14409937888198757,
+          "raw": 0.39285714285714285
+        },
+        {
+          "p": "ML08",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 10,
+          "upper": 4,
+          "n": 14,
+          "y": -0.8472978603872037,
+          "v": 0.31746031746031744,
+          "raw": 0.2857142857142857
+        },
+        {
+          "p": "ML08",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 45,
+          "upper": 21,
+          "n": 66,
+          "y": -0.7352353414788957,
+          "v": 0.14726985404540593,
+          "raw": 0.3181818181818182
+        },
+        {
+          "p": "ML13",
+          "s": "Amazilia_fimbriata",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 7,
+          "n": 14,
+          "y": 0.0,
+          "v": 0.26666666666666666,
+          "raw": 0.5
+        },
+        {
+          "p": "ML13",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 12,
+          "upper": 7,
+          "n": 19,
+          "y": -0.5108256237659907,
+          "v": 0.21333333333333332,
+          "raw": 0.3684210526315789
+        },
+        {
+          "p": "ML13",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 18,
+          "upper": 16,
+          "n": 34,
+          "y": -0.11397521383065537,
+          "v": 0.1294517554157982,
+          "raw": 0.47058823529411764
+        },
+        {
+          "p": "ML17",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 13,
+          "n": 20,
+          "y": 0.5877866649021191,
+          "v": 0.2074074074074074,
+          "raw": 0.65
+        },
+        {
+          "p": "ML17",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 25,
+          "upper": 15,
+          "n": 40,
+          "y": -0.4936578201436253,
+          "v": 0.13705443492677535,
+          "raw": 0.375
+        },
+        {
+          "p": "ML17",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 20,
+          "upper": 12,
+          "n": 32,
+          "y": -0.4936578201436253,
+          "v": 0.13705443492677535,
+          "raw": 0.375
+        },
+        {
+          "p": "ML20",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 2,
+          "n": 28,
+          "y": -2.3608540011180215,
+          "v": 0.4377358490566038,
+          "raw": 0.07142857142857142
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 3,
+          "n": 30,
+          "y": -2.0614230361771577,
+          "v": 0.3220779220779221,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 11,
+          "upper": 3,
+          "n": 14,
+          "y": -1.1895840668738362,
+          "v": 0.37267080745341613,
+          "raw": 0.21428571428571427
+        },
+        {
+          "p": "ML26",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML26",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 5,
+          "n": 14,
+          "y": -0.5465437063680699,
+          "v": 0.28708133971291866,
+          "raw": 0.35714285714285715
+        },
+        {
+          "p": "ML26",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 30,
+          "upper": 15,
+          "n": 45,
+          "y": -0.6690496289808848,
+          "v": 0.14401858304297327,
+          "raw": 0.3333333333333333
+        },
+        {
+          "p": "ML27",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 30,
+          "upper": 11,
+          "n": 41,
+          "y": -0.9655562941984878,
+          "v": 0.16151675925057787,
+          "raw": 0.2682926829268293
+        },
+        {
+          "p": "ML27",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 41,
+          "upper": 10,
+          "n": 51,
+          "y": -1.3499267169490157,
+          "v": 0.19730329407748762,
+          "raw": 0.19607843137254902
+        },
+        {
+          "p": "ML31",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 22,
+          "upper": 13,
+          "n": 35,
+          "y": -0.5083686200729386,
+          "v": 0.1375500871573133,
+          "raw": 0.37142857142857144
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 51,
+          "upper": 25,
+          "n": 76,
+          "y": -0.688058111052474,
+          "v": 0.14491608826271624,
+          "raw": 0.32894736842105265
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 15,
+          "upper": 5,
+          "n": 20,
+          "y": -1.0360919316867756,
+          "v": 0.24633431085043989,
+          "raw": 0.25
+        },
+        {
+          "p": "ML40",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 16,
+          "n": 19,
+          "y": 1.550597412411167,
+          "v": 0.3463203463203463,
+          "raw": 0.8421052631578947
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML40",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 0,
+          "upper": 7,
+          "n": 7,
+          "y": 2.70805020110221,
+          "v": 2.1333333333333333,
+          "raw": 1.0
+        },
+        {
+          "p": "ML44",
+          "s": "Threneutes_leucurus",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        },
+        {
+          "p": "ML47",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 51,
+          "n": 77,
+          "y": 0.6504016308195433,
+          "v": 0.1431660152564549,
+          "raw": 0.6623376623376623
+        },
+        {
+          "p": "ML47",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 6,
+          "n": 13,
+          "y": -0.1431008436406733,
+          "v": 0.28717948717948716,
+          "raw": 0.46153846153846156
+        },
+        {
+          "p": "ML48",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 1,
+          "upper": 4,
+          "n": 5,
+          "y": 1.0986122886681098,
+          "v": 0.8888888888888888,
+          "raw": 0.8
+        },
+        {
+          "p": "ML48",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML49",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 0,
+          "n": 6,
+          "y": -2.5649493574615367,
+          "v": 2.1538461538461537,
+          "raw": 0.0
+        },
+        {
+          "p": "ML49",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 4,
+          "upper": 1,
+          "n": 5,
+          "y": -1.0986122886681098,
+          "v": 0.8888888888888888,
+          "raw": 0.2
+        },
+        {
+          "p": "ML52",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 12,
+          "n": 18,
+          "y": 0.653926467406664,
+          "v": 0.23384615384615387,
+          "raw": 0.6666666666666666
+        },
+        {
+          "p": "ML55",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 23,
+          "upper": 22,
+          "n": 45,
+          "y": -0.043017385083690816,
+          "v": 0.12909196067090806,
+          "raw": 0.4888888888888889
+        },
+        {
+          "p": "ML55",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 40,
+          "upper": 14,
+          "n": 54,
+          "y": -1.0097688500973425,
+          "v": 0.16481514907861702,
+          "raw": 0.25925925925925924
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 61,
+          "upper": 37,
+          "n": 98,
+          "y": -0.4831821560737135,
+          "v": 0.1367110532331142,
+          "raw": 0.37755102040816324
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML55",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 19,
+          "upper": 20,
+          "n": 39,
+          "y": 0.04963798109177153,
+          "v": 0.12911175597163435,
+          "raw": 0.5128205128205128
+        },
+        {
+          "p": "ML61",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 9,
+          "n": 12,
+          "y": 0.9985288301111273,
+          "v": 0.39097744360902253,
+          "raw": 0.75
+        },
+        {
+          "p": "ML61",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 4,
+          "n": 7,
+          "y": 0.25131442828090617,
+          "v": 0.5079365079365079,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 16,
+          "upper": 4,
+          "n": 20,
+          "y": -1.2992829841302609,
+          "v": 0.2828282828282828,
+          "raw": 0.2
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 2,
+          "n": 7,
+          "y": -0.7884573603642702,
+          "v": 0.5818181818181818,
+          "raw": 0.2857142857142857
+        },
+        {
+          "p": "ML64",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML72",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 28,
+          "upper": 20,
+          "n": 48,
+          "y": -0.325422400434628,
+          "v": 0.13247863247863248,
+          "raw": 0.4166666666666667
+        },
+        {
+          "p": "ML72",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 0,
+          "n": 5,
+          "y": -2.3978952727983707,
+          "v": 2.1818181818181817,
+          "raw": 0.0
+        },
+        {
+          "p": "ML76",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML76",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 5,
+          "n": 10,
+          "y": 0.0,
+          "v": 0.36363636363636365,
+          "raw": 0.5
+        },
+        {
+          "p": "ML76",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 13,
+          "upper": 14,
+          "n": 27,
+          "y": 0.07145896398214505,
+          "v": 0.14303959131545338,
+          "raw": 0.5185185185185185
+        },
+        {
+          "p": "ML82",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 20,
+          "n": 37,
+          "y": 0.1572543865222503,
+          "v": 0.1298316111017209,
+          "raw": 0.5405405405405406
+        },
+        {
+          "p": "ML82",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        },
+        {
+          "p": "ML84",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 19,
+          "n": 36,
+          "y": 0.10763066419236555,
+          "v": 0.12940630797773653,
+          "raw": 0.5277777777777778
+        },
+        {
+          "p": "ML84",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 6,
+          "n": 33,
+          "y": -1.436537485951763,
+          "v": 0.2078663360164032,
+          "raw": 0.18181818181818182
+        }
+      ],
+      "context_ledger": [
+        {
+          "a": "ML08",
+          "b": "ML13",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.00663718395106106,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML17",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.8333333333333333,
+          "gap": 0.09226568814581809,
+          "tie": 0.3333333333333333
+        },
+        {
+          "a": "ML08",
+          "b": "ML20",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.3333333333333333,
+          "gap": 0.2568516104193897,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 0.06115789790541933,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.004759472025416731,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0063059789417124965,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML40",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 1.827086300389669,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.27132707439281456,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.31106998395904506,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.3246987307315483,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.8598791959201506,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML61",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.971764133657216,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 4.119695063754755,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML76",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 0.28184227730487016,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 2.2541973769976864,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML17",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.15749024786584373,
+          "tie": 1.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.22561413153047488,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.00015575008013295874,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.143801713475444,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.018487766723041303,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.10587959309950801,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.760103188395878,
+          "tie": 1.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.14774062188541953,
+          "tie": 1.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.005777262223035936,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 2.1501443993176994,
+          "tie": 1.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.2838972985690463,
+          "tie": 1.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.4795494795345443,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML76",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.8333333333333333,
+          "gap": 0.4829852950295475,
+          "tie": 0.3333333333333333
+        },
+        {
+          "a": "ML20",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.17936446140885412,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.2376255838782931,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.017539684772582,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 3.181027740579954,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.14270825367163237,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.1162275592819715,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.35342799029734734,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.5222497133575116,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.6426448577111888,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 3.1436776054777598,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.6406081529179265,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.549370660227747,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 5.369787951203659,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.015488510747902431,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.026017261941415872,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 1.1265266348985918,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.243273941146752,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.1706518231493201,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.02203731770988233,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.09791358102855738,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.0294349005380945,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.026501171166866646,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.2962859420840096,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.25467441287788106,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.9228441304716293,
+          "tie": 0.0
+        },
+        {
+          "a": "ML47",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0013576150125026653,
+          "tie": 0.0
+        },
+        {
+          "a": "ML47",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.07070512692740875,
+          "tie": 0.0
+        },
+        {
+          "a": "ML48",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.05246780976064051,
+          "tie": 0.0
+        },
+        {
+          "a": "ML49",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.8714538616360475,
+          "tie": 0.0
+        },
+        {
+          "a": "ML49",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.9456849272819137,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.6052309268791489,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 2.389764076383001,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.21285413212110788,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.16085815316589216,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.0354720198403164,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.27235399570071217,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 4.119064384705475,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 4.133541329836281e-05,
+          "tie": 0.0
+        },
+        {
+          "a": "ML72",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.2791058795195433,
+          "tie": 0.0
+        }
+      ]
+    },
+    "low_middle_min10": {
+      "bands": [
+        "Low",
+        "Middle"
+      ],
+      "cut": 10,
+      "cap": 30,
+      "eligible_plants": [
+        "ML08",
+        "ML13",
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML31",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML47",
+        "ML48",
+        "ML49",
+        "ML50",
+        "ML52",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML76",
+        "ML82",
+        "ML84"
+      ],
+      "cells": 43,
+      "support": {
+        "context_pairs": 36,
+        "comparisons": 59,
+        "unique_species_pairs": 8,
+        "participating_taxa": 5,
+        "contributing_plants": 12
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.5,
+        "mean": 0.5005778933564492,
+        "p": 0.46,
+        "central95": [
+          0.37962962962962965,
+          0.6759259259259262
+        ]
+      },
+      "subfamily": {
+        "obs": 0.5,
+        "mean": 0.5346458180524996,
+        "p": 0.7306,
+        "central95": [
+          0.43518518518518523,
+          0.6574074074074077
+        ]
+      },
+      "gap": {
+        "obs": 0.5155818325436987,
+        "mean": 0.42864975892653795,
+        "p": 0.264,
+        "central95": [
+          0.16320222009335045,
+          0.8767162291290638
+        ],
+        "ratio": 1.2028044383714658
+      },
+      "holm": {
+        "gap": 0.792,
+        "rank": 0.92,
+        "subfamily": 0.92
+      },
+      "raw_rank": 0.5185185185185185,
+      "ties": 0.14814814814814814,
+      "raw_ties": 0.18518518518518517,
+      "movable_cells": 25,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.25925925925925924,
+          "n": 17,
+          "rank": 0.5357142857142857
+        },
+        "between": {
+          "weight": 0.7407407407407407,
+          "n": 42,
+          "rank": 0.48749999999999993
+        }
+      },
+      "signed_gap": 1.0820952872326906,
+      "mean_abs_probability_gap_change": 0.10841222630418014,
+      "wls_residual_max": 5.928590951498336e-14,
+      "readback": {
+        "checks": 120,
+        "rank_error": 1.1102230246251565e-16,
+        "gap_error": 1.1102230246251565e-16
+      },
+      "deletions": [
+        {
+          "plant": "ML08",
+          "context_pairs": 26,
+          "comparisons": 37,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4935897435897435,
+          "gap": 0.5646487112102045
+        },
+        {
+          "plant": "ML13",
+          "context_pairs": 30,
+          "comparisons": 53,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4833333333333333,
+          "gap": 0.6015560432774364
+        },
+        {
+          "plant": "ML17",
+          "context_pairs": 29,
+          "comparisons": 50,
+          "unique_species_pairs": 7,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.471264367816092,
+          "gap": 0.5224039431836207
+        },
+        {
+          "plant": "ML20",
+          "context_pairs": 26,
+          "comparisons": 37,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.5576923076923076,
+          "gap": 0.5395734819612639
+        },
+        {
+          "plant": "ML26",
+          "context_pairs": 32,
+          "comparisons": 49,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.536825264581637
+        },
+        {
+          "plant": "ML27",
+          "context_pairs": 30,
+          "comparisons": 53,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.5499999999999999,
+          "gap": 0.6016904548321816
+        },
+        {
+          "plant": "ML31",
+          "context_pairs": 36,
+          "comparisons": 59,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 12,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5155818325436987
+        },
+        {
+          "plant": "ML34",
+          "context_pairs": 33,
+          "comparisons": 56,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.48484848484848486,
+          "gap": 0.5305353153733564
+        },
+        {
+          "plant": "ML40",
+          "context_pairs": 36,
+          "comparisons": 59,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 12,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5155818325436987
+        },
+        {
+          "plant": "ML47",
+          "context_pairs": 32,
+          "comparisons": 55,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5643974064322935
+        },
+        {
+          "plant": "ML48",
+          "context_pairs": 36,
+          "comparisons": 59,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 12,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5155818325436987
+        },
+        {
+          "plant": "ML52",
+          "context_pairs": 36,
+          "comparisons": 59,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 12,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5155818325436987
+        },
+        {
+          "plant": "ML55",
+          "context_pairs": 26,
+          "comparisons": 37,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4935897435897435,
+          "gap": 0.5145923794218462
+        },
+        {
+          "plant": "ML61",
+          "context_pairs": 34,
+          "comparisons": 57,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.47058823529411764,
+          "gap": 0.38124506198038616
+        },
+        {
+          "plant": "ML64",
+          "context_pairs": 36,
+          "comparisons": 59,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 12,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5155818325436987
+        },
+        {
+          "plant": "ML72",
+          "context_pairs": 36,
+          "comparisons": 59,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 12,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5155818325436987
+        },
+        {
+          "plant": "ML76",
+          "context_pairs": 29,
+          "comparisons": 50,
+          "unique_species_pairs": 7,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.4540229885057471,
+          "gap": 0.44283250452016293
+        },
+        {
+          "plant": "ML82",
+          "context_pairs": 36,
+          "comparisons": 59,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 12,
+          "scored": true,
+          "rank": 0.5,
+          "gap": 0.5155818325436987
+        },
+        {
+          "plant": "ML84",
+          "context_pairs": 33,
+          "comparisons": 56,
+          "unique_species_pairs": 8,
+          "participating_taxa": 5,
+          "contributing_plants": 11,
+          "scored": true,
+          "rank": 0.5454545454545454,
+          "gap": 0.41581533074264854
+        }
+      ],
+      "cell_ledger": [
+        {
+          "p": "ML08",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 13,
+          "upper": 8,
+          "n": 21,
+          "y": -0.46262352194811296,
+          "v": 0.19172113289760348,
+          "raw": 0.38095238095238093
+        },
+        {
+          "p": "ML08",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 17,
+          "upper": 11,
+          "n": 28,
+          "y": -0.419853845560264,
+          "v": 0.14409937888198757,
+          "raw": 0.39285714285714285
+        },
+        {
+          "p": "ML08",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 10,
+          "upper": 4,
+          "n": 14,
+          "y": -0.8472978603872037,
+          "v": 0.31746031746031744,
+          "raw": 0.2857142857142857
+        },
+        {
+          "p": "ML08",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 45,
+          "upper": 21,
+          "n": 66,
+          "y": -0.7352353414788957,
+          "v": 0.14726985404540593,
+          "raw": 0.3181818181818182
+        },
+        {
+          "p": "ML13",
+          "s": "Amazilia_fimbriata",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 7,
+          "n": 14,
+          "y": 0.0,
+          "v": 0.26666666666666666,
+          "raw": 0.5
+        },
+        {
+          "p": "ML13",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 12,
+          "upper": 7,
+          "n": 19,
+          "y": -0.5108256237659907,
+          "v": 0.21333333333333332,
+          "raw": 0.3684210526315789
+        },
+        {
+          "p": "ML13",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 18,
+          "upper": 16,
+          "n": 34,
+          "y": -0.11397521383065537,
+          "v": 0.1294517554157982,
+          "raw": 0.47058823529411764
+        },
+        {
+          "p": "ML17",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 13,
+          "n": 20,
+          "y": 0.5877866649021191,
+          "v": 0.2074074074074074,
+          "raw": 0.65
+        },
+        {
+          "p": "ML17",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 25,
+          "upper": 15,
+          "n": 40,
+          "y": -0.4936578201436253,
+          "v": 0.13705443492677535,
+          "raw": 0.375
+        },
+        {
+          "p": "ML17",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 20,
+          "upper": 12,
+          "n": 32,
+          "y": -0.4936578201436253,
+          "v": 0.13705443492677535,
+          "raw": 0.375
+        },
+        {
+          "p": "ML20",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 2,
+          "n": 28,
+          "y": -2.3608540011180215,
+          "v": 0.4377358490566038,
+          "raw": 0.07142857142857142
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 3,
+          "n": 30,
+          "y": -2.0614230361771577,
+          "v": 0.3220779220779221,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 11,
+          "upper": 3,
+          "n": 14,
+          "y": -1.1895840668738362,
+          "v": 0.37267080745341613,
+          "raw": 0.21428571428571427
+        },
+        {
+          "p": "ML26",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML26",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 5,
+          "n": 14,
+          "y": -0.5465437063680699,
+          "v": 0.28708133971291866,
+          "raw": 0.35714285714285715
+        },
+        {
+          "p": "ML26",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 30,
+          "upper": 15,
+          "n": 45,
+          "y": -0.6690496289808848,
+          "v": 0.14401858304297327,
+          "raw": 0.3333333333333333
+        },
+        {
+          "p": "ML27",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 30,
+          "upper": 11,
+          "n": 41,
+          "y": -0.9655562941984878,
+          "v": 0.16151675925057787,
+          "raw": 0.2682926829268293
+        },
+        {
+          "p": "ML27",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 41,
+          "upper": 10,
+          "n": 51,
+          "y": -1.3499267169490157,
+          "v": 0.19730329407748762,
+          "raw": 0.19607843137254902
+        },
+        {
+          "p": "ML31",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 22,
+          "upper": 13,
+          "n": 35,
+          "y": -0.5083686200729386,
+          "v": 0.1375500871573133,
+          "raw": 0.37142857142857144
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 51,
+          "upper": 25,
+          "n": 76,
+          "y": -0.688058111052474,
+          "v": 0.14491608826271624,
+          "raw": 0.32894736842105265
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 15,
+          "upper": 5,
+          "n": 20,
+          "y": -1.0360919316867756,
+          "v": 0.24633431085043989,
+          "raw": 0.25
+        },
+        {
+          "p": "ML40",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 16,
+          "n": 19,
+          "y": 1.550597412411167,
+          "v": 0.3463203463203463,
+          "raw": 0.8421052631578947
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML47",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 51,
+          "n": 77,
+          "y": 0.6504016308195433,
+          "v": 0.1431660152564549,
+          "raw": 0.6623376623376623
+        },
+        {
+          "p": "ML47",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 6,
+          "n": 13,
+          "y": -0.1431008436406733,
+          "v": 0.28717948717948716,
+          "raw": 0.46153846153846156
+        },
+        {
+          "p": "ML48",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML52",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 12,
+          "n": 18,
+          "y": 0.653926467406664,
+          "v": 0.23384615384615387,
+          "raw": 0.6666666666666666
+        },
+        {
+          "p": "ML55",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 23,
+          "upper": 22,
+          "n": 45,
+          "y": -0.043017385083690816,
+          "v": 0.12909196067090806,
+          "raw": 0.4888888888888889
+        },
+        {
+          "p": "ML55",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 40,
+          "upper": 14,
+          "n": 54,
+          "y": -1.0097688500973425,
+          "v": 0.16481514907861702,
+          "raw": 0.25925925925925924
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 61,
+          "upper": 37,
+          "n": 98,
+          "y": -0.4831821560737135,
+          "v": 0.1367110532331142,
+          "raw": 0.37755102040816324
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML55",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 19,
+          "upper": 20,
+          "n": 39,
+          "y": 0.04963798109177153,
+          "v": 0.12911175597163435,
+          "raw": 0.5128205128205128
+        },
+        {
+          "p": "ML61",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 9,
+          "n": 12,
+          "y": 0.9985288301111273,
+          "v": 0.39097744360902253,
+          "raw": 0.75
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 16,
+          "upper": 4,
+          "n": 20,
+          "y": -1.2992829841302609,
+          "v": 0.2828282828282828,
+          "raw": 0.2
+        },
+        {
+          "p": "ML64",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML72",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 28,
+          "upper": 20,
+          "n": 48,
+          "y": -0.325422400434628,
+          "v": 0.13247863247863248,
+          "raw": 0.4166666666666667
+        },
+        {
+          "p": "ML76",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML76",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 5,
+          "n": 10,
+          "y": 0.0,
+          "v": 0.36363636363636365,
+          "raw": 0.5
+        },
+        {
+          "p": "ML76",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 13,
+          "upper": 14,
+          "n": 27,
+          "y": 0.07145896398214505,
+          "v": 0.14303959131545338,
+          "raw": 0.5185185185185185
+        },
+        {
+          "p": "ML82",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 20,
+          "n": 37,
+          "y": 0.1572543865222503,
+          "v": 0.1298316111017209,
+          "raw": 0.5405405405405406
+        },
+        {
+          "p": "ML84",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 19,
+          "n": 36,
+          "y": 0.10763066419236555,
+          "v": 0.12940630797773653,
+          "raw": 0.5277777777777778
+        },
+        {
+          "p": "ML84",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 6,
+          "n": 33,
+          "y": -1.436537485951763,
+          "v": 0.2078663360164032,
+          "raw": 0.18181818181818182
+        }
+      ],
+      "context_ledger": [
+        {
+          "a": "ML08",
+          "b": "ML13",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.00663718395106106,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML17",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.0994654879678739,
+          "tie": 1.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML20",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.3333333333333333,
+          "gap": 0.2568516104193897,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 0.06115789790541933,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.004759472025416731,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0063059789417124965,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.27132707439281456,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.8598791959201506,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.059498201586306344,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 2.2541973769976864,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML17",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.15749024786584373,
+          "tie": 1.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.22561413153047488,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.00015575008013295874,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.018487766723041303,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.10587959309950801,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.760103188395878,
+          "tie": 1.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.14774062188541953,
+          "tie": 1.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.5,
+          "gap": 0.2838972985690463,
+          "tie": 1.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.4795494795345443,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML76",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.8333333333333333,
+          "gap": 0.4829852950295475,
+          "tie": 0.3333333333333333
+        },
+        {
+          "a": "ML20",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.17936446140885412,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.2376255838782931,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.017539684772582,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.14270825367163237,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.5222497133575116,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.6406081529179265,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.549370660227747,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.015488510747902431,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 1.1265266348985918,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.02203731770988233,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.09791358102855738,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.0294349005380945,
+          "tie": 0.0
+        },
+        {
+          "a": "ML47",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.07070512692740875,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.21285413212110788,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.0354720198403164,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 4.119064384705475,
+          "tie": 0.0
+        }
+      ]
+    },
+    "low_middle_uncapped": {
+      "bands": [
+        "Low",
+        "Middle"
+      ],
+      "cut": 5,
+      "cap": null,
+      "eligible_plants": [
+        "ML08",
+        "ML13",
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML31",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML47",
+        "ML48",
+        "ML49",
+        "ML50",
+        "ML52",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML76",
+        "ML82",
+        "ML84"
+      ],
+      "cells": 53,
+      "support": {
+        "context_pairs": 67,
+        "comparisons": 105,
+        "unique_species_pairs": 11,
+        "participating_taxa": 6,
+        "contributing_plants": 17
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.5522388059701493,
+        "mean": 0.5019735290341647,
+        "p": 0.1814,
+        "central95": [
+          0.40796019900497493,
+          0.6368159203980099
+        ]
+      },
+      "subfamily": {
+        "obs": 0.5522388059701493,
+        "mean": 0.6057878242315128,
+        "p": 0.9082,
+        "central95": [
+          0.5273631840796017,
+          0.6990049751243781
+        ]
+      },
+      "gap": {
+        "obs": 0.7878856962643866,
+        "mean": 0.8488632319746866,
+        "p": 0.4438,
+        "central95": [
+          0.30961793787158054,
+          2.0349335548204244
+        ],
+        "ratio": 0.928165653295585
+      },
+      "holm": {
+        "rank": 0.5442,
+        "gap": 0.8876,
+        "subfamily": 0.9082
+      },
+      "raw_rank": 0.5373134328358209,
+      "ties": 0.0,
+      "raw_ties": 0.10945273631840796,
+      "movable_cells": 36,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3034825870646766,
+          "n": 33,
+          "rank": 0.4508196721311476
+        },
+        "between": {
+          "weight": 0.6965174129353233,
+          "n": 72,
+          "rank": 0.5964285714285714
+        }
+      },
+      "signed_gap": 1.5781369643686638,
+      "mean_abs_probability_gap_change": 0.11600451460622024,
+      "wls_residual_max": 4.085620730620576e-14,
+      "readback": {
+        "checks": 212,
+        "rank_error": 3.3306690738754696e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletions": [
+        {
+          "plant": "ML08",
+          "context_pairs": 52,
+          "comparisons": 67,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5512820512820513,
+          "gap": 0.7721614287521521
+        },
+        {
+          "plant": "ML13",
+          "context_pairs": 60,
+          "comparisons": 98,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5333333333333334,
+          "gap": 0.852181457110728
+        },
+        {
+          "plant": "ML17",
+          "context_pairs": 58,
+          "comparisons": 92,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5229885057471264,
+          "gap": 0.8143512817863474
+        },
+        {
+          "plant": "ML20",
+          "context_pairs": 52,
+          "comparisons": 76,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5897435897435899,
+          "gap": 0.7859221350404331
+        },
+        {
+          "plant": "ML26",
+          "context_pairs": 60,
+          "comparisons": 92,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.55,
+          "gap": 0.7636682139639638
+        },
+        {
+          "plant": "ML27",
+          "context_pairs": 60,
+          "comparisons": 98,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.6000000000000001,
+          "gap": 0.8522572578740386
+        },
+        {
+          "plant": "ML31",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5522388059701493,
+          "gap": 0.7878856962643866
+        },
+        {
+          "plant": "ML34",
+          "context_pairs": 63,
+          "comparisons": 101,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5555555555555554,
+          "gap": 0.8206010960777917
+        },
+        {
+          "plant": "ML40",
+          "context_pairs": 60,
+          "comparisons": 96,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5555555555555556,
+          "gap": 0.6824466836285381
+        },
+        {
+          "plant": "ML44",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5522388059701493,
+          "gap": 0.7878856962643866
+        },
+        {
+          "plant": "ML47",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5483870967741935,
+          "gap": 0.8434650021820462
+        },
+        {
+          "plant": "ML48",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5483870967741935,
+          "gap": 0.8434183393238351
+        },
+        {
+          "plant": "ML49",
+          "context_pairs": 60,
+          "comparisons": 98,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5333333333333333,
+          "gap": 0.7320518441712875
+        },
+        {
+          "plant": "ML52",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5522388059701493,
+          "gap": 0.7878856962643866
+        },
+        {
+          "plant": "ML55",
+          "context_pairs": 51,
+          "comparisons": 75,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 15,
+          "scored": true,
+          "rank": 0.5686274509803922,
+          "gap": 0.8482893674604823
+        },
+        {
+          "plant": "ML61",
+          "context_pairs": 57,
+          "comparisons": 86,
+          "unique_species_pairs": 10,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5204678362573099,
+          "gap": 0.7752742112442228
+        },
+        {
+          "plant": "ML64",
+          "context_pairs": 67,
+          "comparisons": 105,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 17,
+          "scored": true,
+          "rank": 0.5522388059701493,
+          "gap": 0.7878856962643866
+        },
+        {
+          "plant": "ML72",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.564516129032258,
+          "gap": 0.688070123872549
+        },
+        {
+          "plant": "ML76",
+          "context_pairs": 58,
+          "comparisons": 92,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5229885057471264,
+          "gap": 0.7576843544359785
+        },
+        {
+          "plant": "ML82",
+          "context_pairs": 66,
+          "comparisons": 104,
+          "unique_species_pairs": 10,
+          "participating_taxa": 5,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.5606060606060606,
+          "gap": 0.7973845400083889
+        },
+        {
+          "plant": "ML84",
+          "context_pairs": 62,
+          "comparisons": 100,
+          "unique_species_pairs": 11,
+          "participating_taxa": 6,
+          "contributing_plants": 16,
+          "scored": true,
+          "rank": 0.564516129032258,
+          "gap": 0.7684618353929573
+        }
+      ],
+      "cell_ledger": [
+        {
+          "p": "ML08",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 4,
+          "n": 7,
+          "y": 0.25131442828090617,
+          "v": 0.5079365079365079,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML08",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 13,
+          "upper": 8,
+          "n": 21,
+          "y": -0.46262352194811296,
+          "v": 0.19172113289760348,
+          "raw": 0.38095238095238093
+        },
+        {
+          "p": "ML08",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 17,
+          "upper": 11,
+          "n": 28,
+          "y": -0.419853845560264,
+          "v": 0.14409937888198757,
+          "raw": 0.39285714285714285
+        },
+        {
+          "p": "ML08",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 10,
+          "upper": 4,
+          "n": 14,
+          "y": -0.8472978603872037,
+          "v": 0.31746031746031744,
+          "raw": 0.2857142857142857
+        },
+        {
+          "p": "ML08",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 45,
+          "upper": 21,
+          "n": 66,
+          "y": -0.7496593908232877,
+          "v": 0.06848964988499873,
+          "raw": 0.3181818181818182
+        },
+        {
+          "p": "ML13",
+          "s": "Amazilia_fimbriata",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 7,
+          "n": 14,
+          "y": 0.0,
+          "v": 0.26666666666666666,
+          "raw": 0.5
+        },
+        {
+          "p": "ML13",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 12,
+          "upper": 7,
+          "n": 19,
+          "y": -0.5108256237659907,
+          "v": 0.21333333333333332,
+          "raw": 0.3684210526315789
+        },
+        {
+          "p": "ML13",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 18,
+          "upper": 16,
+          "n": 34,
+          "y": -0.11441035117774422,
+          "v": 0.11466011466011466,
+          "raw": 0.47058823529411764
+        },
+        {
+          "p": "ML17",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 13,
+          "n": 20,
+          "y": 0.5877866649021191,
+          "v": 0.2074074074074074,
+          "raw": 0.65
+        },
+        {
+          "p": "ML17",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 25,
+          "upper": 15,
+          "n": 40,
+          "y": -0.4978384282391796,
+          "v": 0.10373181530676787,
+          "raw": 0.375
+        },
+        {
+          "p": "ML17",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 20,
+          "upper": 12,
+          "n": 32,
+          "y": -0.49469624183610705,
+          "v": 0.12878048780487805,
+          "raw": 0.375
+        },
+        {
+          "p": "ML20",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 2,
+          "n": 28,
+          "y": -2.3608540011180215,
+          "v": 0.4377358490566038,
+          "raw": 0.07142857142857142
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 3,
+          "n": 30,
+          "y": -2.0614230361771577,
+          "v": 0.3220779220779221,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML20",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 11,
+          "upper": 3,
+          "n": 14,
+          "y": -1.1895840668738362,
+          "v": 0.37267080745341613,
+          "raw": 0.21428571428571427
+        },
+        {
+          "p": "ML26",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML26",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 5,
+          "n": 14,
+          "y": -0.5465437063680699,
+          "v": 0.28708133971291866,
+          "raw": 0.35714285714285715
+        },
+        {
+          "p": "ML26",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 30,
+          "upper": 15,
+          "n": 45,
+          "y": -0.676886659688165,
+          "v": 0.09730301427815971,
+          "raw": 0.3333333333333333
+        },
+        {
+          "p": "ML27",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 30,
+          "upper": 11,
+          "n": 41,
+          "y": -0.9753796482441617,
+          "v": 0.11974340698503208,
+          "raw": 0.2682926829268293
+        },
+        {
+          "p": "ML27",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 41,
+          "upper": 10,
+          "n": 51,
+          "y": -1.374318170073175,
+          "v": 0.1193344807802639,
+          "raw": 0.19607843137254902
+        },
+        {
+          "p": "ML31",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 22,
+          "upper": 13,
+          "n": 35,
+          "y": -0.5108256237659907,
+          "v": 0.11851851851851852,
+          "raw": 0.37142857142857144
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 51,
+          "upper": 25,
+          "n": 76,
+          "y": -0.70290335550531,
+          "v": 0.05863316200266514,
+          "raw": 0.32894736842105265
+        },
+        {
+          "p": "ML34",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 15,
+          "upper": 5,
+          "n": 20,
+          "y": -1.0360919316867756,
+          "v": 0.24633431085043989,
+          "raw": 0.25
+        },
+        {
+          "p": "ML40",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 16,
+          "n": 19,
+          "y": 1.550597412411167,
+          "v": 0.3463203463203463,
+          "raw": 0.8421052631578947
+        },
+        {
+          "p": "ML40",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML40",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 0,
+          "upper": 7,
+          "n": 7,
+          "y": 2.70805020110221,
+          "v": 2.1333333333333333,
+          "raw": 1.0
+        },
+        {
+          "p": "ML44",
+          "s": "Threneutes_leucurus",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        },
+        {
+          "p": "ML47",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 26,
+          "upper": 51,
+          "n": 77,
+          "y": 0.6644370746775139,
+          "v": 0.05715332478475911,
+          "raw": 0.6623376623376623
+        },
+        {
+          "p": "ML47",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 7,
+          "upper": 6,
+          "n": 13,
+          "y": -0.1431008436406733,
+          "v": 0.28717948717948716,
+          "raw": 0.46153846153846156
+        },
+        {
+          "p": "ML48",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 1,
+          "upper": 4,
+          "n": 5,
+          "y": 1.0986122886681098,
+          "v": 0.8888888888888888,
+          "raw": 0.8
+        },
+        {
+          "p": "ML48",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML49",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 6,
+          "upper": 0,
+          "n": 6,
+          "y": -2.5649493574615367,
+          "v": 2.1538461538461537,
+          "raw": 0.0
+        },
+        {
+          "p": "ML49",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 4,
+          "upper": 1,
+          "n": 5,
+          "y": -1.0986122886681098,
+          "v": 0.8888888888888888,
+          "raw": 0.2
+        },
+        {
+          "p": "ML52",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 12,
+          "n": 18,
+          "y": 0.653926467406664,
+          "v": 0.23384615384615387,
+          "raw": 0.6666666666666666
+        },
+        {
+          "p": "ML55",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 23,
+          "upper": 22,
+          "n": 45,
+          "y": -0.04348511193973878,
+          "v": 0.08699763593380615,
+          "raw": 0.4888888888888889
+        },
+        {
+          "p": "ML55",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 40,
+          "upper": 14,
+          "n": 54,
+          "y": -1.0271533246859648,
+          "v": 0.09365687526607067,
+          "raw": 0.25925925925925924
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 61,
+          "upper": 37,
+          "n": 98,
+          "y": -0.49469624183610705,
+          "v": 0.042926829268292686,
+          "raw": 0.37755102040816324
+        },
+        {
+          "p": "ML55",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 9,
+          "upper": 1,
+          "n": 10,
+          "y": -1.845826690498331,
+          "v": 0.7719298245614035,
+          "raw": 0.1
+        },
+        {
+          "p": "ML55",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 19,
+          "upper": 20,
+          "n": 39,
+          "y": 0.050010420574661416,
+          "v": 0.10006253908692933,
+          "raw": 0.5128205128205128
+        },
+        {
+          "p": "ML61",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 9,
+          "n": 12,
+          "y": 0.9985288301111273,
+          "v": 0.39097744360902253,
+          "raw": 0.75
+        },
+        {
+          "p": "ML61",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 4,
+          "n": 7,
+          "y": 0.25131442828090617,
+          "v": 0.5079365079365079,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 16,
+          "upper": 4,
+          "n": 20,
+          "y": -1.2992829841302609,
+          "v": 0.2828282828282828,
+          "raw": 0.2
+        },
+        {
+          "p": "ML61",
+          "s": "Phaethornis_superciliosus",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 2,
+          "n": 7,
+          "y": -0.7884573603642702,
+          "v": 0.5818181818181818,
+          "raw": 0.2857142857142857
+        },
+        {
+          "p": "ML64",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 6,
+          "n": 12,
+          "y": 0.0,
+          "v": 0.3076923076923077,
+          "raw": 0.5
+        },
+        {
+          "p": "ML72",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 28,
+          "upper": 20,
+          "n": 48,
+          "y": -0.3294792011302423,
+          "v": 0.08386820710312366,
+          "raw": 0.4166666666666667
+        },
+        {
+          "p": "ML72",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 0,
+          "n": 5,
+          "y": -2.3978952727983707,
+          "v": 2.1818181818181817,
+          "raw": 0.0
+        },
+        {
+          "p": "ML76",
+          "s": "Florisuga_mellivora",
+          "family": "Trochilinae",
+          "low": 6,
+          "upper": 8,
+          "n": 14,
+          "y": 0.26826398659467937,
+          "v": 0.2714932126696833,
+          "raw": 0.5714285714285714
+        },
+        {
+          "p": "ML76",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 5,
+          "upper": 5,
+          "n": 10,
+          "y": 0.0,
+          "v": 0.36363636363636365,
+          "raw": 0.5
+        },
+        {
+          "p": "ML76",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 13,
+          "upper": 14,
+          "n": 27,
+          "y": 0.07145896398214505,
+          "v": 0.14303959131545338,
+          "raw": 0.5185185185185185
+        },
+        {
+          "p": "ML82",
+          "s": "Chlorostilbon_mellisugus",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 20,
+          "n": 37,
+          "y": 0.15822400521489416,
+          "v": 0.1059233449477352,
+          "raw": 0.5405405405405406
+        },
+        {
+          "p": "ML82",
+          "s": "Thalurania_furcata",
+          "family": "Trochilinae",
+          "low": 3,
+          "upper": 2,
+          "n": 5,
+          "y": -0.3364722366212129,
+          "v": 0.6857142857142857,
+          "raw": 0.4
+        },
+        {
+          "p": "ML84",
+          "s": "Heliodoxa_aurescens",
+          "family": "Trochilinae",
+          "low": 17,
+          "upper": 19,
+          "n": 36,
+          "y": 0.10821358464023279,
+          "v": 0.10842490842490843,
+          "raw": 0.5277777777777778
+        },
+        {
+          "p": "ML84",
+          "s": "Phaethornis_philippii",
+          "family": "Phaethornithinae",
+          "low": 27,
+          "upper": 6,
+          "n": 33,
+          "y": -1.4423838277709342,
+          "v": 0.19020979020979023,
+          "raw": 0.18181818181818182
+        }
+      ],
+      "context_ledger": [
+        {
+          "a": "ML08",
+          "b": "ML13",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.004436855774340533,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML17",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 0.09504237881765898,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML20",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.3333333333333333,
+          "gap": 0.2525758442318483,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 0.059751638209666426,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.004779368448873675,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.00888408771425073,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML40",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 1.8479650611008378,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.2709223834743762,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.295188400067809,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.2917039039783396,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.8642247408962669,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML61",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.971764133657216,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 4.103243318711989,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML76",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.6666666666666666,
+          "gap": 0.29192075799732153,
+          "tie": 0.0
+        },
+        {
+          "a": "ML08",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 2.273544481521205,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML17",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.15466372031761125,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.22602769139822762,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 6.366786731030516e-06,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.1447326499949195,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.02199033629549518,
+          "tie": 0.0
+        },
+        {
+          "a": "ML13",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.10559660250290386,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML20",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.7546341006212424,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.15665473913660383,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.005620483200019326,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 2.140939263853323,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.2932920816734902,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.4693966468113864,
+          "tie": 0.0
+        },
+        {
+          "a": "ML17",
+          "b": "ML76",
+          "n": 3,
+          "shared": 3,
+          "rank": 1.0,
+          "gap": 0.4857238916744215,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML26",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.0,
+          "gap": 0.17399285619599267,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML27",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.22363483322140087,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML34",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.01382793267458573,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 3.181027740579954,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.13230097940959049,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.1162275592819715,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.35342799029734734,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML55",
+          "n": 6,
+          "shared": 4,
+          "rank": 0.6666666666666666,
+          "gap": 0.5147343019717789,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.6426448577111888,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 3.1293083078228716,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.6406081529179265,
+          "tie": 0.0
+        },
+        {
+          "a": "ML20",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.5654174792754592,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML40",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 5.333528176644058,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML47",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.017069751381608964,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.02355047568358308,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML55",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 1.1170819726144212,
+          "tie": 0.0
+        },
+        {
+          "a": "ML26",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.243273941146752,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML49",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.1393396580617414,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.021248350808662327,
+          "tie": 0.0
+        },
+        {
+          "a": "ML27",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.10724286080758039,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.0362056557496324,
+          "tie": 0.0
+        },
+        {
+          "a": "ML34",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.03155492067454685,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.295880627127238,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML61",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.25467441287788106,
+          "tie": 0.0
+        },
+        {
+          "a": "ML40",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.9228441304716293,
+          "tie": 0.0
+        },
+        {
+          "a": "ML47",
+          "b": "ML48",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0005203136070614599,
+          "tie": 0.0
+        },
+        {
+          "a": "ML47",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.07269808655439405,
+          "tie": 0.0
+        },
+        {
+          "a": "ML48",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.06091786299569189,
+          "tie": 0.0
+        },
+        {
+          "a": "ML49",
+          "b": "ML55",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.8494026059690643,
+          "tie": 0.0
+        },
+        {
+          "a": "ML49",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 1.9456849272819137,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML61",
+          "n": 3,
+          "shared": 3,
+          "rank": 0.3333333333333333,
+          "gap": 0.5972021473340854,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 2.3591700153316446,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.22396338406798935,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML82",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 0.16096200916024073,
+          "tie": 0.0
+        },
+        {
+          "a": "ML55",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 0.0,
+          "gap": 1.0366097306792112,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML72",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.26813616387467704,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML76",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 4.119064384705475,
+          "tie": 0.0
+        },
+        {
+          "a": "ML61",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.0,
+          "tie": 0.0
+        },
+        {
+          "a": "ML72",
+          "b": "ML84",
+          "n": 1,
+          "shared": 2,
+          "rank": 1.0,
+          "gap": 0.26813616387467704,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "Diurnal_Nectarivores.xlsx": "ab3e6a4e16a7477b9cbf4bb9f50fe84eef449e6d3545f98e01b5cd52d317f606",
+    "Diurnal_Nectarivores_Networkmatrix.xlsx": "f3a12251702c0949dea8fb085be38e5bf7238072d879684619170cbff8b2d1b9"
+  },
+  "simulations": 4999
+}
