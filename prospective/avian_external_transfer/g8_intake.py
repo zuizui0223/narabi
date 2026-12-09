@@ -2,7 +2,7 @@
 import hashlib,io,json,pathlib as P,re,urllib.parse as U,zipfile,requests
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
-out=P.Path("intake/g8");out.mkdir(exist_ok=True)
+out=P.Path("intake/g8");out.mkdir(parents=True,exist_ok=True)
 def get(u):
     return requests.get(u,timeout=25,headers={"User-Agent":"narabi ecological research source audit"})
 def save(key,name,r):
