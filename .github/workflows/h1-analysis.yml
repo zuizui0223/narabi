@@ -1,0 +1,26 @@
+name: H1 frozen hummingbird same-resource rank and gap
+on:
+  push:
+    branches: [analysis/avian-ant-height-20261209]
+    paths: ['.github/workflows/h1-analysis.yml','prospective/avian_ant_height/h1.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: avian-ant-height-intake
+          run-id: 48259828429
+          github-token: ${{ github.token }}
+          path: height_intake
+      - run: pip install numpy openpyxl
+      - run: python prospective/avian_ant_height/h1.py height_intake results/H1_RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h1-results
+          path: results/H1_RESULT.json
