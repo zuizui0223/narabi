@@ -1,0 +1,48 @@
+name: Preserve verified P2 original result
+on:
+  push:
+    branches: [analysis/panama-birds-height-20261209]
+    paths: ['.github/workflows/p2-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/panama-birds-height-20261209
+      - name: Verify exact original result and preserve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16278512438/zip > results/archives/P2_RESULT.zip
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path('results/archives/P2_RESULT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='4110dbe690e6716ac9de49b674f0fdb3ad60688571b3ccfaecead64ab802116b'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              member=[n for n in z.namelist() if n.rsplit('/',1)[-1]=='P2_RESULT.json']
+              assert len(member)==1
+              raw=z.read(member[0])
+          assert hashlib.sha256(raw).hexdigest()=='10b429b1cb7f6738d45e528cb4823285888b4743606cc34fdfcb9dc79bff48b7'
+          d=json.loads(raw)
+          assert abs(d['count_arms']['primary']['equal_count']['mean_rank']-.765837157733645)<1e-12
+          assert d['scale_arms']['primary_m3']['support']['comparisons']==6867
+          assert abs(d['scale_arms']['primary_m3']['estimate']['rank_difference']-.00004208754208756549)<1e-12
+          pathlib.Path('prospective/panama_birds/P2_RESULT.json').write_bytes(raw)
+          print('PASS: original ZIP SHA256, CRC, JSON SHA256, primary count and scale readback')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/P2_RESULT.zip prospective/panama_birds/P2_RESULT.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact P2 result archive and matched-context ledgers'
+            git push origin HEAD:refs/heads/analysis/panama-birds-height-20261209
+          fi
+          git rev-parse HEAD
