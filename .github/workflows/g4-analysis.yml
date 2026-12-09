@@ -1,0 +1,27 @@
+name: G4 directional trait transfer
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g4-analysis.yml','prospective/taxonomic_rank/g4.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve pinned M2 source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16252258446/zip > intake/g4_moth.zip
+      - run: pip install numpy scipy openpyxl requests
+      - run: python prospective/taxonomic_rank/g4.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g4-results
+          path: results/g4/
