@@ -1,0 +1,83 @@
+{
+  "source": "zuizui0223/batter",
+  "verified_on": "2026-12-09 JST",
+  "status": "All seven archives downloaded, exact SHA256 matched prior decisions and ZIP integrity checked in working container. Binary archives are not yet in narabi Git; use the verified external backup or authenticated original artifact download.",
+  "records": [
+    {
+      "name": "b4a-results",
+      "artifact_id": 16167909271,
+      "run_id": 48064677068,
+      "bytes": 3011,
+      "sha256": "5d91b6ebbbed5c933090fb46b18b2710621d2beb040a333a6a71dde68a65650e",
+      "member": "b4a_results.json",
+      "expires_at": "2027-03-08T12:55:39Z",
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48064677068"
+    },
+    {
+      "name": "b4a-readback",
+      "artifact_id": 16169198626,
+      "run_id": 48064962916,
+      "bytes": 1625,
+      "sha256": "34c20834ab6f2d6d2b6a95ec5ba7500f46567448c7f2a6b8f95a20fbba13c12c",
+      "member": "b4a_readback.json",
+      "expires_at": "2027-03-08T12:57:22Z",
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48064962916"
+    },
+    {
+      "name": "b4b-results",
+      "artifact_id": 16168678141,
+      "run_id": 48065452851,
+      "bytes": 3593,
+      "sha256": "1aef3a5f74d11a68bb388619bca6c128319b8e3d385efb670de85ed6a97ae8c5",
+      "member": "b4b_results.json",
+      "expires_at": "2027-03-08T13:00:19Z",
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48065452851"
+    },
+    {
+      "name": "n1-results",
+      "artifact_id": 16161028079,
+      "run_id": 48047706651,
+      "bytes": 72379,
+      "sha256": "b1ffc73f8a889a573112a35517968b343df25dcf0ffb96ef090350981738d71c",
+      "member": "n1_results.json",
+      "expires_at": "2027-03-08T11:14:02Z",
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48047706651"
+    },
+    {
+      "name": "n2-results",
+      "artifact_id": 16161047899,
+      "run_id": 48048381977,
+      "bytes": 1011,
+      "sha256": "f6ea8381f13a15907f198897841c5910f2e47aa32ad86e205872133266ee01c1",
+      "member": "n2_results.json",
+      "expires_at": "2027-03-08T11:18:02Z",
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48048381977"
+    },
+    {
+      "name": "n3-results",
+      "artifact_id": 16161858862,
+      "run_id": 48051178910,
+      "bytes": 8186,
+      "sha256": "16b0b9b66606091b88016ab601167489c18c590cef565b8f21de8827dbb2eac0",
+      "member": "n3_results.json",
+      "expires_at": "2027-03-08T11:35:08Z",
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48051178910"
+    },
+    {
+      "name": "n3-readback",
+      "artifact_id": 16163742112,
+      "run_id": 48051541405,
+      "bytes": 981,
+      "sha256": "113cf9979fbd223a3bfdc92df94c11472cafc0f6668303d0b9e7c2607e831911",
+      "member": "n3_readback.json",
+      "expires_at": "2027-03-08T11:37:23Z",
+      "run_url": "https://github.com/zuizui0223/batter/actions/runs/48051541405"
+    }
+  ],
+  "remaining": [
+    "B1 local executable ZIP named butterfly_season_rankgap_20261208.zip (SHA256 83f3f6de08f2bc43da26f3ab6e5b86d541a7a8bcd860cdb735f9affe809cafc8) not recovered in this migration.",
+    "M1 source access stop; no endpoint.",
+    "Raw source workbooks not redistributed; reconstruct only from source receipts and verified licenses.",
+    "Original workflow archives are inactive; no independent raw-source replay completed."
+  ]
+}
