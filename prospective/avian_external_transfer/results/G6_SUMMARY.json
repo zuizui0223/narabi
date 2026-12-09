@@ -1,0 +1,2009 @@
+{
+  "protocol": "G6W",
+  "source_sha256": "958835dfcab3f4156a31ba65a4451e8eace95833fa841c843268ca01e73ae89b",
+  "traits_sha256": "06a77cbc16dfda6c9f8ed2640476f8cc0d319b7253e0b7f4f165f841bc2e71d1",
+  "train_support": {
+    "rows": 896,
+    "genera": 21,
+    "genus_pairs": 160,
+    "species_pairs": 177,
+    "units": 12,
+    "species": 22
+  },
+  "source_rows": 2118,
+  "first_valid_rows": 1618,
+  "bad_observation_ids": 2,
+  "arms": {
+    "Ecuador_site_year_extremes": {
+      "eligible_records": 518,
+      "cells": 32,
+      "all_support": {
+        "rows": 52,
+        "genera": 22,
+        "genus_pairs": 52,
+        "species_pairs": 52,
+        "units": 6,
+        "species": 24
+      },
+      "sites": 4,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 47,
+            "genera": 20,
+            "genus_pairs": 47,
+            "species_pairs": 47,
+            "units": 6,
+            "species": 22
+          },
+          "trait_coverage": 0.9038461538461545,
+          "stops": {},
+          "scored_support": {
+            "rows": 47,
+            "genera": 20,
+            "genus_pairs": 47,
+            "species_pairs": 47,
+            "units": 6,
+            "species": 22
+          },
+          "retained_original_weight": 0.9038461538461545,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2222355652812822,
+              "brier": 0.7564627461066215,
+              "q_log": 0.686316745929719,
+              "direction_log": 0.6931471805599451
+            },
+            "Bq": {
+              "log": 1.2824996925256316,
+              "brier": 0.8014491360745241,
+              "q_log": 0.7465808731740687,
+              "direction_log": 0.6931471805599451
+            },
+            "Bd": {
+              "log": 1.1998996050176636,
+              "brier": 0.7381627178964376,
+              "q_log": 0.686316745929719,
+              "direction_log": 0.6642582755191428
+            },
+            "Bqd": {
+              "log": 1.2601637322620127,
+              "brier": 0.7824390171398257,
+              "q_log": 0.7465808731740687,
+              "direction_log": 0.6642582755191428
+            },
+            "Bqd_mid": {
+              "log": 1.0745598190888972,
+              "brier": 0.6559557224858145,
+              "q_log": 0.5609769600009533,
+              "direction_log": 0.6642582755191428
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.03792816698073083,
+              "relative_log_gain": -0.031031797844961365,
+              "brier_gain": -0.02597627103320399,
+              "positive_fraction": 0.5106382978723404,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.14767574619238466,
+              "relative_log_gain": 0.1208242914764135,
+              "brier_gain": 0.10050702362080732,
+              "positive_fraction": 0.6170212765957447,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.18560391317311548,
+              "relative_log_gain": 0.14728555379065994,
+              "brier_gain": 0.12648329465401134,
+              "positive_fraction": 0.8085106382978723,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.12533978592876593,
+              "relative_log_gain": 0.10445856087011615,
+              "brier_gain": 0.08220699541062347,
+              "positive_fraction": 0.7872340425531915,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.06026412724434954,
+              "relative_log_gain": -0.05022430792738064,
+              "brier_gain": -0.044276299243387864,
+              "positive_fraction": 0.23404255319148937,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.022335960263618743,
+              "relative_log_gain": 0.018274677073791747,
+              "brier_gain": 0.018300028210183877,
+              "positive_fraction": 0.46808510638297873,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.0602641272443495,
+              "relative_log_gain": -0.049306474918753056,
+              "brier_gain": -0.044986389967902225,
+              "positive_fraction": 0.23404255319148937,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 47,
+            "genera": 20,
+            "genus_pairs": 47,
+            "species_pairs": 47,
+            "units": 6,
+            "species": 22
+          },
+          "trait_coverage": 0.9038461538461545,
+          "stops": {},
+          "scored_support": {
+            "rows": 47,
+            "genera": 20,
+            "genus_pairs": 47,
+            "species_pairs": 47,
+            "units": 6,
+            "species": 22
+          },
+          "retained_original_weight": 0.9038461538461545,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2222355652812822,
+              "brier": 0.7564627461066215,
+              "q_log": 0.686316745929719,
+              "direction_log": 0.6931471805599451
+            },
+            "Bq": {
+              "log": 1.2329449546047313,
+              "brier": 0.7644925611973997,
+              "q_log": 0.6970261352531687,
+              "direction_log": 0.6931471805599451
+            },
+            "Bd": {
+              "log": 1.200840748546239,
+              "brier": 0.7446041403418224,
+              "q_log": 0.686316745929719,
+              "direction_log": 0.665475532610662
+            },
+            "Bqd": {
+              "log": 1.211550137869688,
+              "brier": 0.7526001497810241,
+              "q_log": 0.6970261352531687,
+              "direction_log": 0.665475532610662
+            },
+            "Bqd_mid": {
+              "log": 1.1342769735449876,
+              "brier": 0.6951727718925133,
+              "q_log": 0.6197529709284678,
+              "direction_log": 0.665475532610662
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.010685427411593845,
+              "relative_log_gain": 0.008742526985078141,
+              "brier_gain": 0.003862596325597763,
+              "positive_fraction": 0.574468085106383,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.08795859173629454,
+              "relative_log_gain": 0.07196533486247553,
+              "brier_gain": 0.061289974214108395,
+              "positive_fraction": 0.7021276595744681,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.07727316432470069,
+              "relative_log_gain": 0.06378040983146835,
+              "brier_gain": 0.05742737788851061,
+              "positive_fraction": 0.8085106382978723,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.06656377500125125,
+              "relative_log_gain": 0.05543097624046706,
+              "brier_gain": 0.049431368449308975,
+              "positive_fraction": 0.8085106382978723,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.010709389323449461,
+              "relative_log_gain": -0.008918242769838096,
+              "brier_gain": -0.007996009439201642,
+              "positive_fraction": 0.23404255319148937,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.0213948167350433,
+              "relative_log_gain": 0.01750465895673683,
+              "brier_gain": 0.01185860576479941,
+              "positive_fraction": 0.48936170212765956,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.010709389323449446,
+              "relative_log_gain": -0.008762131971658683,
+              "brier_gain": -0.008029815090777966,
+              "positive_fraction": 0.23404255319148937,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    },
+    "Ecuador_site_year_half": {
+      "eligible_records": 620,
+      "cells": 41,
+      "all_support": {
+        "rows": 89,
+        "genera": 27,
+        "genus_pairs": 87,
+        "species_pairs": 87,
+        "units": 7,
+        "species": 30
+      },
+      "sites": 5,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 64,
+            "genera": 23,
+            "genus_pairs": 62,
+            "species_pairs": 62,
+            "units": 7,
+            "species": 25
+          },
+          "trait_coverage": 0.7126436781609189,
+          "stops": {},
+          "scored_support": {
+            "rows": 64,
+            "genera": 23,
+            "genus_pairs": 62,
+            "species_pairs": 62,
+            "units": 7,
+            "species": 25
+          },
+          "retained_original_weight": 0.7126436781609189,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2267296563749892,
+              "brier": 0.7597358287827783,
+              "q_log": 0.6874283985914957,
+              "direction_log": 0.6931471805599453
+            },
+            "Bq": {
+              "log": 1.2878399793829565,
+              "brier": 0.8053077716053432,
+              "q_log": 0.748538721599463,
+              "direction_log": 0.6931471805599453
+            },
+            "Bd": {
+              "log": 1.199416356172628,
+              "brier": 0.7394752466863502,
+              "q_log": 0.6874283985914957,
+              "direction_log": 0.6580422429136576
+            },
+            "Bqd": {
+              "log": 1.2605266791805951,
+              "brier": 0.7833590683206191,
+              "q_log": 0.748538721599463,
+              "direction_log": 0.6580422429136576
+            },
+            "Bqd_mid": {
+              "log": 1.0724975189334773,
+              "brier": 0.6558031777483767,
+              "q_log": 0.5605095613523452,
+              "direction_log": 0.6580422429136576
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.033797022805605884,
+              "relative_log_gain": -0.027550506038532374,
+              "brier_gain": -0.023623239537840665,
+              "positive_fraction": 0.4838709677419355,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.15423213744151196,
+              "relative_log_gain": 0.12572626465823858,
+              "brier_gain": 0.10393265103440168,
+              "positive_fraction": 0.6612903225806451,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.18802916024711785,
+              "relative_log_gain": 0.1491671404918983,
+              "brier_gain": 0.12755589057224234,
+              "positive_fraction": 0.8064516129032258,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.1269188372391506,
+              "relative_log_gain": 0.10581716397811368,
+              "brier_gain": 0.08367206893797358,
+              "positive_fraction": 0.8225806451612904,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.061110323007967246,
+              "relative_log_gain": -0.05095004974166938,
+              "brier_gain": -0.04388382163426876,
+              "positive_fraction": 0.25806451612903225,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.027313300202361362,
+              "relative_log_gain": 0.022265134017443348,
+              "brier_gain": 0.0202605820964281,
+              "positive_fraction": 0.4838709677419355,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.06111032300796722,
+              "relative_log_gain": -0.0498156400559757,
+              "brier_gain": -0.04557194282256474,
+              "positive_fraction": 0.25806451612903225,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 64,
+            "genera": 23,
+            "genus_pairs": 62,
+            "species_pairs": 62,
+            "units": 7,
+            "species": 25
+          },
+          "trait_coverage": 0.7126436781609189,
+          "stops": {},
+          "scored_support": {
+            "rows": 64,
+            "genera": 23,
+            "genus_pairs": 62,
+            "species_pairs": 62,
+            "units": 7,
+            "species": 25
+          },
+          "retained_original_weight": 0.7126436781609189,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2267296563749892,
+              "brier": 0.7597358287827783,
+              "q_log": 0.6874283985914957,
+              "direction_log": 0.6931471805599453
+            },
+            "Bq": {
+              "log": 1.2375675394934122,
+              "brier": 0.7678622304948848,
+              "q_log": 0.6982662817099189,
+              "direction_log": 0.6931471805599453
+            },
+            "Bd": {
+              "log": 1.204354459595002,
+              "brier": 0.7473884889741713,
+              "q_log": 0.6874283985914957,
+              "direction_log": 0.6643890340904476
+            },
+            "Bqd": {
+              "log": 1.2151923427134252,
+              "brier": 0.7554055912309601,
+              "q_log": 0.6982662817099189,
+              "direction_log": 0.6643890340904476
+            },
+            "Bqd_mid": {
+              "log": 1.13833442819401,
+              "brier": 0.6985733964113529,
+              "q_log": 0.6214083671905036,
+              "direction_log": 0.6643890340904476
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.011537313661563985,
+              "relative_log_gain": 0.009404935799511833,
+              "brier_gain": 0.004330237551818269,
+              "positive_fraction": 0.532258064516129,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.08839522818097925,
+              "relative_log_gain": 0.07205762714026898,
+              "brier_gain": 0.061162432371425546,
+              "positive_fraction": 0.7419354838709677,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.07685791451941526,
+              "relative_log_gain": 0.063247530302732,
+              "brier_gain": 0.056832194819607273,
+              "positive_fraction": 0.8064516129032258,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.06602003140099214,
+              "relative_log_gain": 0.05481777468004995,
+              "brier_gain": 0.04881509256281852,
+              "positive_fraction": 0.8225806451612904,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.010837883118423137,
+              "relative_log_gain": -0.00899891475643116,
+              "brier_gain": -0.008017102256788752,
+              "positive_fraction": 0.25806451612903225,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.02237519677998712,
+              "relative_log_gain": 0.01823971293406754,
+              "brier_gain": 0.012347339808607022,
+              "positive_fraction": 0.5,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.010837883118423116,
+              "relative_log_gain": -0.008834777134555693,
+              "brier_gain": -0.008126401712106488,
+              "positive_fraction": 0.25806451612903225,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    },
+    "Ecuador_site_extremes": {
+      "eligible_records": 518,
+      "cells": 33,
+      "all_support": {
+        "rows": 111,
+        "genera": 22,
+        "genus_pairs": 98,
+        "species_pairs": 110,
+        "units": 4,
+        "species": 26
+      },
+      "sites": 4,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 92,
+            "genera": 20,
+            "genus_pairs": 80,
+            "species_pairs": 91,
+            "units": 4,
+            "species": 24
+          },
+          "trait_coverage": 0.8163265306122456,
+          "stops": {},
+          "scored_support": {
+            "rows": 92,
+            "genera": 20,
+            "genus_pairs": 80,
+            "species_pairs": 91,
+            "units": 4,
+            "species": 24
+          },
+          "retained_original_weight": 0.8163265306122456,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.1635460206459762,
+              "brier": 0.7141991424582517,
+              "q_log": 0.6888546426731676,
+              "direction_log": 0.6931471805599457
+            },
+            "Bq": {
+              "log": 1.2110458879898296,
+              "brier": 0.7496610140720992,
+              "q_log": 0.7363545100170207,
+              "direction_log": 0.6931471805599457
+            },
+            "Bd": {
+              "log": 1.1317706978055828,
+              "brier": 0.6961375418811462,
+              "q_log": 0.6888546426731676,
+              "direction_log": 0.646748664681567
+            },
+            "Bqd": {
+              "log": 1.1792705651494357,
+              "brier": 0.7317508507762145,
+              "q_log": 0.7363545100170207,
+              "direction_log": 0.646748664681567
+            },
+            "Bqd_mid": {
+              "log": 1.0721595569269997,
+              "brier": 0.6611577111370229,
+              "q_log": 0.6292435017945839,
+              "direction_log": 0.646748664681567
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.015724544503459517,
+              "relative_log_gain": -0.013514329665043744,
+              "brier_gain": -0.017551708317962603,
+              "positive_fraction": 0.5,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.09138646371897698,
+              "relative_log_gain": 0.07854134009090688,
+              "brier_gain": 0.053041431321228814,
+              "positive_fraction": 0.5625,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.10711100822243647,
+              "relative_log_gain": 0.09082818768470108,
+              "brier_gain": 0.07059313963919141,
+              "positive_fraction": 0.75,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.059611140878583366,
+              "relative_log_gain": 0.052670687617345835,
+              "brier_gain": 0.03497983074412322,
+              "positive_fraction": 0.7,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.0474998673438531,
+              "relative_log_gain": -0.041969515058087055,
+              "brier_gain": -0.03561330889506818,
+              "positive_fraction": 0.225,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.031775322840393604,
+              "relative_log_gain": 0.027309038298934333,
+              "brier_gain": 0.018061600577105586,
+              "positive_fraction": 0.45,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.04749986734385308,
+              "relative_log_gain": -0.04082336796397804,
+              "brier_gain": -0.03546187161384742,
+              "positive_fraction": 0.225,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 92,
+            "genera": 20,
+            "genus_pairs": 80,
+            "species_pairs": 91,
+            "units": 4,
+            "species": 24
+          },
+          "trait_coverage": 0.8163265306122456,
+          "stops": {},
+          "scored_support": {
+            "rows": 92,
+            "genera": 20,
+            "genus_pairs": 80,
+            "species_pairs": 91,
+            "units": 4,
+            "species": 24
+          },
+          "retained_original_weight": 0.8163265306122456,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.1635460206459762,
+              "brier": 0.7141991424582517,
+              "q_log": 0.6888546426731676,
+              "direction_log": 0.6931471805599457
+            },
+            "Bq": {
+              "log": 1.1718779036534523,
+              "brier": 0.7204464808691896,
+              "q_log": 0.6971865256806435,
+              "direction_log": 0.6931471805599457
+            },
+            "Bd": {
+              "log": 1.1394454378831915,
+              "brier": 0.7018706091536002,
+              "q_log": 0.6888546426731676,
+              "direction_log": 0.6579553659050923
+            },
+            "Bqd": {
+              "log": 1.1477773208906674,
+              "brier": 0.7081094231319376,
+              "q_log": 0.6971865256806435,
+              "direction_log": 0.6579553659050923
+            },
+            "Bqd_mid": {
+              "log": 1.1000808717308646,
+              "brier": 0.6727880770973318,
+              "q_log": 0.6494900765208405,
+              "direction_log": 0.6579553659050923
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.015768699755308948,
+              "relative_log_gain": 0.01355227853089515,
+              "brier_gain": 0.006089719326314037,
+              "positive_fraction": 0.5625,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.06346514891511179,
+              "relative_log_gain": 0.0545445971100286,
+              "brier_gain": 0.04141106536092018,
+              "positive_fraction": 0.625,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.04769644915980285,
+              "relative_log_gain": 0.04155549015621839,
+              "brier_gain": 0.03532134603460615,
+              "positive_fraction": 0.7375,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.03936456615232689,
+              "relative_log_gain": 0.0345471269124185,
+              "brier_gain": 0.02908253205626864,
+              "positive_fraction": 0.725,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.00833188300747598,
+              "relative_log_gain": -0.007312226395811074,
+              "brier_gain": -0.006238813978337502,
+              "positive_fraction": 0.225,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.024100582762784928,
+              "relative_log_gain": 0.020713046441777003,
+              "brier_gain": 0.01232853330465154,
+              "positive_fraction": 0.45,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.008331883007475952,
+              "relative_log_gain": -0.0071607679108818285,
+              "brier_gain": -0.006247338410937964,
+              "positive_fraction": 0.225,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    },
+    "Ecuador_site_half": {
+      "eligible_records": 620,
+      "cells": 40,
+      "all_support": {
+        "rows": 147,
+        "genera": 28,
+        "genus_pairs": 132,
+        "species_pairs": 146,
+        "units": 5,
+        "species": 33
+      },
+      "sites": 5,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 109,
+            "genera": 24,
+            "genus_pairs": 96,
+            "species_pairs": 108,
+            "units": 5,
+            "species": 28
+          },
+          "trait_coverage": 0.723484848484848,
+          "stops": {},
+          "scored_support": {
+            "rows": 109,
+            "genera": 24,
+            "genus_pairs": 96,
+            "species_pairs": 108,
+            "units": 5,
+            "species": 28
+          },
+          "retained_original_weight": 0.723484848484848,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2003225444833452,
+              "brier": 0.7407290833615751,
+              "q_log": 0.6889105563050658,
+              "direction_log": 0.6931471805599454
+            },
+            "Bq": {
+              "log": 1.252782271729978,
+              "brier": 0.7798579862215869,
+              "q_log": 0.7413702835516987,
+              "direction_log": 0.6931471805599454
+            },
+            "Bd": {
+              "log": 1.1639597882866983,
+              "brier": 0.7170512819279315,
+              "q_log": 0.6889105563050658,
+              "direction_log": 0.6438625675322428
+            },
+            "Bqd": {
+              "log": 1.216419515533331,
+              "brier": 0.7557307693998234,
+              "q_log": 0.7413702835516987,
+              "direction_log": 0.6438625675322428
+            },
+            "Bqd_mid": {
+              "log": 1.0782231416784844,
+              "brier": 0.6630803306674297,
+              "q_log": 0.6031739096968518,
+              "direction_log": 0.6438625675322428
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.01609697104998613,
+              "relative_log_gain": -0.013410537962456375,
+              "brier_gain": -0.015001686038248219,
+              "positive_fraction": 0.4895833333333333,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.12209940280486059,
+              "relative_log_gain": 0.10172216073590105,
+              "brier_gain": 0.07764875269414541,
+              "positive_fraction": 0.6354166666666666,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.13819637385484676,
+              "relative_log_gain": 0.11360913902655982,
+              "brier_gain": 0.09265043873239363,
+              "positive_fraction": 0.7291666666666666,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.08573664660821376,
+              "relative_log_gain": 0.07365945754398838,
+              "brier_gain": 0.05397095126050166,
+              "positive_fraction": 0.71875,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.05245972724663296,
+              "relative_log_gain": -0.045070051194682215,
+              "brier_gain": -0.03867948747189199,
+              "positive_fraction": 0.2604166666666667,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.03636275619664683,
+              "relative_log_gain": 0.030294154153622473,
+              "brier_gain": 0.023677801433643772,
+              "positive_fraction": 0.5104166666666666,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.05245972724663295,
+              "relative_log_gain": -0.04370469211607884,
+              "brier_gain": -0.039128902860011874,
+              "positive_fraction": 0.2604166666666667,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 109,
+            "genera": 24,
+            "genus_pairs": 96,
+            "species_pairs": 108,
+            "units": 5,
+            "species": 28
+          },
+          "trait_coverage": 0.723484848484848,
+          "stops": {},
+          "scored_support": {
+            "rows": 109,
+            "genera": 24,
+            "genus_pairs": 96,
+            "species_pairs": 108,
+            "units": 5,
+            "species": 28
+          },
+          "retained_original_weight": 0.723484848484848,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2003225444833452,
+              "brier": 0.7407290833615751,
+              "q_log": 0.6889105563050658,
+              "direction_log": 0.6931471805599454
+            },
+            "Bq": {
+              "log": 1.2095728833312658,
+              "brier": 0.7476653392845349,
+              "q_log": 0.6981608951529866,
+              "direction_log": 0.6931471805599454
+            },
+            "Bd": {
+              "log": 1.1725800252124043,
+              "brier": 0.7260275809343778,
+              "q_log": 0.6889105563050658,
+              "direction_log": 0.655546088957104
+            },
+            "Bqd": {
+              "log": 1.1818303640603245,
+              "brier": 0.7329129010226287,
+              "q_log": 0.6981608951529866,
+              "direction_log": 0.655546088957104
+            },
+            "Bqd_mid": {
+              "log": 1.1229449261231832,
+              "brier": 0.6893835176659386,
+              "q_log": 0.639275457215845,
+              "direction_log": 0.655546088957104
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.01849218042302043,
+              "relative_log_gain": 0.015406009416394008,
+              "brier_gain": 0.007816182338946471,
+              "positive_fraction": 0.5416666666666666,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.07737761836016162,
+              "relative_log_gain": 0.06446402153803357,
+              "brier_gain": 0.05134556569563675,
+              "positive_fraction": 0.71875,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.05888543793714117,
+              "relative_log_gain": 0.049825626187867574,
+              "brier_gain": 0.043529383356690286,
+              "positive_fraction": 0.7291666666666666,
+              "positive_gate": true
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.049635099089220626,
+              "relative_log_gain": 0.04232981802690148,
+              "brier_gain": 0.03664406326843936,
+              "positive_fraction": 0.75,
+              "positive_gate": true
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.00925033884792054,
+              "relative_log_gain": -0.007888876365811287,
+              "brier_gain": -0.006885320088250929,
+              "positive_fraction": 0.2708333333333333,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.027742519270940968,
+              "relative_log_gain": 0.023112553703539894,
+              "brier_gain": 0.014701502427197397,
+              "positive_fraction": 0.5208333333333334,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.00925033884792051,
+              "relative_log_gain": -0.007706544287145864,
+              "brier_gain": -0.006936255922959889,
+              "positive_fraction": 0.2708333333333333,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    },
+    "USA_all_site_year_extremes": {
+      "eligible_records": 566,
+      "cells": 21,
+      "all_support": {
+        "rows": 1,
+        "genera": 2,
+        "genus_pairs": 1,
+        "species_pairs": 1,
+        "units": 1,
+        "species": 2
+      },
+      "sites": 1,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 0,
+            "genera": 0,
+            "genus_pairs": 0,
+            "species_pairs": 0,
+            "units": 0,
+            "species": 0
+          },
+          "trait_coverage": 0.0,
+          "stops": {}
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 0,
+            "genera": 0,
+            "genus_pairs": 0,
+            "species_pairs": 0,
+            "units": 0,
+            "species": 0
+          },
+          "trait_coverage": 0.0,
+          "stops": {}
+        }
+      }
+    },
+    "USA_all_site_year_half": {
+      "eligible_records": 769,
+      "cells": 39,
+      "all_support": {
+        "rows": 12,
+        "genera": 5,
+        "genus_pairs": 4,
+        "species_pairs": 12,
+        "units": 3,
+        "species": 13
+      },
+      "sites": 2,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 3,
+            "genera": 3,
+            "genus_pairs": 3,
+            "species_pairs": 3,
+            "units": 1,
+            "species": 3
+          },
+          "trait_coverage": 0.40625,
+          "stops": {},
+          "scored_support": {
+            "rows": 3,
+            "genera": 3,
+            "genus_pairs": 3,
+            "species_pairs": 3,
+            "units": 1,
+            "species": 3
+          },
+          "retained_original_weight": 0.40625,
+          "broad_support": false,
+          "narrow_support": false
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 3,
+            "genera": 3,
+            "genus_pairs": 3,
+            "species_pairs": 3,
+            "units": 1,
+            "species": 3
+          },
+          "trait_coverage": 0.40625,
+          "stops": {},
+          "scored_support": {
+            "rows": 3,
+            "genera": 3,
+            "genus_pairs": 3,
+            "species_pairs": 3,
+            "units": 1,
+            "species": 3
+          },
+          "retained_original_weight": 0.40625,
+          "broad_support": false,
+          "narrow_support": false
+        }
+      }
+    },
+    "USA_all_site_extremes": {
+      "eligible_records": 566,
+      "cells": 34,
+      "all_support": {
+        "rows": 54,
+        "genera": 9,
+        "genus_pairs": 26,
+        "species_pairs": 54,
+        "units": 3,
+        "species": 21
+      },
+      "sites": 3,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 31,
+            "genera": 8,
+            "genus_pairs": 16,
+            "species_pairs": 31,
+            "units": 2,
+            "species": 13
+          },
+          "trait_coverage": 0.573076923076923,
+          "stops": {},
+          "scored_support": {
+            "rows": 31,
+            "genera": 8,
+            "genus_pairs": 16,
+            "species_pairs": 31,
+            "units": 2,
+            "species": 13
+          },
+          "retained_original_weight": 0.573076923076923,
+          "broad_support": false,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2543613252223895,
+              "brier": 0.7796438078850403,
+              "q_log": 0.6865828166584541,
+              "direction_log": 0.6931471805599452
+            },
+            "Bq": {
+              "log": 1.3366450566326613,
+              "brier": 0.8409472967303945,
+              "q_log": 0.7688665480687258,
+              "direction_log": 0.6931471805599452
+            },
+            "Bd": {
+              "log": 1.1685383102241473,
+              "brier": 0.7332623246223076,
+              "q_log": 0.6865828166584541,
+              "direction_log": 0.5883739635819963
+            },
+            "Bqd": {
+              "log": 1.2508220416344191,
+              "brier": 0.7955700088943258,
+              "q_log": 0.7688665480687258,
+              "direction_log": 0.5883739635819963
+            },
+            "Bqd_mid": {
+              "log": 1.0744017812353779,
+              "brier": 0.6542161246855663,
+              "q_log": 0.5924462876696848,
+              "direction_log": 0.5883739635819963
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.0035392835879702045,
+              "relative_log_gain": 0.002821582200282454,
+              "brier_gain": -0.015926201009285455,
+              "positive_fraction": 0.4375,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.17995954398701144,
+              "relative_log_gain": 0.1434670699490084,
+              "brier_gain": 0.125427683199474,
+              "positive_fraction": 0.8125,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.1764202603990412,
+              "relative_log_gain": 0.1410434534464368,
+              "brier_gain": 0.1413538842087595,
+              "positive_fraction": 0.8125,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.09413652898876942,
+              "relative_log_gain": 0.08055921501684637,
+              "brier_gain": 0.07904619993674147,
+              "positive_fraction": 0.8125,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.0822837314102718,
+              "relative_log_gain": -0.07041594673476152,
+              "brier_gain": -0.062307684272018,
+              "positive_fraction": 0.125,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.08582301499824202,
+              "relative_log_gain": 0.06841969157732618,
+              "brier_gain": 0.04638148326273254,
+              "positive_fraction": 0.625,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.08228373141027179,
+              "relative_log_gain": -0.06559810937704369,
+              "brier_gain": -0.06130348884535408,
+              "positive_fraction": 0.125,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 31,
+            "genera": 8,
+            "genus_pairs": 16,
+            "species_pairs": 31,
+            "units": 2,
+            "species": 13
+          },
+          "trait_coverage": 0.573076923076923,
+          "stops": {},
+          "scored_support": {
+            "rows": 31,
+            "genera": 8,
+            "genus_pairs": 16,
+            "species_pairs": 31,
+            "units": 2,
+            "species": 13
+          },
+          "retained_original_weight": 0.573076923076923,
+          "broad_support": false,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2543613252223895,
+              "brier": 0.7796438078850403,
+              "q_log": 0.6865828166584541,
+              "direction_log": 0.6931471805599452
+            },
+            "Bq": {
+              "log": 1.2695512525139332,
+              "brier": 0.7910331884543194,
+              "q_log": 0.7017727439499981,
+              "direction_log": 0.6931471805599452
+            },
+            "Bd": {
+              "log": 1.2188500074122273,
+              "brier": 0.7611511000196078,
+              "q_log": 0.6865828166584541,
+              "direction_log": 0.649794765054929
+            },
+            "Bqd": {
+              "log": 1.234039934703771,
+              "brier": 0.7726273724268823,
+              "q_log": 0.7017727439499981,
+              "direction_log": 0.649794765054929
+            },
+            "Bqd_mid": {
+              "log": 1.185158054450157,
+              "brier": 0.7348998294453558,
+              "q_log": 0.652890863696384,
+              "direction_log": 0.649794765054929
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.020321390518618553,
+              "relative_log_gain": 0.016200587589876237,
+              "brier_gain": 0.007016435458157895,
+              "positive_fraction": 0.5625,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.0692032707722326,
+              "relative_log_gain": 0.05517012473257125,
+              "brier_gain": 0.04474397843968438,
+              "positive_fraction": 0.8125,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.048881880253614035,
+              "relative_log_gain": 0.03961126287647088,
+              "brier_gain": 0.03772754298152648,
+              "positive_fraction": 0.75,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.03369195296207019,
+              "relative_log_gain": 0.027642411090108183,
+              "brier_gain": 0.026251270574252018,
+              "positive_fraction": 0.8125,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.015189927291543847,
+              "relative_log_gain": -0.012462507444861066,
+              "brier_gain": -0.011476272407274467,
+              "positive_fraction": 0.125,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.035511317810162396,
+              "relative_log_gain": 0.02831027798458828,
+              "brier_gain": 0.018492707865432362,
+              "positive_fraction": 0.6875,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.015189927291543757,
+              "relative_log_gain": -0.012109690394711978,
+              "brier_gain": -0.011389380569279291,
+              "positive_fraction": 0.125,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    },
+    "USA_all_site_half": {
+      "eligible_records": 769,
+      "cells": 44,
+      "all_support": {
+        "rows": 86,
+        "genera": 11,
+        "genus_pairs": 29,
+        "species_pairs": 79,
+        "units": 4,
+        "species": 23
+      },
+      "sites": 4,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 43,
+            "genera": 10,
+            "genus_pairs": 22,
+            "species_pairs": 42,
+            "units": 4,
+            "species": 17
+          },
+          "trait_coverage": 0.5989326765188834,
+          "stops": {},
+          "scored_support": {
+            "rows": 43,
+            "genera": 10,
+            "genus_pairs": 22,
+            "species_pairs": 42,
+            "units": 4,
+            "species": 17
+          },
+          "retained_original_weight": 0.5989326765188834,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2528507534527116,
+              "brier": 0.7785454925216975,
+              "q_log": 0.686274550625189,
+              "direction_log": 0.6931471805599453
+            },
+            "Bq": {
+              "log": 1.3293069652626182,
+              "brier": 0.8355505017495826,
+              "q_log": 0.7627307624350959,
+              "direction_log": 0.6931471805599453
+            },
+            "Bd": {
+              "log": 1.1636083644171495,
+              "brier": 0.7292512856756952,
+              "q_log": 0.686274550625189,
+              "direction_log": 0.583968379830709
+            },
+            "Bqd": {
+              "log": 1.2400645762270561,
+              "brier": 0.7874937722160839,
+              "q_log": 0.7627307624350959,
+              "direction_log": 0.583968379830709
+            },
+            "Bqd_mid": {
+              "log": 1.0838188437089373,
+              "brier": 0.6644463998413476,
+              "q_log": 0.6064850299169768,
+              "direction_log": 0.583968379830709
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.012786177225654827,
+              "relative_log_gain": 0.010205666708837907,
+              "brier_gain": -0.008948279694386253,
+              "positive_fraction": 0.4090909090909091,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.169031909743774,
+              "relative_log_gain": 0.13491783381056494,
+              "brier_gain": 0.11409909268035003,
+              "positive_fraction": 0.7727272727272727,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.15624573251811918,
+              "relative_log_gain": 0.1259980613215344,
+              "brier_gain": 0.12304737237473629,
+              "positive_fraction": 0.8636363636363636,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.07978952070821231,
+              "relative_log_gain": 0.068570769296746,
+              "brier_gain": 0.06480488583434768,
+              "positive_fraction": 0.8636363636363636,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.07645621180990685,
+              "relative_log_gain": -0.06570613803399712,
+              "brier_gain": -0.05824248654038856,
+              "positive_fraction": 0.13636363636363635,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.08924238903556168,
+              "relative_log_gain": 0.07123146056273662,
+              "brier_gain": 0.049294206846002324,
+              "positive_fraction": 0.6363636363636364,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.07645621180990685,
+              "relative_log_gain": -0.061025793853898704,
+              "brier_gain": -0.057005009227884894,
+              "positive_fraction": 0.13636363636363635,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 43,
+            "genera": 10,
+            "genus_pairs": 22,
+            "species_pairs": 42,
+            "units": 4,
+            "species": 17
+          },
+          "trait_coverage": 0.5989326765188834,
+          "stops": {},
+          "scored_support": {
+            "rows": 43,
+            "genera": 10,
+            "genus_pairs": 22,
+            "species_pairs": 42,
+            "units": 4,
+            "species": 17
+          },
+          "retained_original_weight": 0.5989326765188834,
+          "broad_support": true,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2528507534527116,
+              "brier": 0.7785454925216975,
+              "q_log": 0.686274550625189,
+              "direction_log": 0.6931471805599453
+            },
+            "Bq": {
+              "log": 1.2667553412260708,
+              "brier": 0.7889711600232249,
+              "q_log": 0.7001791383985488,
+              "direction_log": 0.6931471805599453
+            },
+            "Bd": {
+              "log": 1.2160655839240961,
+              "brier": 0.7592179104987417,
+              "q_log": 0.686274550625189,
+              "direction_log": 0.6481443434871337
+            },
+            "Bqd": {
+              "log": 1.2299701716974558,
+              "brier": 0.7697430897118605,
+              "q_log": 0.7001791383985488,
+              "direction_log": 0.6481443434871337
+            },
+            "Bqd_mid": {
+              "log": 1.1889235547840147,
+              "brier": 0.7384647750317267,
+              "q_log": 0.6591325214851077,
+              "direction_log": 0.6481443434871337
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": 0.022880581755255466,
+              "relative_log_gain": 0.01826281517746566,
+              "brier_gain": 0.008802402809837066,
+              "positive_fraction": 0.45454545454545453,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.0639271986686966,
+              "relative_log_gain": 0.0510253902889236,
+              "brier_gain": 0.04008071748997106,
+              "positive_fraction": 0.8181818181818182,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.041046616913441136,
+              "relative_log_gain": 0.0333720425567667,
+              "brier_gain": 0.031278314680134,
+              "positive_fraction": 0.8181818181818182,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.02714202914008138,
+              "relative_log_gain": 0.022319543862508912,
+              "brier_gain": 0.020753135467015068,
+              "positive_fraction": 0.8636363636363636,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.013904587773359766,
+              "relative_log_gain": -0.011434077205352156,
+              "brier_gain": -0.01052517921311893,
+              "positive_fraction": 0.13636363636363635,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.03678516952861523,
+              "relative_log_gain": 0.029361174447347028,
+              "brier_gain": 0.019327582022955998,
+              "positive_fraction": 0.6363636363636364,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.01390458777335972,
+              "relative_log_gain": -0.011098359269881338,
+              "brier_gain": -0.01042566750152732,
+              "positive_fraction": 0.13636363636363635,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    },
+    "USA_focal_site_year_extremes": {
+      "eligible_records": 291,
+      "cells": 14,
+      "all_support": {
+        "rows": 0,
+        "genera": 0,
+        "genus_pairs": 0,
+        "species_pairs": 0,
+        "units": 0,
+        "species": 0
+      },
+      "sites": 0,
+      "fits": {}
+    },
+    "USA_focal_site_year_half": {
+      "eligible_records": 385,
+      "cells": 22,
+      "all_support": {
+        "rows": 1,
+        "genera": 2,
+        "genus_pairs": 1,
+        "species_pairs": 1,
+        "units": 1,
+        "species": 2
+      },
+      "sites": 1,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 1,
+            "genera": 2,
+            "genus_pairs": 1,
+            "species_pairs": 1,
+            "units": 1,
+            "species": 2
+          },
+          "trait_coverage": 1.0,
+          "stops": {},
+          "scored_support": {
+            "rows": 1,
+            "genera": 2,
+            "genus_pairs": 1,
+            "species_pairs": 1,
+            "units": 1,
+            "species": 2
+          },
+          "retained_original_weight": 1.0,
+          "broad_support": false,
+          "narrow_support": false
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 1,
+            "genera": 2,
+            "genus_pairs": 1,
+            "species_pairs": 1,
+            "units": 1,
+            "species": 2
+          },
+          "trait_coverage": 1.0,
+          "stops": {},
+          "scored_support": {
+            "rows": 1,
+            "genera": 2,
+            "genus_pairs": 1,
+            "species_pairs": 1,
+            "units": 1,
+            "species": 2
+          },
+          "retained_original_weight": 1.0,
+          "broad_support": false,
+          "narrow_support": false
+        }
+      }
+    },
+    "USA_focal_site_extremes": {
+      "eligible_records": 291,
+      "cells": 21,
+      "all_support": {
+        "rows": 21,
+        "genera": 4,
+        "genus_pairs": 6,
+        "species_pairs": 21,
+        "units": 1,
+        "species": 9
+      },
+      "sites": 1,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 21,
+            "genera": 4,
+            "genus_pairs": 6,
+            "species_pairs": 21,
+            "units": 1,
+            "species": 9
+          },
+          "trait_coverage": 1.0,
+          "stops": {},
+          "scored_support": {
+            "rows": 21,
+            "genera": 4,
+            "genus_pairs": 6,
+            "species_pairs": 21,
+            "units": 1,
+            "species": 9
+          },
+          "retained_original_weight": 1.0,
+          "broad_support": false,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.3115469793660475,
+              "brier": 0.8209526337878162,
+              "q_log": 0.6886601886773875,
+              "direction_log": 0.6931471805599454
+            },
+            "Bq": {
+              "log": 1.4450880437366582,
+              "brier": 0.9203653195041628,
+              "q_log": 0.8222012530479986,
+              "direction_log": 0.6931471805599454
+            },
+            "Bd": {
+              "log": 1.2946350023874542,
+              "brier": 0.8115509009201478,
+              "q_log": 0.6886601886773875,
+              "direction_log": 0.6743275662485769
+            },
+            "Bqd": {
+              "log": 1.428176066758065,
+              "brier": 0.9122474379859041,
+              "q_log": 0.8222012530479986,
+              "direction_log": 0.6743275662485769
+            },
+            "Bqd_mid": {
+              "log": 1.1590099699443261,
+              "brier": 0.709803404659121,
+              "q_log": 0.5530351562342596,
+              "direction_log": 0.6743275662485769
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.11662908739201766,
+              "relative_log_gain": -0.08892482635154386,
+              "brier_gain": -0.09129480419808789,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.15253700942172146,
+              "relative_log_gain": 0.11630312281718809,
+              "brier_gain": 0.1111492291286955,
+              "positive_fraction": 0.8333333333333334,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.2691660968137391,
+              "relative_log_gain": 0.18846842702296607,
+              "brier_gain": 0.2024440333267834,
+              "positive_fraction": 1.0,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.1356250324431283,
+              "relative_log_gain": 0.10475928133645414,
+              "brier_gain": 0.1017474962610269,
+              "positive_fraction": 1.0,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.13354106437061078,
+              "relative_log_gain": -0.10314958588663667,
+              "brier_gain": -0.10069653706575649,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.016911976978593143,
+              "relative_log_gain": 0.012894678760777411,
+              "brier_gain": 0.0094017328676686,
+              "positive_fraction": 0.5,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.1335410643706107,
+              "relative_log_gain": -0.1018195051123212,
+              "brier_gain": -0.09941268571634632,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 21,
+            "genera": 4,
+            "genus_pairs": 6,
+            "species_pairs": 21,
+            "units": 1,
+            "species": 9
+          },
+          "trait_coverage": 1.0,
+          "stops": {},
+          "scored_support": {
+            "rows": 21,
+            "genera": 4,
+            "genus_pairs": 6,
+            "species_pairs": 21,
+            "units": 1,
+            "species": 9
+          },
+          "retained_original_weight": 1.0,
+          "broad_support": false,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.3115469793660475,
+              "brier": 0.8209526337878162,
+              "q_log": 0.6886601886773875,
+              "direction_log": 0.6931471805599454
+            },
+            "Bq": {
+              "log": 1.3361458411029776,
+              "brier": 0.839398544007405,
+              "q_log": 0.7132590504143184,
+              "direction_log": 0.6931471805599454
+            },
+            "Bd": {
+              "log": 1.307845021764245,
+              "brier": 0.818983584868926,
+              "q_log": 0.6886601886773875,
+              "direction_log": 0.6890276495109646
+            },
+            "Bqd": {
+              "log": 1.332443883501175,
+              "brier": 0.837481769032247,
+              "q_log": 0.7132590504143184,
+              "direction_log": 0.6890276495109646
+            },
+            "Bqd_mid": {
+              "log": 1.2570425675332135,
+              "brier": 0.7809176633650857,
+              "q_log": 0.6378577344463562,
+              "direction_log": 0.6890276495109646
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.02089690413512788,
+              "relative_log_gain": -0.015933019909991068,
+              "brier_gain": -0.016529135244430684,
+              "positive_fraction": 0.3333333333333333,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.05450441183283401,
+              "relative_log_gain": 0.04155734616474005,
+              "brier_gain": 0.04003497042273072,
+              "positive_fraction": 0.8333333333333334,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.07540131596796189,
+              "relative_log_gain": 0.056588736607679734,
+              "brier_gain": 0.05656410566716139,
+              "positive_fraction": 1.0,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.05080245423103149,
+              "relative_log_gain": 0.03884439928708101,
+              "brier_gain": 0.03806592150384046,
+              "positive_fraction": 1.0,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.024598861736930402,
+              "relative_log_gain": -0.0188086977643171,
+              "brier_gain": -0.01849818416332094,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": 0.0037019576018025233,
+              "relative_log_gain": 0.0028225886377260465,
+              "brier_gain": 0.0019690489188902514,
+              "positive_fraction": 0.6666666666666666,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.024598861736930315,
+              "relative_log_gain": -0.01875560854771705,
+              "brier_gain": -0.018445910219588586,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    },
+    "USA_focal_site_half": {
+      "eligible_records": 385,
+      "cells": 25,
+      "all_support": {
+        "rows": 29,
+        "genera": 6,
+        "genus_pairs": 8,
+        "species_pairs": 28,
+        "units": 4,
+        "species": 13
+      },
+      "sites": 4,
+      "fits": {
+        "0.1": {
+          "complete_support": {
+            "rows": 29,
+            "genera": 6,
+            "genus_pairs": 8,
+            "species_pairs": 28,
+            "units": 4,
+            "species": 13
+          },
+          "trait_coverage": 1.0000000000000004,
+          "stops": {},
+          "scored_support": {
+            "rows": 29,
+            "genera": 6,
+            "genus_pairs": 8,
+            "species_pairs": 28,
+            "units": 4,
+            "species": 13
+          },
+          "retained_original_weight": 1.0000000000000004,
+          "broad_support": false,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2710370865677514,
+              "brier": 0.7917501465821573,
+              "q_log": 0.6893312953334403,
+              "direction_log": 0.6931471805599451
+            },
+            "Bq": {
+              "log": 1.3858989406126876,
+              "brier": 0.8772521707821422,
+              "q_log": 0.8041931493783764,
+              "direction_log": 0.6931471805599451
+            },
+            "Bd": {
+              "log": 1.2796408556680117,
+              "brier": 0.7948953016860498,
+              "q_log": 0.6893312953334403,
+              "direction_log": 0.7033992330302838
+            },
+            "Bqd": {
+              "log": 1.3945027097129479,
+              "brier": 0.8799113134808847,
+              "q_log": 0.8041931493783764,
+              "direction_log": 0.7033992330302838
+            },
+            "Bqd_mid": {
+              "log": 1.1694266990006836,
+              "brier": 0.7157664770102778,
+              "q_log": 0.5791171386661125,
+              "direction_log": 0.7033992330302838
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.12346562314519617,
+              "relative_log_gain": -0.09713770310085673,
+              "brier_gain": -0.08816116689872762,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.10161038756706779,
+              "relative_log_gain": 0.07994289752901837,
+              "brier_gain": 0.07598366957187941,
+              "positive_fraction": 0.75,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.22507601071226396,
+              "relative_log_gain": 0.161402347334696,
+              "brier_gain": 0.16414483647060707,
+              "positive_fraction": 0.875,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.11021415666732785,
+              "relative_log_gain": 0.08612897609446261,
+              "brier_gain": 0.0791288246757722,
+              "positive_fraction": 0.875,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.11486185404493607,
+              "relative_log_gain": -0.08976100875192412,
+              "brier_gain": -0.08501601179483487,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": -0.008603769100260082,
+              "relative_log_gain": -0.0067690936725483715,
+              "brier_gain": -0.0031451551038927886,
+              "positive_fraction": 0.5,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.11486185404493605,
+              "relative_log_gain": -0.09036860942830834,
+              "brier_gain": -0.08550202419998515,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            }
+          }
+        },
+        "1.0": {
+          "complete_support": {
+            "rows": 29,
+            "genera": 6,
+            "genus_pairs": 8,
+            "species_pairs": 28,
+            "units": 4,
+            "species": 13
+          },
+          "trait_coverage": 1.0000000000000004,
+          "stops": {},
+          "scored_support": {
+            "rows": 29,
+            "genera": 6,
+            "genus_pairs": 8,
+            "species_pairs": 28,
+            "units": 4,
+            "species": 13
+          },
+          "retained_original_weight": 1.0000000000000004,
+          "broad_support": false,
+          "narrow_support": true,
+          "scores": {
+            "B0": {
+              "log": 1.2710370865677514,
+              "brier": 0.7917501465821573,
+              "q_log": 0.6893312953334403,
+              "direction_log": 0.6931471805599451
+            },
+            "Bq": {
+              "log": 1.2919049344799112,
+              "brier": 0.8073982945951121,
+              "q_log": 0.7101991432456002,
+              "direction_log": 0.6931471805599451
+            },
+            "Bd": {
+              "log": 1.2756422094604076,
+              "brier": 0.7939344289356123,
+              "q_log": 0.6893312953334403,
+              "direction_log": 0.698634538597766
+            },
+            "Bqd": {
+              "log": 1.2965100573725674,
+              "brier": 0.8095244144458955,
+              "q_log": 0.7101991432456002,
+              "direction_log": 0.698634538597766
+            },
+            "Bqd_mid": {
+              "log": 1.231935143707364,
+              "brier": 0.7616380940894545,
+              "q_log": 0.645624229580397,
+              "direction_log": 0.698634538597766
+            }
+          },
+          "comparisons": {
+            "Bqd_vs_B0": {
+              "log_gain": -0.0254729708048158,
+              "relative_log_gain": -0.020041091699064272,
+              "brier_gain": -0.01777426786373861,
+              "positive_fraction": 0.125,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_B0": {
+              "log_gain": 0.039101942860387574,
+              "relative_log_gain": 0.030763809548607756,
+              "brier_gain": 0.030112052492702657,
+              "positive_fraction": 0.875,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bqd": {
+              "log_gain": 0.06457491366520336,
+              "relative_log_gain": 0.049806720200896215,
+              "brier_gain": 0.04788632035644126,
+              "positive_fraction": 1.0,
+              "positive_gate": false
+            },
+            "Bqd_mid_vs_Bd": {
+              "log_gain": 0.04370706575304347,
+              "relative_log_gain": 0.03426279361791534,
+              "brier_gain": 0.03229633484615772,
+              "positive_fraction": 1.0,
+              "positive_gate": false
+            },
+            "Bqd_vs_Bd": {
+              "log_gain": -0.020867847912159912,
+              "relative_log_gain": -0.01635869976502811,
+              "brier_gain": -0.015589985510283549,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            },
+            "Bd_vs_B0": {
+              "log_gain": -0.004605122892655889,
+              "relative_log_gain": -0.0036231223630864666,
+              "brier_gain": -0.002184282353455059,
+              "positive_fraction": 0.5,
+              "positive_gate": false
+            },
+            "Bq_vs_B0": {
+              "log_gain": -0.020867847912159898,
+              "relative_log_gain": -0.016417969335977795,
+              "brier_gain": -0.01564814801295524,
+              "positive_fraction": 0.0,
+              "positive_gate": false
+            }
+          }
+        }
+      }
+    }
+  }
+}
