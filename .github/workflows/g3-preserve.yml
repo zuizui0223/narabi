@@ -1,0 +1,56 @@
+name: Preserve verified G3 result
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g3-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/cross-taxon-genus-20261209
+      - name: Verify and retain original result ZIP and JSON
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16281282227/zip > results/archives/G3_RESULT.zip
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path("results/archives/G3_RESULT.zip")
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="ce5158494e6ac2cd49ca39c94ae4185ae98ddd8f903737f71318d36b9be8b86d"
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              def read(name):
+                  m=[n for n in z.namelist() if n.rsplit("/",1)[-1]==name]
+                  assert len(m)==1
+                  return z.read(m[0])
+              r=read("G3_RESULT.json"); s=read("G3_SUMMARY.json")
+          assert hashlib.sha256(r).hexdigest()=="d9a3a04de6c29c900c80591b689851727960f6d65a14d0c02897deb7c51f9751"
+          d=json.loads(r); q=json.loads(s)
+          assert d["checks"]==1782 and d["max_error"]<9e-15 and len(d["arms"])==9
+          for key,val in [("AR",-.30538183586078826),("PF",-.07768617500753291)]:
+              a=d["arms"]["bat_capture_m5_"+key]["models"]["genus"]["R"]
+              assert a["scored"] and not a["positive_transfer"]
+              assert abs(a["relative_improvement"]-val)<1e-12
+          for k in ("bat_capture_m5_mass","M2_m5_forewing"):
+              assert not d["arms"][k]["models"]["genus"]["R"]["scored"]
+          assert d["checks"]==q["checks"]
+          pathlib.Path("prospective/taxonomic_rank/G3_RESULT.json").write_bytes(r)
+          pathlib.Path("prospective/taxonomic_rank/G3_SUMMARY.json").write_bytes(s)
+          print("PASS: G3 original ZIP, CRC, exact result SHA256 and key outcome/support readbacks")
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/G3_RESULT.zip prospective/taxonomic_rank/G3_RESULT.json prospective/taxonomic_rank/G3_SUMMARY.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve original G3 trait-distance results and prediction ledgers'
+            git push origin HEAD:refs/heads/analysis/cross-taxon-genus-20261209
+          fi
+          git rev-parse HEAD
