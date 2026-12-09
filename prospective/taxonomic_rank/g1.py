@@ -45,7 +45,7 @@ def ledger(path,sha,arm,sitekey,taxonkey):
 def b2():
     base="https://raw.githubusercontent.com/richterbine/Vertical_Stratification_bfly/d85f840c84e8a39b810eb16ab1710e8554e288e8/"
     a=list(csv.reader(io.StringIO(remote(base+"data/Processed/data_bfly.csv","3f0e49673b005c58e9fd7f256b9849751d4f778c","git").decode("utf-8-sig")),delimiter=";"))
-    b=list(csv.reader(io.StringIO(remote(base+"data/Raw/Dados_2016a2018.csv","51a0e10a665718126c6d4c1a871be5b62e89fd18","git").decode("utf-8-sig")),delimiter=";"))
+    b=list(csv.reader(io.StringIO(remote(base+"data/Raw/Dados_2016a2018.csv","51a0e10a665718126c6d4c1a871be5b62e89fd18","git").decode("latin-1")),delimiter=";"))
     sp=a[0][3:];assert len(a)==133 and len(b)==1348 and len(sp)==38
     raw=C.Counter()
     for r in b[1:]:

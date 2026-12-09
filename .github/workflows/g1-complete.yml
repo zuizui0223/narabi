@@ -1,0 +1,26 @@
+name: G1 complete only unscored B2
+on:
+  push:
+    branches: [analysis/cross-taxon-genus-20261209]
+    paths: ['.github/workflows/g1-complete.yml','prospective/taxonomic_rank/g1_complete.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve original successful G1 results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16280015422/zip > intake/g1_original.zip
+      - run: pip install numpy scipy openpyxl requests
+      - run: python prospective/taxonomic_rank/g1_complete.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g1-complete
+          path: results/g1/
