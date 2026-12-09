@@ -10,9 +10,9 @@ with zipfile.ZipFile(p) as z:
     def read(n):
         ns=[x for x in z.namelist() if x.rsplit("/",1)[-1]==n];assert len(ns)==1
         return z.read(ns[0])
-    b=read("G8C_RESULT.json");s=read("G8C_SUMMARY.json")
-assert hashlib.sha256(b).hexdigest()=="83a62cbf89e4d34e0dd4d2f9cb6f6b2e231e9f2eb8e2f0b4a9f045ded20696a7"
-d=json.loads(b);sm=json.loads(s)
+    result_bytes=read("G8C_RESULT.json");summary_bytes=read("G8C_SUMMARY.json")
+assert hashlib.sha256(result_bytes).hexdigest()=="83a62cbf89e4d34e0dd4d2f9cb6f6b2e231e9f2eb8e2f0b4a9f045ded20696a7"
+d=json.loads(result_bytes);sm=json.loads(summary_bytes)
 assert len(d["source_rows"])==201 and len({r["species"] for r in d["source_rows"]})==103
 assert C.Counter(r["status"] for r in d["source_rows"])=={"ok":188,"merged_n":11,"sd_with_n1":2}
 H=["regeneration","mature","ash"];checks=0;err=0.;pair_rows=0;out={}
@@ -66,7 +66,7 @@ for k,z in d["arms"].items():
     ck(sm[k]["rank"]["global"]["obs"],mean[0]);ck(sm[k]["gap"]["1"]["obs"],mean[1])
     out[k]=dict(rank=mean[0],gap_mse=mean[1],pairs=n)
 assert abs(d["arms"]["primary"]["rank"]["global"]["obs"]-.750140056022409)<1e-12
-(BASE/"G8C_RESULT.json").write_bytes(b);(BASE/"G8C_SUMMARY.json").write_bytes(s)
+(BASE/"G8C_RESULT.json").write_bytes(result_bytes);(BASE/"G8C_SUMMARY.json").write_bytes(summary_bytes)
 r=dict(status="verified",checks=checks,max_error=err,scored_comparisons=pair_rows,arms=out,scope="Independent source-row reaggregation, metric rank/gap and deletion readback; no model fits or null simulation replay.")
 (BASE/"G8C_READBACK.json").write_text(json.dumps(r,indent=2)+"\n")
 print("G8C_READBACK "+json.dumps(r),flush=True)

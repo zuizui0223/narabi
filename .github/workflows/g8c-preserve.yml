@@ -2,7 +2,7 @@ name: Preserve and verify G8C metric-height result
 on:
   push:
     branches: [analysis/avian-external-transfer-20261209]
-    paths: ['.github/workflows/g8c-preserve.yml']
+    paths: ['.github/workflows/g8c-preserve.yml','prospective/avian_external_transfer/g8c_readback.py']
 permissions:
   contents: write
   actions: read
