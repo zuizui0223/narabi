@@ -1,0 +1,613 @@
+{
+  "audit": {
+    "source_rows": 288,
+    "plants": 25,
+    "taxa": 12,
+    "visits": 1569,
+    "matrix_checks": 36,
+    "missing_resource_rows": 45,
+    "positive_visits_missing_resource_rows": 8
+  },
+  "arms": {
+    "primary": {
+      "bands": [
+        "Low",
+        "Middle",
+        "High"
+      ],
+      "cut": 5,
+      "cap": 30,
+      "eligible_plants": [
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML48",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML82"
+      ],
+      "cells": 38,
+      "support": {
+        "context_pairs": 35,
+        "comparisons": 60,
+        "unique_species_pairs": 12,
+        "participating_taxa": 6,
+        "contributing_plants": 11
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5001657474352015,
+        "p": 0.9354,
+        "central95": [
+          0.37619047619047635,
+          0.6761904761904761
+        ]
+      },
+      "subfamily": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5395136170091162,
+        "p": 0.9952,
+        "central95": [
+          0.4238095238095241,
+          0.6857142857142856
+        ]
+      },
+      "gap": {
+        "obs": 1.188953961679149,
+        "mean": 1.0447882354869853,
+        "p": 0.2878,
+        "central95": [
+          0.34079428530772277,
+          2.7054870927480223
+        ],
+        "ratio": 1.1379855948750865
+      },
+      "holm": {
+        "gap": 0.8634,
+        "rank": 1,
+        "subfamily": 1
+      },
+      "raw_rank": 0.4142857142857143,
+      "ties": 0,
+      "raw_ties": 0.08571428571428572,
+      "movable_cells": 30,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3047619047619048,
+          "n": 19,
+          "rank": 0.3906249999999999
+        },
+        "between": {
+          "weight": 0.6952380952380952,
+          "n": 41,
+          "rank": 0.4041095890410959
+        }
+      },
+      "signed_gap": 2.591620099891626,
+      "mean_abs_probability_gap_change": 0.16358435574142358,
+      "wls_residual_max": 1.3988810110276972e-14,
+      "readback": {
+        "checks": 122,
+        "rank_error": 1.6653345369377348e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletion_range": [
+        0.3452380952380953,
+        0.45333333333333325
+      ],
+      "deletions_all_supported": true
+    },
+    "min10": {
+      "bands": [
+        "Low",
+        "Middle",
+        "High"
+      ],
+      "cut": 10,
+      "cap": 30,
+      "eligible_plants": [
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML48",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML82"
+      ],
+      "cells": 28,
+      "support": {
+        "context_pairs": 15,
+        "comparisons": 24,
+        "unique_species_pairs": 8,
+        "participating_taxa": 5,
+        "contributing_plants": 8
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.4666666666666667,
+        "mean": 0.4992754106376831,
+        "p": 0.607,
+        "central95": [
+          0.28888888888888886,
+          0.7555555555555556
+        ]
+      },
+      "subfamily": {
+        "obs": 0.4666666666666667,
+        "mean": 0.5208641728345669,
+        "p": 0.7344,
+        "central95": [
+          0.37777777777777777,
+          0.7111111111111111
+        ]
+      },
+      "gap": {
+        "obs": 1.6320504791099082,
+        "mean": 0.8056290013549999,
+        "p": 0.0776,
+        "central95": [
+          0.2004628571989494,
+          2.368120548207698
+        ],
+        "ratio": 2.0258089969017217
+      },
+      "holm": {
+        "gap": 0.2328,
+        "rank": 1,
+        "subfamily": 1
+      },
+      "raw_rank": 0.4666666666666667,
+      "ties": 0,
+      "raw_ties": 0,
+      "movable_cells": 17,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.26666666666666666,
+          "n": 7,
+          "rank": 0.2916666666666667
+        },
+        "between": {
+          "weight": 0.7333333333333333,
+          "n": 17,
+          "rank": 0.5303030303030303
+        }
+      },
+      "signed_gap": 2.4575388653486483,
+      "mean_abs_probability_gap_change": 0.13101598484988572,
+      "wls_residual_max": 4.085620730620576e-14,
+      "readback": {
+        "checks": 50,
+        "rank_error": 0,
+        "gap_error": 0
+      },
+      "deletion_range": [
+        0.3333333333333333,
+        0.5833333333333333
+      ],
+      "deletions_all_supported": false
+    },
+    "uncapped": {
+      "bands": [
+        "Low",
+        "Middle",
+        "High"
+      ],
+      "cut": 5,
+      "cap": null,
+      "eligible_plants": [
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML48",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML82"
+      ],
+      "cells": 38,
+      "support": {
+        "context_pairs": 35,
+        "comparisons": 60,
+        "unique_species_pairs": 12,
+        "participating_taxa": 6,
+        "contributing_plants": 11
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5008401680336069,
+        "p": 0.9412,
+        "central95": [
+          0.37619047619047635,
+          0.6714285714285714
+        ]
+      },
+      "subfamily": {
+        "obs": 0.4000000000000001,
+        "mean": 0.5412444393640633,
+        "p": 0.9958,
+        "central95": [
+          0.423809523809524,
+          0.6857142857142857
+        ]
+      },
+      "gap": {
+        "obs": 1.1912561833735247,
+        "mean": 1.045385755318547,
+        "p": 0.2986,
+        "central95": [
+          0.31756801401322365,
+          2.6847339571083157
+        ],
+        "ratio": 1.139537416989701
+      },
+      "holm": {
+        "gap": 0.8957999999999999,
+        "rank": 1,
+        "subfamily": 1
+      },
+      "raw_rank": 0.4142857142857143,
+      "ties": 0,
+      "raw_ties": 0.08571428571428572,
+      "movable_cells": 30,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3047619047619048,
+          "n": 19,
+          "rank": 0.3906249999999999
+        },
+        "between": {
+          "weight": 0.6952380952380952,
+          "n": 41,
+          "rank": 0.4041095890410959
+        }
+      },
+      "signed_gap": 2.594291626538232,
+      "mean_abs_probability_gap_change": 0.16414010349276725,
+      "wls_residual_max": 5.5067062021407764e-14,
+      "readback": {
+        "checks": 122,
+        "rank_error": 1.6653345369377348e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletion_range": [
+        0.3452380952380953,
+        0.45333333333333325
+      ],
+      "deletions_all_supported": true
+    },
+    "low_middle": {
+      "bands": [
+        "Low",
+        "Middle"
+      ],
+      "cut": 5,
+      "cap": 30,
+      "eligible_plants": [
+        "ML08",
+        "ML13",
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML31",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML47",
+        "ML48",
+        "ML49",
+        "ML50",
+        "ML52",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML76",
+        "ML82",
+        "ML84"
+      ],
+      "cells": 53,
+      "support": {
+        "context_pairs": 67,
+        "comparisons": 105,
+        "unique_species_pairs": 11,
+        "participating_taxa": 6,
+        "contributing_plants": 17
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.5298507462686568,
+        "mean": 0.5002184516505289,
+        "p": 0.2728,
+        "central95": [
+          0.4079601990049749,
+          0.6268656716417909
+        ]
+      },
+      "subfamily": {
+        "obs": 0.5298507462686568,
+        "mean": 0.5918497132262271,
+        "p": 0.9536,
+        "central95": [
+          0.5174129353233828,
+          0.6840796019900498
+        ]
+      },
+      "gap": {
+        "obs": 0.7903804298973213,
+        "mean": 0.8652273466548922,
+        "p": 0.4592,
+        "central95": [
+          0.32681721640453104,
+          2.03369226086728
+        ],
+        "ratio": 0.9134945086433743
+      },
+      "holm": {
+        "rank": 0.8184,
+        "gap": 0.9184,
+        "subfamily": 0.9536
+      },
+      "raw_rank": 0.5373134328358209,
+      "ties": 0.0845771144278607,
+      "raw_ties": 0.10945273631840796,
+      "movable_cells": 36,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3034825870646766,
+          "n": 33,
+          "rank": 0.4508196721311476
+        },
+        "between": {
+          "weight": 0.6965174129353233,
+          "n": 72,
+          "rank": 0.5642857142857144
+        }
+      },
+      "signed_gap": 1.568286083157761,
+      "mean_abs_probability_gap_change": 0.11588395813487368,
+      "wls_residual_max": 4.6407322429331543e-14,
+      "readback": {
+        "checks": 212,
+        "rank_error": 3.3306690738754696e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletion_range": [
+        0.49415204678362573,
+        0.5705128205128206
+      ],
+      "deletions_all_supported": true
+    },
+    "low_middle_min10": {
+      "bands": [
+        "Low",
+        "Middle"
+      ],
+      "cut": 10,
+      "cap": 30,
+      "eligible_plants": [
+        "ML08",
+        "ML13",
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML31",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML47",
+        "ML48",
+        "ML49",
+        "ML50",
+        "ML52",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML76",
+        "ML82",
+        "ML84"
+      ],
+      "cells": 43,
+      "support": {
+        "context_pairs": 36,
+        "comparisons": 59,
+        "unique_species_pairs": 8,
+        "participating_taxa": 5,
+        "contributing_plants": 12
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.5,
+        "mean": 0.5005778933564492,
+        "p": 0.46,
+        "central95": [
+          0.37962962962962965,
+          0.6759259259259262
+        ]
+      },
+      "subfamily": {
+        "obs": 0.5,
+        "mean": 0.5346458180524996,
+        "p": 0.7306,
+        "central95": [
+          0.43518518518518523,
+          0.6574074074074077
+        ]
+      },
+      "gap": {
+        "obs": 0.5155818325436987,
+        "mean": 0.42864975892653795,
+        "p": 0.264,
+        "central95": [
+          0.16320222009335045,
+          0.8767162291290638
+        ],
+        "ratio": 1.2028044383714658
+      },
+      "holm": {
+        "gap": 0.792,
+        "rank": 0.92,
+        "subfamily": 0.92
+      },
+      "raw_rank": 0.5185185185185185,
+      "ties": 0.14814814814814814,
+      "raw_ties": 0.18518518518518517,
+      "movable_cells": 25,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.25925925925925924,
+          "n": 17,
+          "rank": 0.5357142857142857
+        },
+        "between": {
+          "weight": 0.7407407407407407,
+          "n": 42,
+          "rank": 0.48749999999999993
+        }
+      },
+      "signed_gap": 1.0820952872326906,
+      "mean_abs_probability_gap_change": 0.10841222630418014,
+      "wls_residual_max": 5.928590951498336e-14,
+      "readback": {
+        "checks": 120,
+        "rank_error": 1.1102230246251565e-16,
+        "gap_error": 1.1102230246251565e-16
+      },
+      "deletion_range": [
+        0.4540229885057471,
+        0.5576923076923076
+      ],
+      "deletions_all_supported": true
+    },
+    "low_middle_uncapped": {
+      "bands": [
+        "Low",
+        "Middle"
+      ],
+      "cut": 5,
+      "cap": null,
+      "eligible_plants": [
+        "ML08",
+        "ML13",
+        "ML17",
+        "ML20",
+        "ML26",
+        "ML27",
+        "ML31",
+        "ML34",
+        "ML40",
+        "ML44",
+        "ML47",
+        "ML48",
+        "ML49",
+        "ML50",
+        "ML52",
+        "ML55",
+        "ML60",
+        "ML61",
+        "ML64",
+        "ML72",
+        "ML76",
+        "ML82",
+        "ML84"
+      ],
+      "cells": 53,
+      "support": {
+        "context_pairs": 67,
+        "comparisons": 105,
+        "unique_species_pairs": 11,
+        "participating_taxa": 6,
+        "contributing_plants": 17
+      },
+      "scored": true,
+      "rank": {
+        "obs": 0.5522388059701493,
+        "mean": 0.5019735290341647,
+        "p": 0.1814,
+        "central95": [
+          0.40796019900497493,
+          0.6368159203980099
+        ]
+      },
+      "subfamily": {
+        "obs": 0.5522388059701493,
+        "mean": 0.6057878242315128,
+        "p": 0.9082,
+        "central95": [
+          0.5273631840796017,
+          0.6990049751243781
+        ]
+      },
+      "gap": {
+        "obs": 0.7878856962643866,
+        "mean": 0.8488632319746866,
+        "p": 0.4438,
+        "central95": [
+          0.30961793787158054,
+          2.0349335548204244
+        ],
+        "ratio": 0.928165653295585
+      },
+      "holm": {
+        "rank": 0.5442,
+        "gap": 0.8876,
+        "subfamily": 0.9082
+      },
+      "raw_rank": 0.5373134328358209,
+      "ties": 0,
+      "raw_ties": 0.10945273631840796,
+      "movable_cells": 36,
+      "subfamily_pair_diagnostics": {
+        "within": {
+          "weight": 0.3034825870646766,
+          "n": 33,
+          "rank": 0.4508196721311476
+        },
+        "between": {
+          "weight": 0.6965174129353233,
+          "n": 72,
+          "rank": 0.5964285714285714
+        }
+      },
+      "signed_gap": 1.5781369643686638,
+      "mean_abs_probability_gap_change": 0.11600451460622024,
+      "wls_residual_max": 4.085620730620576e-14,
+      "readback": {
+        "checks": 212,
+        "rank_error": 3.3306690738754696e-16,
+        "gap_error": 2.220446049250313e-16
+      },
+      "deletion_range": [
+        0.5204678362573099,
+        0.6000000000000001
+      ],
+      "deletions_all_supported": true
+    }
+  }
+}

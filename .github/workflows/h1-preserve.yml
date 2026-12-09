@@ -1,0 +1,46 @@
+name: Preserve verified H1 original result
+on:
+  push:
+    branches: [analysis/avian-ant-height-20261209]
+    paths: ['.github/workflows/h1-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/avian-ant-height-20261209
+      - name: Verify and preserve existing archive, no model fitting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16262209582/zip > results/archives/H1_RESULT.zip
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path("results/archives/H1_RESULT.zip")
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="c219e462d2dcf8e100857d1d622db3fd5b82a05c4bd3ab7461dd0f81308c31ef"
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              member=[n for n in z.namelist() if n.rsplit("/",1)[-1]=="H1_RESULT.json"]
+              assert len(member)==1
+              raw=z.read(member[0])
+          assert hashlib.sha256(raw).hexdigest()=="4cd01f14f702ae6081786c35e37351b262ae5631690f27b86859bb684fc8ad78"
+          data=json.loads(raw)
+          assert data["audit"]["visits"]==1569 and abs(data["arms"]["primary"]["rank"]["obs"]-.4)<1e-12
+          pathlib.Path("prospective/avian_ant_height/H1_RESULT.json").write_bytes(raw)
+          print("PASS: original archive SHA256, ZIP CRC, original JSON SHA256 and primary result")
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/H1_RESULT.zip prospective/avian_ant_height/H1_RESULT.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact H1 result archive and complete count/pair ledgers'
+            git push origin HEAD:refs/heads/analysis/avian-ant-height-20261209
+          fi
+          git rev-parse HEAD
