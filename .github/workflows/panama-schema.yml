@@ -1,0 +1,27 @@
+name: Panama bird and ant exact source schema
+on:
+  push:
+    branches: [analysis/avian-coffee-context-20261209]
+    paths: ['.github/workflows/panama-schema.yml','prospective/avian_coffee/panama_schema.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: panama-source-intake
+          run-id: 48269226808
+          github-token: ${{ github.token }}
+          path: source_scout
+      - run: pip install requests beautifulsoup4 openpyxl
+      - run: python prospective/avian_coffee/panama_schema.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: panama-exact-source
+          path: panama/
