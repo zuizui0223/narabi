@@ -1,0 +1,32 @@
+name: Preserve G6 original result
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['.github/workflows/g6-preserve.yml']
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/avian-external-transfer-20261209
+      - name: Verify and archive original result without refitting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p prospective/avian_external_transfer/results
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16288930823/zip > /tmp/g6.zip
+          echo '86582023406c493210462dc0505c1d4ca29a8037a535ab24a7b70d6322eb13e8  /tmp/g6.zip' | sha256sum -c
+          unzip -t /tmp/g6.zip
+          unzip -o /tmp/g6.zip -d prospective/avian_external_transfer/results
+          cd prospective/avian_external_transfer/results
+          echo '93ad108f3213fae06aa46c5d90d3edf10ab83fc1d0f01df89e053711e037bdc6  G6_RESULT.json' | sha256sum -c
+          cd ../../..
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add prospective/avian_external_transfer/results
+          git commit -m 'Archive verified G6 predictions and support stops'
+          git push origin HEAD:analysis/avian-external-transfer-20261209
