@@ -1,0 +1,26 @@
+name: N6 Panama ant same-method rank-gap
+on:
+  push:
+    branches: [analysis/avian-coffee-context-20261209]
+    paths: ['.github/workflows/n6-analysis.yml','prospective/panama_ants/n6.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: panama-exact-source
+          run-id: 48269404925
+          github-token: ${{ github.token }}
+          path: panama
+      - run: pip install openpyxl numpy
+      - run: python prospective/panama_ants/n6.py panama/AntData-20210623.xlsx results/N6_RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n6-results
+          path: results/N6_RESULT.json
