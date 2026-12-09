@@ -1,0 +1,47 @@
+name: Preserve verified N6 original result
+on:
+  push:
+    branches: [analysis/avian-coffee-context-20261209]
+    paths: ['.github/workflows/n6-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/avian-coffee-context-20261209
+      - name: Preserve exact result archive without model fitting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16266586799/zip > results/archives/N6_RESULT.zip
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path('results/archives/N6_RESULT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='316e57f5abdecb2a8db57cef83f7cca56a6d546b495b172a330facde256b8a68'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              member=[n for n in z.namelist() if n.rsplit('/',1)[-1]=='N6_RESULT.json']
+              assert len(member)==1
+              raw=z.read(member[0])
+          assert hashlib.sha256(raw).hexdigest()=='9d1e7bc5e9cb6b8fe744c7a885bdcf993c3ab65b3ef0d21ea25e5811e0c48386'
+          d=json.loads(raw)
+          assert d['rows']==7274 and d['arms']['primary']['support']['comparisons']==234
+          assert abs(d['arms']['primary']['rank']['obs']-.7574675324675324)<1e-12
+          pathlib.Path('prospective/panama_ants/N6_RESULT.json').write_bytes(raw)
+          print('PASS: original ZIP digest, CRC, JSON digest and primary readback.')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/N6_RESULT.zip prospective/panama_ants/N6_RESULT.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact N6 original result archive and complete ledgers'
+            git push origin HEAD:refs/heads/analysis/avian-coffee-context-20261209
+          fi
+          git rev-parse HEAD

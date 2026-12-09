@@ -1,0 +1,861 @@
+{
+  "primary": {
+    "method": "Flight-intercept trap",
+    "low": "Ground",
+    "upper": [
+      "Canopy"
+    ],
+    "cut": 5,
+    "cap": 30,
+    "eligible_sites": [
+      "B1",
+      "C1",
+      "C2",
+      "C3",
+      "I1"
+    ],
+    "counts": {
+      "Canopy": 579,
+      "Ground": 597
+    },
+    "cells": 67,
+    "support": {
+      "context_pairs": 10,
+      "comparisons": 234,
+      "unique_species_pairs": 91,
+      "participating_taxa": 16,
+      "contributing_sites": 5
+    },
+    "scored": true,
+    "rank": {
+      "obs": 0.7574675324675324,
+      "mean": 0.5003915393468301,
+      "p": 0.0004,
+      "central95": [
+        0.372599206349206,
+        0.6457723665223669
+      ],
+      "movable_cells": 67
+    },
+    "genus": {
+      "obs": 0.7574675324675324,
+      "mean": 0.7603715014287136,
+      "p": 0.5568,
+      "central95": [
+        0.7203573232323239,
+        0.8026433982683989
+      ],
+      "movable_cells": 32
+    },
+    "subfamily": {
+      "obs": 0.7574675324675324,
+      "mean": 0.6716664104826742,
+      "p": 0.0218,
+      "central95": [
+        0.6006737012987017,
+        0.7550515873015878
+      ],
+      "movable_cells": 57
+    },
+    "gap": {
+      "obs": 1.4134916638051438,
+      "mean": 1.7291767089116794,
+      "p": 0.6858,
+      "central95": [
+        0.8922443992392564,
+        3.0750930023701497
+      ],
+      "ratio": 0.8174362148879373
+    },
+    "signed_gap": {
+      "obs": 1.93363004385253,
+      "mean": 2.7928843656215303,
+      "p": 0.8356,
+      "central95": [
+        1.3882842776375794,
+        4.975137116890198
+      ],
+      "ratio": 0.692341604849157
+    },
+    "holm": {
+      "rank": 0.0012000000000000001,
+      "genus": 1,
+      "gap": 1
+    },
+    "raw_rank": 0.7565909090909091,
+    "ties": 0.020303030303030302,
+    "raw_ties": 0.02569264069264069,
+    "mean_abs_probability_gap_change": 0.17458954480638322,
+    "groupdiag": {
+      "genus": {
+        "same": {
+          "n": 11,
+          "weight": 0.05569264069264069,
+          "rank": 0.4987692706309107
+        },
+        "different": {
+          "n": 223,
+          "weight": 0.9443073593073591,
+          "rank": 0.7727248416500487
+        }
+      },
+      "subfamily": {
+        "same": {
+          "n": 55,
+          "weight": 0.1725757575757575,
+          "rank": 0.6619423888958569
+        },
+        "different": {
+          "n": 179,
+          "weight": 0.8274242424242423,
+          "rank": 0.7773911981932492
+        }
+      }
+    },
+    "deletions": [
+      {
+        "site": "B1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 215,
+        "unique_species_pairs": 88,
+        "participating_taxa": 15,
+        "contributing_sites": 4,
+        "rank": 0.7346681096681096,
+        "gap": 1.605406933320498
+      },
+      {
+        "site": "C1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 92,
+        "unique_species_pairs": 55,
+        "participating_taxa": 13,
+        "contributing_sites": 4,
+        "rank": 0.7464947089947089,
+        "gap": 1.487855119576988
+      },
+      {
+        "site": "C2",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 132,
+        "unique_species_pairs": 63,
+        "participating_taxa": 12,
+        "contributing_sites": 4,
+        "rank": 0.7675384800384799,
+        "gap": 1.504381583241027
+      },
+      {
+        "site": "C3",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 154,
+        "unique_species_pairs": 83,
+        "participating_taxa": 15,
+        "contributing_sites": 4,
+        "rank": 0.74743265993266,
+        "gap": 1.638084850994836
+      },
+      {
+        "site": "I1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 109,
+        "unique_species_pairs": 72,
+        "participating_taxa": 15,
+        "contributing_sites": 4,
+        "rank": 0.7912037037037035,
+        "gap": 0.8317298318923709
+      }
+    ],
+    "wls_residual": 2.4868995751603507e-14,
+    "readback": {
+      "checks": 705,
+      "max_error": 1.3322676295501878e-15
+    }
+  },
+  "min10": {
+    "method": "Flight-intercept trap",
+    "low": "Ground",
+    "upper": [
+      "Canopy"
+    ],
+    "cut": 10,
+    "cap": 30,
+    "eligible_sites": [
+      "B1",
+      "C1",
+      "C2",
+      "C3",
+      "I1"
+    ],
+    "counts": {
+      "Canopy": 579,
+      "Ground": 597
+    },
+    "cells": 17,
+    "support": {
+      "context_pairs": 4,
+      "comparisons": 4,
+      "unique_species_pairs": 2,
+      "participating_taxa": 3,
+      "contributing_sites": 4
+    },
+    "scored": false
+  },
+  "uncapped": {
+    "method": "Flight-intercept trap",
+    "low": "Ground",
+    "upper": [
+      "Canopy"
+    ],
+    "cut": 5,
+    "cap": null,
+    "eligible_sites": [
+      "B1",
+      "C1",
+      "C2",
+      "C3",
+      "I1"
+    ],
+    "counts": {
+      "Canopy": 579,
+      "Ground": 597
+    },
+    "cells": 67,
+    "support": {
+      "context_pairs": 10,
+      "comparisons": 234,
+      "unique_species_pairs": 91,
+      "participating_taxa": 16,
+      "contributing_sites": 5
+    },
+    "scored": true,
+    "rank": {
+      "obs": 0.7574675324675324,
+      "mean": 0.5011780631739621,
+      "p": 0.0002,
+      "central95": [
+        0.3721836219336213,
+        0.6481197691197692
+      ],
+      "movable_cells": 67
+    },
+    "genus": {
+      "obs": 0.7574675324675324,
+      "mean": 0.7597911638604784,
+      "p": 0.537,
+      "central95": [
+        0.7204458874458882,
+        0.8014821428571435
+      ],
+      "movable_cells": 32
+    },
+    "subfamily": {
+      "obs": 0.7574675324675324,
+      "mean": 0.6716545877718116,
+      "p": 0.021,
+      "central95": [
+        0.6017481962481966,
+        0.7544464285714291
+      ],
+      "movable_cells": 57
+    },
+    "gap": {
+      "obs": 1.4134916638051438,
+      "mean": 1.717680062499452,
+      "p": 0.674,
+      "central95": [
+        0.8885137733685412,
+        3.1040215352225347
+      ],
+      "ratio": 0.8229074171987106
+    },
+    "signed_gap": {
+      "obs": 1.93363004385253,
+      "mean": 2.7893578019446807,
+      "p": 0.8296,
+      "central95": [
+        1.4088530858355395,
+        4.99747324341231
+      ],
+      "ratio": 0.69321692703046
+    },
+    "holm": {
+      "rank": 0.0006000000000000001,
+      "genus": 1,
+      "gap": 1
+    },
+    "raw_rank": 0.7565909090909091,
+    "ties": 0.020303030303030302,
+    "raw_ties": 0.02569264069264069,
+    "mean_abs_probability_gap_change": 0.17458954480638322,
+    "groupdiag": {
+      "genus": {
+        "same": {
+          "n": 11,
+          "weight": 0.05569264069264069,
+          "rank": 0.4987692706309107
+        },
+        "different": {
+          "n": 223,
+          "weight": 0.9443073593073591,
+          "rank": 0.7727248416500487
+        }
+      },
+      "subfamily": {
+        "same": {
+          "n": 55,
+          "weight": 0.1725757575757575,
+          "rank": 0.6619423888958569
+        },
+        "different": {
+          "n": 179,
+          "weight": 0.8274242424242423,
+          "rank": 0.7773911981932492
+        }
+      }
+    },
+    "deletions": [
+      {
+        "site": "B1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 215,
+        "unique_species_pairs": 88,
+        "participating_taxa": 15,
+        "contributing_sites": 4,
+        "rank": 0.7346681096681096,
+        "gap": 1.605406933320498
+      },
+      {
+        "site": "C1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 92,
+        "unique_species_pairs": 55,
+        "participating_taxa": 13,
+        "contributing_sites": 4,
+        "rank": 0.7464947089947089,
+        "gap": 1.487855119576988
+      },
+      {
+        "site": "C2",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 132,
+        "unique_species_pairs": 63,
+        "participating_taxa": 12,
+        "contributing_sites": 4,
+        "rank": 0.7675384800384799,
+        "gap": 1.504381583241027
+      },
+      {
+        "site": "C3",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 154,
+        "unique_species_pairs": 83,
+        "participating_taxa": 15,
+        "contributing_sites": 4,
+        "rank": 0.74743265993266,
+        "gap": 1.638084850994836
+      },
+      {
+        "site": "I1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 109,
+        "unique_species_pairs": 72,
+        "participating_taxa": 15,
+        "contributing_sites": 4,
+        "rank": 0.7912037037037035,
+        "gap": 0.8317298318923709
+      }
+    ],
+    "wls_residual": 2.4868995751603507e-14,
+    "readback": {
+      "checks": 705,
+      "max_error": 1.3322676295501878e-15
+    }
+  },
+  "above_ground": {
+    "method": "Flight-intercept trap",
+    "low": "Ground",
+    "upper": [
+      "Understorey",
+      "Canopy"
+    ],
+    "cut": 5,
+    "cap": 30,
+    "eligible_sites": [
+      "B1",
+      "C1",
+      "C2",
+      "C3",
+      "I1"
+    ],
+    "counts": {
+      "Canopy": 579,
+      "Understorey": 176,
+      "Ground": 597
+    },
+    "cells": 77,
+    "support": {
+      "context_pairs": 10,
+      "comparisons": 335,
+      "unique_species_pairs": 109,
+      "participating_taxa": 17,
+      "contributing_sites": 5
+    },
+    "scored": true,
+    "rank": {
+      "obs": 0.7459126984126984,
+      "mean": 0.49959989472642036,
+      "p": 0.0002,
+      "central95": [
+        0.41908730158730184,
+        0.5973385642135642
+      ],
+      "movable_cells": 77
+    },
+    "genus": {
+      "obs": 0.7459126984126984,
+      "mean": 0.6784032419759571,
+      "p": 0.022,
+      "central95": [
+        0.6128712121212129,
+        0.7448295454545459
+      ],
+      "movable_cells": 42
+    },
+    "subfamily": {
+      "obs": 0.7459126984126984,
+      "mean": 0.5528036047324909,
+      "p": 0.0002,
+      "central95": [
+        0.47373358585858616,
+        0.6500955988455991
+      ],
+      "movable_cells": 69
+    },
+    "gap": {
+      "obs": 1.6425255232347977,
+      "mean": 1.476461046763369,
+      "p": 0.2806,
+      "central95": [
+        0.8605271949582822,
+        2.445030636716592
+      ],
+      "ratio": 1.112474675058626
+    },
+    "signed_gap": {
+      "obs": 2.2007323254747146,
+      "mean": 2.5614955329821965,
+      "p": 0.6664,
+      "central95": [
+        1.3991563744001678,
+        4.190095976834592
+      ],
+      "ratio": 0.8591591502455338
+    },
+    "holm": {
+      "rank": 0.0006000000000000001,
+      "genus": 0.044,
+      "gap": 0.2806
+    },
+    "raw_rank": 0.7451298701298701,
+    "ties": 0.03166666666666667,
+    "raw_ties": 0.03626262626262626,
+    "mean_abs_probability_gap_change": 0.18519254135958163,
+    "groupdiag": {
+      "genus": {
+        "same": {
+          "n": 14,
+          "weight": 0.03902597402597402,
+          "rank": 0.5124792013311148
+        },
+        "different": {
+          "n": 321,
+          "weight": 0.960974025974026,
+          "rank": 0.7553926316342696
+        }
+      },
+      "subfamily": {
+        "same": {
+          "n": 83,
+          "weight": 0.24925685425685423,
+          "rank": 0.727342460995166
+        },
+        "different": {
+          "n": 252,
+          "weight": 0.7507431457431458,
+          "rank": 0.7520782678058295
+        }
+      }
+    },
+    "deletions": [
+      {
+        "site": "B1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 261,
+        "unique_species_pairs": 94,
+        "participating_taxa": 15,
+        "contributing_sites": 4,
+        "rank": 0.7171957671957672,
+        "gap": 1.693921617027938
+      },
+      {
+        "site": "C1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 150,
+        "unique_species_pairs": 72,
+        "participating_taxa": 14,
+        "contributing_sites": 4,
+        "rank": 0.79011544011544,
+        "gap": 1.7624388509252902
+      },
+      {
+        "site": "C2",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 172,
+        "unique_species_pairs": 72,
+        "participating_taxa": 13,
+        "contributing_sites": 4,
+        "rank": 0.7318602693602693,
+        "gap": 1.8223576739072707
+      },
+      {
+        "site": "C3",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 240,
+        "unique_species_pairs": 105,
+        "participating_taxa": 17,
+        "contributing_sites": 4,
+        "rank": 0.7343253968253969,
+        "gap": 1.900451481176103
+      },
+      {
+        "site": "I1",
+        "scored": true,
+        "context_pairs": 6,
+        "comparisons": 182,
+        "unique_species_pairs": 96,
+        "participating_taxa": 16,
+        "contributing_sites": 4,
+        "rank": 0.7560666185666185,
+        "gap": 1.0334579931373864
+      }
+    ],
+    "wls_residual": 3.219646771412954e-14,
+    "readback": {
+      "checks": 1008,
+      "max_error": 1.3322676295501878e-15
+    }
+  },
+  "above_ground_min10": {
+    "method": "Flight-intercept trap",
+    "low": "Ground",
+    "upper": [
+      "Understorey",
+      "Canopy"
+    ],
+    "cut": 10,
+    "cap": 30,
+    "eligible_sites": [
+      "B1",
+      "C1",
+      "C2",
+      "C3",
+      "I1"
+    ],
+    "counts": {
+      "Canopy": 579,
+      "Understorey": 176,
+      "Ground": 597
+    },
+    "cells": 21,
+    "support": {
+      "context_pairs": 6,
+      "comparisons": 12,
+      "unique_species_pairs": 3,
+      "participating_taxa": 3,
+      "contributing_sites": 4
+    },
+    "scored": false
+  },
+  "berlese": {
+    "method": "Berlese",
+    "low": "Ground",
+    "upper": [
+      "Canopy"
+    ],
+    "cut": 5,
+    "cap": 30,
+    "eligible_sites": [
+      "B1",
+      "B2",
+      "C1",
+      "C2",
+      "C3",
+      "I1",
+      "R1",
+      "R3"
+    ],
+    "counts": {
+      "Ground": 367,
+      "Canopy": 226
+    },
+    "cells": 33,
+    "support": {
+      "context_pairs": 26,
+      "comparisons": 53,
+      "unique_species_pairs": 10,
+      "participating_taxa": 6,
+      "contributing_sites": 8
+    },
+    "scored": true,
+    "rank": {
+      "obs": 0.7435897435897434,
+      "mean": 0.49958453229107347,
+      "p": 0.0122,
+      "central95": [
+        0.391025641025641,
+        0.6923076923076918
+      ],
+      "movable_cells": 33
+    },
+    "genus": {
+      "obs": 0.7435897435897434,
+      "mean": 0.7372872010299488,
+      "p": 0.3596,
+      "central95": [
+        0.6730769230769226,
+        0.9166666666666657
+      ],
+      "movable_cells": 18
+    },
+    "subfamily": {
+      "obs": 0.7435897435897434,
+      "mean": 0.6875400721169869,
+      "p": 0.1756,
+      "central95": [
+        0.5769230769230766,
+        0.8333333333333326
+      ],
+      "movable_cells": 26
+    },
+    "gap": {
+      "obs": 1.6551323794309758,
+      "mean": 1.9836591169342037,
+      "p": 0.57,
+      "central95": [
+        0.638563495485169,
+        4.339364046277978
+      ],
+      "ratio": 0.8343834710819799
+    },
+    "signed_gap": {
+      "obs": 1.8327175830323554,
+      "mean": 3.0676144198125512,
+      "p": 0.8106,
+      "central95": [
+        1.0409752803903596,
+        6.477082374731478
+      ],
+      "ratio": 0.5974406598155009
+    },
+    "holm": {
+      "rank": 0.0366,
+      "genus": 0.7192,
+      "gap": 0.7192
+    },
+    "raw_rank": 0.7435897435897434,
+    "ties": 0.1282051282051282,
+    "raw_ties": 0.1282051282051282,
+    "mean_abs_probability_gap_change": 0.15120620729173362,
+    "groupdiag": {
+      "genus": {
+        "same": {
+          "n": 23,
+          "weight": 0.5064102564102564,
+          "rank": 0.5189873417721519
+        },
+        "different": {
+          "n": 30,
+          "weight": 0.49358974358974356,
+          "rank": 0.9740259740259741
+        }
+      },
+      "subfamily": {
+        "same": {
+          "n": 28,
+          "weight": 0.5512820512820512,
+          "rank": 0.5348837209302326
+        },
+        "different": {
+          "n": 25,
+          "weight": 0.44871794871794873,
+          "rank": 1
+        }
+      }
+    },
+    "deletions": [
+      {
+        "site": "B1",
+        "scored": true,
+        "context_pairs": 19,
+        "comparisons": 36,
+        "unique_species_pairs": 8,
+        "participating_taxa": 5,
+        "contributing_sites": 7,
+        "rank": 0.6929824561403508,
+        "gap": 1.5640710412598835
+      },
+      {
+        "site": "B2",
+        "scored": true,
+        "context_pairs": 21,
+        "comparisons": 48,
+        "unique_species_pairs": 10,
+        "participating_taxa": 6,
+        "contributing_sites": 7,
+        "rank": 0.6825396825396824,
+        "gap": 1.6011846867665236
+      },
+      {
+        "site": "C1",
+        "scored": true,
+        "context_pairs": 20,
+        "comparisons": 47,
+        "unique_species_pairs": 10,
+        "participating_taxa": 6,
+        "contributing_sites": 7,
+        "rank": 0.7916666666666666,
+        "gap": 2.13557065307588
+      },
+      {
+        "site": "C2",
+        "scored": true,
+        "context_pairs": 19,
+        "comparisons": 38,
+        "unique_species_pairs": 10,
+        "participating_taxa": 6,
+        "contributing_sites": 7,
+        "rank": 0.736842105263158,
+        "gap": 1.7322138904011575
+      },
+      {
+        "site": "C3",
+        "scored": true,
+        "context_pairs": 19,
+        "comparisons": 38,
+        "unique_species_pairs": 10,
+        "participating_taxa": 6,
+        "contributing_sites": 7,
+        "rank": 0.6929824561403509,
+        "gap": 1.5223544724766478
+      },
+      {
+        "site": "I1",
+        "scored": true,
+        "context_pairs": 19,
+        "comparisons": 38,
+        "unique_species_pairs": 10,
+        "participating_taxa": 6,
+        "contributing_sites": 7,
+        "rank": 0.7982456140350878,
+        "gap": 1.9187689416102696
+      },
+      {
+        "site": "R1",
+        "scored": false,
+        "context_pairs": 20,
+        "comparisons": 40,
+        "unique_species_pairs": 3,
+        "participating_taxa": 3,
+        "contributing_sites": 7
+      },
+      {
+        "site": "R3",
+        "scored": false,
+        "context_pairs": 19,
+        "comparisons": 33,
+        "unique_species_pairs": 5,
+        "participating_taxa": 4,
+        "contributing_sites": 7
+      }
+    ],
+    "wls_residual": 1.5987211554602254e-14,
+    "readback": {
+      "checks": 162,
+      "max_error": 4.440892098500626e-16
+    }
+  },
+  "berlese_min10": {
+    "method": "Berlese",
+    "low": "Ground",
+    "upper": [
+      "Canopy"
+    ],
+    "cut": 10,
+    "cap": 30,
+    "eligible_sites": [
+      "B1",
+      "B2",
+      "C1",
+      "C2",
+      "C3",
+      "I1",
+      "R1",
+      "R3"
+    ],
+    "counts": {
+      "Ground": 367,
+      "Canopy": 226
+    },
+    "cells": 8,
+    "support": {
+      "context_pairs": 1,
+      "comparisons": 1,
+      "unique_species_pairs": 1,
+      "participating_taxa": 2,
+      "contributing_sites": 2
+    },
+    "scored": false
+  },
+  "beating": {
+    "method": "Beating",
+    "low": "Understorey",
+    "upper": [
+      "Canopy"
+    ],
+    "cut": 5,
+    "cap": 30,
+    "eligible_sites": [
+      "B1",
+      "B2",
+      "C3",
+      "R1",
+      "R3"
+    ],
+    "counts": {
+      "Canopy": 124,
+      "Understorey": 137
+    },
+    "cells": 6,
+    "support": {
+      "context_pairs": 0,
+      "comparisons": 0,
+      "unique_species_pairs": 0,
+      "participating_taxa": 0,
+      "contributing_sites": 0
+    },
+    "scored": false
+  }
+}
