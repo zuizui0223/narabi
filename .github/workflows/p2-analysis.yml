@@ -1,0 +1,26 @@
+name: P2 equal-count and crossed site-survey analysis
+on:
+  push:
+    branches: [analysis/panama-birds-height-20261209]
+    paths: ['.github/workflows/p2-analysis.yml','prospective/panama_birds/p2.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: panama-exact-source
+          run-id: 48269404925
+          github-token: ${{ github.token }}
+          path: panama
+      - run: pip install numpy scipy pandas
+      - run: python prospective/panama_birds/p2.py panama/birds.csv prospective/panama_birds/P1_RESULT.json results/P2_RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p2-results
+          path: results/P2_RESULT.json
