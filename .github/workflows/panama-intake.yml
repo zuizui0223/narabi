@@ -1,0 +1,20 @@
+name: Scout Panama joint stratum data
+on:
+  push:
+    branches: [analysis/avian-coffee-context-20261209]
+    paths: ['.github/workflows/panama-intake.yml','prospective/avian_coffee/panama_intake.py']
+permissions:
+  contents: read
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4
+      - run: python prospective/avian_coffee/panama_intake.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: panama-source-intake
+          path: source_scout
