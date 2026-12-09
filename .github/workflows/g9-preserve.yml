@@ -1,0 +1,31 @@
+name: Preserve and verify G9 conditional metric predictions
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['.github/workflows/g9-preserve.yml','prospective/avian_external_transfer/g9_readback.py']
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/avian-external-transfer-20261209
+      - name: Preserve original output and verify without refitting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16295514727/zip > results/archives/G9_RESULT.zip
+          python prospective/avian_external_transfer/g9_readback.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/G9_RESULT.zip prospective/avian_external_transfer/results/G9_RESULT.json prospective/avian_external_transfer/results/G9_SUMMARY.json prospective/avian_external_transfer/results/G9_READBACK.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact G9 archive and independent prediction readback'
+            git push origin HEAD:refs/heads/analysis/avian-external-transfer-20261209
+          fi
