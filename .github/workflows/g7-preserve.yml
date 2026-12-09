@@ -1,0 +1,31 @@
+name: Preserve and verify G7 original scores
+on:
+  push:
+    branches: [analysis/avian-external-transfer-20261209]
+    paths: ['.github/workflows/g7-preserve.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analysis/avian-external-transfer-20261209
+      - name: Read back original saved scores and audit constant Q
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p results/archives
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16288749032/zip > results/archives/G7_RESULT.zip
+          python prospective/avian_external_transfer/g7_readback.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results/archives/G7_RESULT.zip prospective/avian_external_transfer/results/G7_RESULT.json prospective/avian_external_transfer/results/G7_SUMMARY.json prospective/avian_external_transfer/results/G7_READBACK.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Preserve exact G7 output and independent constant-Q diagnostic'
+            git push origin HEAD:analysis/avian-external-transfer-20261209
+          fi
