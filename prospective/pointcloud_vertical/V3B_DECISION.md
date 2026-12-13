@@ -1,0 +1,21 @@
+# V3B decision — visibility-conditioned topology bounds and missed-return failure
+2026-12-13 JST. Frozen protocol/code 4011c7da76b0f1568ff1423624f4621bfc6843a6, run 49065680522 job 150927312912 succeeded, artifact 16656175484 (13738 bytes). Synthetic traversal and monotonicity tests passed. Full JSON in artifact; log-derived summary retained here, no independent full ledger readback. No real scan rays or animal observations admitted. V3A result unchanged.
+
+## Idealized exact first-hit, opaque grid
+Twelve scenes (six clustered artificial stem/crown scenes and six layer-count-preserving shuffled counterparts); 24 x 24 x 16 synthetic voxels. All lower/true/upper inequalities for eligible/domain and largest/domain at thresholds 0/1/2 held in all 36 nested ideal configurations. Added observations monotonically contracted intervals. Hit-only also preserves inequalities but is weakly identified.
+| Scan configuration | Median unknown/domain | Median true-empty recall | Median false-empty among no-return complement | Median largest/domain interval width at d>1 |
+|---|---:|---:|---:|---:|
+| Top only | .338759 | .681482 | .0431023 | .400282 |
+| Top + two oblique directions | .160807 | .868857 | .0313446 | .262641 |
+| Top + oblique + four side directions | .0276693 | .995578 | .0137671 | .0151910 |
+| All directions, hit-only records | .324219 | .669263 | .0137671 | .398383 |
+Median all-direction interval width ~96.2% smaller than top-only ratio of medians (not a paired reduction). True median largest/domain at d>1=.521050; top lower/upper medians .202148/.602431; all-direction .514052/.526530. Medians of bounds and widths are separate aggregations. These are deterministic scene-specific bounds, NOT CIs. Direction and ray count change together; no matched-dose proof that direction alone causes gain. Dense idealized side scans not a real ALS/TLS configuration. Documented no-hit full range is idealized, not available in ordinary point cloud returns. Counts in code: top 576, top-oblique 1728, all 3264 emitted rays (some oblique paths clip). No empirical scan recommendation with guaranteed coverage.
+
+## Same-height-count arrangement
+True clustered minus shuffled largest/domain at d>1 median +.149468 (range .103841–.177734, six pairs). This is an engineered geometry example, not independent forest evidence. Direction identified by nonoverlapping interval contrast in 0/6 top-only, 3/6 top+oblique, 6/6 all-direction scenes. No p values or animal-flight inference.
+
+## Deliberate detection/opacity violation
+15% independent missed obstacle encounter probability per ray: all-direction unknown median .0174154, smaller than ideal despite invalid inference. Occupied-vs-traversed conflicts median 200.5 voxels (range 120–305) before occupied priority; after priority false-empty fraction of traversed median .00270423 (positive in all 12). All topology/eligible bounds valid in only 6/12 scenes; at least one bound violation in other six. Narrower nominal intervals are not necessarily better: median d>1 largest width .00792101, but model assumptions violated. T is ray-intersection evidence only; real partly occupied voxels may be traversed, weak returns may be missed, scanner pose errors matter. Occupied evidence prioritization alone does not restore valid physical free-space bounds. No claim that zero conflicts establishes model validity.
+
+## Next empirical admission
+Weiser et al. (2022) ESSD DOI 10.5194/essd-14-2989-2022, article documents ULS trajectory timestamp linked to LAZ GPSTime, candidate for small matched-pose test. Need confirm first-return ordering, coordinate transform and scanner origin including lever arm, exact acquisition and scan metadata. No raw return files retrieved in V3B. The 121-plot 2026 harmonized TLS archive provides scan positions but registered merged subsampled clouds, raw individual scans on request; positions alone cannot link each return to an origin. Do not guess nearest scanner. HELIOS++ reproducibility archive DOI 10.35097/1337 is a separate simulated source (5.1 GB), no large download. Further aim: test partial occupancy using genuinely pose-linked rays with uncertainty and repeated views, not force opaque-voxel truth on field data. Joint animal trajectories still missing. No main/batter edits.
