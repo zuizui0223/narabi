@@ -1,0 +1,1990 @@
+{
+  "run": 49081245953,
+  "job": 150976545831,
+  "artifact": 16662526781,
+  "zip_sha256": "fc9af020e45ad46bbf13a3cb9f7bff405b9ccb2cd48300dee3f7c0cc5d61af3e",
+  "ledger_sha256": "5853c3b976c8c9b43b4ce4c0b7dd3978e26bc663f1007aaf0de30032084fb3bc",
+  "readback": {
+    "profile_gap": 570,
+    "D": 190,
+    "null_support": 228,
+    "null_contrast": 211,
+    "max_error": 7.327471962526033e-15
+  },
+  "results": {
+    "Megaplot h4": {
+      "attempted": 18,
+      "admitted": 18,
+      "halo_coverage": {
+        "n": 18,
+        "min": 0.8522727272727273,
+        "median": 1,
+        "max": 1,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 18,
+        "min": 0.016304347826086956,
+        "median": 0.25,
+        "max": 0.5520833333333334,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -2.3032428707406756,
+          "median": -0.3434255178439338,
+          "max": 1.886025088745793,
+          "positive": 7,
+          "negative": 11,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -5.631298075484623,
+          "median": -2.9497167374028805,
+          "max": 0.8499776402262882,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -5.590652993150779,
+          "median": -3.053553627836497,
+          "max": 0.9517763793652845,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "D": {
+          "n": 18,
+          "min": -7.155503826461262,
+          "median": -1.8599920575445152,
+          "max": 0.10894459073464202,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 18,
+          "min": -0.8755217550596339,
+          "median": 1.5519653102052406,
+          "max": 5.260262735174556,
+          "positive": 13,
+          "negative": 5,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": -6.057826934710439,
+          "median": -1.133829510976581,
+          "max": 7.697333178031394,
+          "positive": 8,
+          "negative": 10,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_L": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_K": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "D": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "cross_A": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.097041722739325,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 18,
+        "min": 0,
+        "median": 1.5,
+        "max": 36,
+        "positive": 12,
+        "negative": 0,
+        "ties": 6
+      },
+      "boundary_collar2": 18
+    },
+    "Megaplot h8": {
+      "attempted": 18,
+      "admitted": 18,
+      "halo_coverage": {
+        "n": 18,
+        "min": 0.8776041666666666,
+        "median": 1,
+        "max": 1,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 18,
+        "min": 0.02796271637816245,
+        "median": 0.2684948979591837,
+        "max": 0.5127551020408163,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -2.3032428707406756,
+          "median": -0.3434255178439338,
+          "max": 1.886025088745793,
+          "positive": 7,
+          "negative": 11,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -6.055657458897939,
+          "median": -2.4849083816825503,
+          "max": 2.079035167576677,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -5.590652993150779,
+          "median": -3.053553627836497,
+          "max": 0.9517763793652845,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "D": {
+          "n": 18,
+          "min": -7.579863209874578,
+          "median": -1.06483799070703,
+          "max": 0.5732117512306534,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 18,
+          "min": -0.8755217550596339,
+          "median": 1.5519653102052406,
+          "max": 5.260262735174556,
+          "positive": 13,
+          "negative": 5,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": -3.8213860839342404,
+          "median": 0.6030287785632626,
+          "max": 9.50189622573651,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_L": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_K": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "D": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "cross_A": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.097041722739325,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 18,
+        "min": 0,
+        "median": 12.5,
+        "max": 487,
+        "positive": 16,
+        "negative": 0,
+        "ties": 2
+      },
+      "boundary_collar2": 18,
+      "reference": {
+        "layer": {
+          "C_A": {
+            "contrast": {
+              "n": 18,
+              "min": -1.7422911756396597,
+              "median": 1.439842436399897,
+              "max": 2.7761190679849634,
+              "positive": 14,
+              "negative": 4,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "engineering_direction_gate": true
+          },
+          "C_L": {
+            "contrast": {
+              "n": 15,
+              "min": -1.4500602753302483,
+              "median": 1.2803661921421003,
+              "max": 6.498700200424279,
+              "positive": 13,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 19,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 14,
+              "min": 0.2312163501799387,
+              "median": 1.5558553740655938,
+              "max": 6.316798790586448,
+              "positive": 14,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 16,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "D": {
+            "contrast": {
+              "n": 15,
+              "min": -1.3201068393020692,
+              "median": 0.2589477612079738,
+              "max": 5.087634137152731,
+              "positive": 10,
+              "negative": 5,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 19,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_A": {
+            "contrast": {
+              "n": 18,
+              "min": -1.2557957123579033,
+              "median": 2.2437765587411476,
+              "max": 4.335099347599005,
+              "positive": 16,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_L": {
+            "contrast": {
+              "n": 15,
+              "min": -2.732559336649122,
+              "median": 1.6060130077846249,
+              "max": 9.145148854322287,
+              "positive": 12,
+              "negative": 3,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 19,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          }
+        },
+        "both": {
+          "C_A": {
+            "contrast": {
+              "n": 18,
+              "min": -0.9886473263674169,
+              "median": 0.7342940219204969,
+              "max": 2.883677150550332,
+              "positive": 15,
+              "negative": 3,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "engineering_direction_gate": true
+          },
+          "C_L": {
+            "contrast": {
+              "n": 17,
+              "min": -4.005786745126731,
+              "median": 0.48332347618452287,
+              "max": 7.695503769131893,
+              "positive": 12,
+              "negative": 5,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 41,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 17,
+              "min": -4.774584799877897,
+              "median": 0.08950976944883893,
+              "max": 5.638823909394031,
+              "positive": 9,
+              "negative": 8,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 34,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "D": {
+            "contrast": {
+              "n": 17,
+              "min": -3.040438984707348,
+              "median": -0.2859651544477204,
+              "max": 5.556248945328733,
+              "positive": 5,
+              "negative": 12,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 41,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_A": {
+            "contrast": {
+              "n": 18,
+              "min": -0.2999789150542842,
+              "median": 1.25456484529599,
+              "max": 4.1967325613812045,
+              "positive": 17,
+              "negative": 1,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_L": {
+            "contrast": {
+              "n": 17,
+              "min": -0.9845955578384169,
+              "median": 0.7545646484952817,
+              "max": 10.603993767722143,
+              "positive": 15,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 41,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          }
+        }
+      },
+      "mix_basic_pass": 18,
+      "chain_hamming_medians": {
+        "n": 54,
+        "min": 0.20415584415584415,
+        "median": 0.32775,
+        "max": 0.4255,
+        "positive": 54,
+        "negative": 0,
+        "ties": 0
+      },
+      "chain_trade_fraction": {
+        "n": 54,
+        "min": 0.2378737541528239,
+        "median": 0.5455523255813953,
+        "max": 0.7415697674418604,
+        "positive": 54,
+        "negative": 0,
+        "ties": 0
+      }
+    },
+    "Megaplot h12": {
+      "attempted": 18,
+      "admitted": 18,
+      "halo_coverage": {
+        "n": 18,
+        "min": 0.8814102564102564,
+        "median": 1,
+        "max": 1,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 18,
+        "min": 0.040289256198347105,
+        "median": 0.25244140625,
+        "max": 0.4853515625,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -2.3032428707406756,
+          "median": -0.3434255178439338,
+          "max": 1.886025088745793,
+          "positive": 7,
+          "negative": 11,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -6.055657458897939,
+          "median": -1.9971655017057035,
+          "max": 2.079035167576677,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -5.590652993150779,
+          "median": -3.053553627836497,
+          "max": 0.9517763793652845,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "D": {
+          "n": 18,
+          "min": -7.579863209874578,
+          "median": -0.8675444003380941,
+          "max": 0.5732117512306534,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 18,
+          "min": -0.8755217550596339,
+          "median": 1.5519653102052406,
+          "max": 5.260262735174556,
+          "positive": 13,
+          "negative": 5,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": -3.150942716299169,
+          "median": 0.5922137412902961,
+          "max": 9.50189622573651,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_L": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_K": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "D": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "cross_A": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.097041722739325,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 18,
+        "min": 0,
+        "median": 34,
+        "max": 487,
+        "positive": 16,
+        "negative": 0,
+        "ties": 2
+      },
+      "boundary_collar2": 18
+    },
+    "Megaplot h8_first": {
+      "attempted": 18,
+      "admitted": 18,
+      "halo_coverage": {
+        "n": 18,
+        "min": 0.8776041666666666,
+        "median": 1,
+        "max": 1,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 18,
+        "min": 0.02796271637816245,
+        "median": 0.2684948979591837,
+        "max": 0.5127551020408163,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -2.028588691429956,
+          "median": -1.0742039325078878,
+          "max": 0.7774231155885725,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -3.575374476723293,
+          "median": -1.3401240693960466,
+          "max": 0.6121578390187454,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -3.5946102741647517,
+          "median": -1.728869567959748,
+          "max": 0.6153120955849378,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        },
+        "D": {
+          "n": 18,
+          "min": -4.352797592311865,
+          "median": -0.04132054192099888,
+          "max": 0.013382289822346793,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 18,
+          "min": -0.21712725190151216,
+          "median": 0.737590489192238,
+          "max": 4.348277989478705,
+          "positive": 17,
+          "negative": 1,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": -2.546473028904356,
+          "median": 0.5610973721889506,
+          "max": 4.453753882469886,
+          "positive": 13,
+          "negative": 5,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_L": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_K": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 1.1102230246251565e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "D": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "cross_A": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": 3.097041722739322,
+          "median": 3.0970417227393243,
+          "max": 3.097041722739325,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 18,
+        "min": 1,
+        "median": 10.5,
+        "max": 943,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "boundary_collar2": 18
+    },
+    "Megaplot h8_1m": {
+      "attempted": 18,
+      "admitted": 18,
+      "halo_coverage": {
+        "n": 18,
+        "min": 0.8776041666666666,
+        "median": 1,
+        "max": 1,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 18,
+        "min": 0.02796271637816245,
+        "median": 0.2684948979591837,
+        "max": 0.5127551020408163,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -1.8251621150303392,
+          "median": 0.1879948510592655,
+          "max": 1.955003568026652,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -3.5319576605226093,
+          "median": 0.20687824237127506,
+          "max": 2.04355211281658,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -3.540128595897669,
+          "median": 0.24533882101149485,
+          "max": 2.0429627894389824,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        },
+        "D": {
+          "n": 18,
+          "min": -2.01824352985452,
+          "median": -0.0028187040869809277,
+          "max": 0.08854854478992813,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 18,
+          "min": -0.5530694223009303,
+          "median": 1.7753629064317473,
+          "max": 4.8776401506970295,
+          "positive": 13,
+          "negative": 5,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": -2.8171686301846743,
+          "median": 1.7439357356228529,
+          "max": 5.0115053739087845,
+          "positive": 13,
+          "negative": 5,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 18,
+          "min": -3.3306690738754696e-15,
+          "median": 0,
+          "max": 3.3306690738754696e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_L": {
+          "n": 18,
+          "min": -3.3306690738754696e-15,
+          "median": 0,
+          "max": 3.3306690738754696e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "C_K": {
+          "n": 18,
+          "min": -3.3306690738754696e-15,
+          "median": 0,
+          "max": 3.3306690738754696e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "D": {
+          "n": 18,
+          "min": 0,
+          "median": 0,
+          "max": 2.220446049250313e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "cross_A": {
+          "n": 18,
+          "min": 3.1220209102182594,
+          "median": 3.122020910218264,
+          "max": 3.122020910218267,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 18,
+          "min": 3.1220209102182594,
+          "median": 3.122020910218264,
+          "max": 3.122020910218267,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 18,
+        "min": 1,
+        "median": 91.5,
+        "max": 446,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0
+      },
+      "boundary_collar2": 18
+    },
+    "MixedConifer h4": {
+      "attempted": 1,
+      "admitted": 1,
+      "halo_coverage": {
+        "n": 1,
+        "min": 1,
+        "median": 1,
+        "max": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 1,
+        "min": 0.16666666666666666,
+        "median": 0.16666666666666666,
+        "max": 0.16666666666666666,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.11979573535147559,
+          "median": 0.11979573535147559,
+          "max": 0.11979573535147559,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.18525963129858325,
+          "median": 0.18525963129858325,
+          "max": 0.18525963129858325,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": -2.9856096293482794,
+          "median": -2.9856096293482794,
+          "max": -2.9856096293482794,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "D": {
+          "n": 1,
+          "min": 0.06546389594710766,
+          "median": 0.06546389594710766,
+          "max": 0.06546389594710766,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 2.7386073438745884,
+          "median": 2.7386073438745884,
+          "max": 2.7386073438745884,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 2.800266368946777,
+          "median": 2.800266368946777,
+          "max": 2.800266368946777,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_K": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "D": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 1,
+        "min": 132,
+        "median": 132,
+        "max": 132,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "boundary_collar2": 1
+    },
+    "MixedConifer h8": {
+      "attempted": 1,
+      "admitted": 1,
+      "halo_coverage": {
+        "n": 1,
+        "min": 1,
+        "median": 1,
+        "max": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 1,
+        "min": 0.17219387755102042,
+        "median": 0.17219387755102042,
+        "max": 0.17219387755102042,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.11979573535147559,
+          "median": 0.11979573535147559,
+          "max": 0.11979573535147559,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.2201120802034806,
+          "median": 0.2201120802034806,
+          "max": 0.2201120802034806,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": -2.9856096293482794,
+          "median": -2.9856096293482794,
+          "max": -2.9856096293482794,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "D": {
+          "n": 1,
+          "min": 0.10031634485200502,
+          "median": 0.10031634485200502,
+          "max": 0.10031634485200502,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 2.7386073438745884,
+          "median": 2.7386073438745884,
+          "max": 2.7386073438745884,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 2.8439794083787264,
+          "median": 2.8439794083787264,
+          "max": 2.8439794083787264,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_K": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "D": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 1,
+        "min": 134,
+        "median": 134,
+        "max": 134,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "boundary_collar2": 1,
+      "reference": {
+        "layer": {
+          "C_A": {
+            "contrast": {
+              "n": 1,
+              "min": 2.237046642088964,
+              "median": 2.237046642088964,
+              "max": 2.237046642088964,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "engineering_direction_gate": false
+          },
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": 6.137830126109591,
+              "median": 6.137830126109591,
+              "max": 6.137830126109591,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 3.02881977065016,
+              "median": 3.02881977065016,
+              "max": 3.02881977065016,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "D": {
+            "contrast": {
+              "n": 1,
+              "min": 3.6966566013285953,
+              "median": 3.6966566013285953,
+              "max": 3.6966566013285953,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_A": {
+            "contrast": {
+              "n": 1,
+              "min": 3.5185097817665834,
+              "median": 3.5185097817665834,
+              "max": 3.5185097817665834,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_L": {
+            "contrast": {
+              "n": 1,
+              "min": 7.735344401057116,
+              "median": 7.735344401057116,
+              "max": 7.735344401057116,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          }
+        },
+        "both": {
+          "C_A": {
+            "contrast": {
+              "n": 1,
+              "min": 1.7171876093169436,
+              "median": 1.7171876093169436,
+              "max": 1.7171876093169436,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "engineering_direction_gate": false
+          },
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": 5.320750630301535,
+              "median": 5.320750630301535,
+              "max": 5.320750630301535,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 2.2873342531378364,
+              "median": 2.2873342531378364,
+              "max": 2.2873342531378364,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "D": {
+            "contrast": {
+              "n": 1,
+              "min": 3.3665842203319647,
+              "median": 3.3665842203319647,
+              "max": 3.3665842203319647,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_A": {
+            "contrast": {
+              "n": 1,
+              "min": 2.5326660481967633,
+              "median": 2.5326660481967633,
+              "max": 2.5326660481967633,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "cross_L": {
+            "contrast": {
+              "n": 1,
+              "min": 6.069135552159877,
+              "median": 6.069135552159877,
+              "max": 6.069135552159877,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          }
+        }
+      },
+      "mix_basic_pass": 1,
+      "chain_hamming_medians": {
+        "n": 3,
+        "min": 0.32,
+        "median": 0.3205,
+        "max": 0.321,
+        "positive": 3,
+        "negative": 0,
+        "ties": 0
+      },
+      "chain_trade_fraction": {
+        "n": 3,
+        "min": 0.5105813953488372,
+        "median": 0.5215697674418605,
+        "max": 0.5219186046511628,
+        "positive": 3,
+        "negative": 0,
+        "ties": 0
+      }
+    },
+    "MixedConifer h12": {
+      "attempted": 1,
+      "admitted": 1,
+      "halo_coverage": {
+        "n": 1,
+        "min": 1,
+        "median": 1,
+        "max": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 1,
+        "min": 0.1826171875,
+        "median": 0.1826171875,
+        "max": 0.1826171875,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.11979573535147559,
+          "median": 0.11979573535147559,
+          "max": 0.11979573535147559,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.2201120802034806,
+          "median": 0.2201120802034806,
+          "max": 0.2201120802034806,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": -2.9856096293482794,
+          "median": -2.9856096293482794,
+          "max": -2.9856096293482794,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "D": {
+          "n": 1,
+          "min": 0.10031634485200502,
+          "median": 0.10031634485200502,
+          "max": 0.10031634485200502,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 2.7386073438745884,
+          "median": 2.7386073438745884,
+          "max": 2.7386073438745884,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 2.8439794083787264,
+          "median": 2.8439794083787264,
+          "max": 2.8439794083787264,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_K": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "D": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 1,
+        "min": 134,
+        "median": 134,
+        "max": 134,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "boundary_collar2": 1
+    },
+    "MixedConifer h8_first": {
+      "attempted": 1,
+      "admitted": 1,
+      "halo_coverage": {
+        "n": 1,
+        "min": 1,
+        "median": 1,
+        "max": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 1,
+        "min": 0.17219387755102042,
+        "median": 0.17219387755102042,
+        "max": 0.17219387755102042,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.11979573535147559,
+          "median": 0.11979573535147559,
+          "max": 0.11979573535147559,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.2201120802034806,
+          "median": 0.2201120802034806,
+          "max": 0.2201120802034806,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": -2.9856096293482794,
+          "median": -2.9856096293482794,
+          "max": -2.9856096293482794,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "D": {
+          "n": 1,
+          "min": 0.10031634485200502,
+          "median": 0.10031634485200502,
+          "max": 0.10031634485200502,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 2.7386073438745884,
+          "median": 2.7386073438745884,
+          "max": 2.7386073438745884,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 2.8439794083787264,
+          "median": 2.8439794083787264,
+          "max": 2.8439794083787264,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_K": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "D": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 3.0970417227393243,
+          "median": 3.0970417227393243,
+          "max": 3.0970417227393243,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 1,
+        "min": 134,
+        "median": 134,
+        "max": 134,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "boundary_collar2": 1
+    },
+    "MixedConifer h8_1m": {
+      "attempted": 1,
+      "admitted": 1,
+      "halo_coverage": {
+        "n": 1,
+        "min": 1,
+        "median": 1,
+        "max": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "upper_support": {
+        "n": 1,
+        "min": 0.17219387755102042,
+        "median": 0.17219387755102042,
+        "max": 0.17219387755102042,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.6995616774897273,
+          "median": 0.6995616774897273,
+          "max": 0.6995616774897273,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.7047806805385215,
+          "median": 0.7047806805385215,
+          "max": 0.7047806805385215,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": 0.6727959361779623,
+          "median": 0.6727959361779623,
+          "max": 0.6727959361779623,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "D": {
+          "n": 1,
+          "min": 0.005219003048794191,
+          "median": 0.005219003048794191,
+          "max": 0.005219003048794191,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 2.2920347820057394,
+          "median": 2.2920347820057394,
+          "max": 2.2920347820057394,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 2.2862562612414172,
+          "median": 2.2862562612414172,
+          "max": 2.2862562612414172,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "empty": {
+        "C_A": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "C_K": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "D": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "cross_A": {
+          "n": 1,
+          "min": 3.122020910218264,
+          "median": 3.122020910218264,
+          "max": 3.122020910218264,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "cross_L": {
+          "n": 1,
+          "min": 3.122020910218264,
+          "median": 3.122020910218264,
+          "max": 3.122020910218264,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "reconnected2": {
+        "n": 1,
+        "min": 37,
+        "median": 37,
+        "max": 37,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "boundary_collar2": 1
+    }
+  }
+}
