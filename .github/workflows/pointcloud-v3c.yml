@@ -1,0 +1,23 @@
+name: V3C TLS voxel exposure sensitivity
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/voxel_exposure.py','prospective/pointcloud_vertical/V3C_PROTOCOL.md','.github/workflows/pointcloud-v3c.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exposure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pandas requests
+      - run: python prospective/pointcloud_vertical/voxel_exposure.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-v3c-results
+          path: results/pointcloud_v3c/
