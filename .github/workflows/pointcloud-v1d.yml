@@ -1,0 +1,25 @@
+name: V1D independent field foliage structural test
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/field_profile.py','prospective/pointcloud_vertical/V1D_PROTOCOL.md','.github/workflows/pointcloud-v1d.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  field:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pandas requests
+      - run: python prospective/pointcloud_vertical/field_profile.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v1d-results
+          path: results/pointcloud_v1d/
+          if-no-files-found: warn
