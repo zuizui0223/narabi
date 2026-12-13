@@ -1,0 +1,27 @@
+# V4B decision — boundary-induced compression and arrangement-dependent buffering
+2026-12-13 JST. Frozen protocol/code 70f6cbddd7d9b5f4987ba2a6c16743c41e0581e8; successful run 49079245527, job 150970256401, artifact 16661143694 (762178 bytes). Exact V4A archive SHA256 1af1e0bd73cd3918168f333c6caecdff720827dedd25658b4a6bb2314953403b; V4A ledger SHA256 d3ee7c31bd9a6097f5b1308d0fd7e2b158ed7479cd6a294f2e5a08adea7cb1f6. Synthetic empty-domain/open-z and layer-count checks passed. Original V4A layer profiles reconstructed exactly in all 19 windows and three measurement arms. Full per-window results and null draws in artifact; log-derived extreme-pair and cross-clearance summaries retained. No new independent biological data or animal inference.
+
+## Correction to V4A interpretation
+G is the mean-height gap of hypothetical upper/lower preference slopes +2/-2, C_A is its signed change when tightening clearance on all eligible voxels, C_L analogous on largest component, D=C_L-C_A. Negative C means compression. D is an exact signed profile-selection contrast, not a causal effect of connectivity. Medians of components are not additive. Units are coordinate units interpreted as metres under the unverified vertical-unit assumption.
+| Megaplot arm | C_A median | C_L median | D median | C_A negative | C_L negative |
+|---|---:|---:|---:|---:|---:|
+| all returns 2m, full padded | -2.964 | -3.846 | -.552 | 18/18 | 18/18 |
+| all returns 2m, open z | -.099 | -3.030 | -1.516 | 9/18 | 15/18 |
+| first returns 2m, full padded | -2.612 | -2.736 | -.026 | 18/18 | 18/18 |
+| first returns 2m, open z | -1.086 | -1.551 | -.169 | 14/18 | 15/18 |
+| all returns 1m, full padded | -2.812 | -3.045 | -.114 | 18/18 | 18/18 |
+| all returns 1m, open z | +.357 | +.246 | -.083 | 8/18 | 8/18 |
+Empty-domain full-padding control C_A=C_L=-2.16565 in all 18 windows (no recorded obstacles, same domain), open-z control effectively zero. For primary 2m all returns, paired median C_A full minus open-z=-2.89198, all 18 negative. Observed-minus-empty full-padding C_A median -.79798, negative 13/18. Therefore V4A's universal 18/18 compression under the specified padded numerical model is not boundary-robust evidence of forest-induced compression. Open-z ignores unknown obstacles outside crop and is a diagnostic, not physical ground truth or a corrected estimator. At 2m the largest-component contrast retains compression tendency, but at 1m open-z it does not; no resolution-robust compression claim. Preserve V4A exact mathematical covariance identity and hypothetical existence results, downgrade general ecological interpretation. The open-z diagnostic does not remove horizontal edge effects or unknown detection.
+
+## Height-count-preserving arrangement reference
+199 shuffles per window, original counts per raw occupied height layer held exactly; preserves no column totals, cleared volumes or post-erosion capacities. Positive observed-minus-null C indicates less compression than reference (not a causal effect, not a calibrated p-value).
+| Boundary | C_A observed-minus-null median / positive | C_L observed-minus-null median / positive | D observed-minus-null median / positive |
+|---|---|---|---|
+| full | +.619 / 15 of 18 | +1.014 / 11 of 11 | +.490 / 9 of 11 |
+| open z | +1.104 / 14 of 18 | +1.656 / 14 of 14 | +.515 / 10 of 14 |
+C_A reference support all 199 draws in all 18 windows. C_L and D require at least 160 valid draws: 11/18 full, 14/18 open-z; min valid draws 1 and 30 respectively; reference comparisons are conditional on support and exclude failures, not imputed as zero. No claim that all windows or actual forests are buffered. C_A observed-minus-null and C_L contrasts suggest observed arrangement buffers compression relative to this randomized occupancy reference, rather than intensifying it. D comparison is weaker and support-dependent. Open-z C_A median of null medians -1.761; C_L -4.737 (14 supported). Medians on different supports cannot be directly subtracted. Actual geometry contributes both clearance filtering and component selection; null does not isolate a single causal mechanism.
+
+Secondary cross-clearance pair beta=0/r0 vs beta=2/r2 shows 6/18 reversals A for both full/open-z at primary 2m; L 10/18 for both, not necessarily the same windows. Empty control has no reversals. Random reference yields lower median signed gaps in most supported windows (A observed-minus-null positive 16/18 full and open-z). At open-z 1m A reversals 5/18, L 7/18. These are modeled hypothetical differences, not observed animals. MixedConifer one window directionally agrees for buffering but fails second-source breadth gate.
+
+## Disposition
+Prioritize the boundary problem rather than more nominal positive mechanisms. Next use measured halo outside scoring crop (calculate distances and components on expanded XY/Z domain, evaluate fixed interior; quantify unsupported external volume and boundary-censored components). Compare physical/flattened coordinates, fixed matched resolution and support; test whether arrangement buffering survives a null preserving both vertical occupancy and horizontal column marginal counts and, separately, a matched cleared-layer profile. Treat all return masks as proxies; no ray-confirmed free space in this source. No calibration to animal flight clearance, no causation, no independent field replication, no new external biological data. Main and batter untouched.

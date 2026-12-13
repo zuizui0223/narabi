@@ -1,0 +1,2597 @@
+{
+  "run": 49079245527,
+  "job": 150970256401,
+  "artifact": 16661143694,
+  "hashes": {
+    "archive_sha256": "1af1e0bd73cd3918168f333c6caecdff720827dedd25658b4a6bb2314953403b",
+    "ledger_sha256": "d3ee7c31bd9a6097f5b1308d0fd7e2b158ed7479cd6a294f2e5a08adea7cb1f6"
+  },
+  "results": {
+    "Megaplot primary:full": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -4.1210058315464355,
+          "median": -2.9636389569620962,
+          "max": -1.8170551332510776,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873163,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -1.955351354259112,
+          "median": -0.7979844796747728,
+          "max": 0.34859934403624315,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 18,
+          "min": -4.588572495927574,
+          "median": -3.5545374218981896,
+          "max": -1.476470707287203,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 18,
+          "min": -0.37249984231605526,
+          "median": 0.6194054991684879,
+          "max": 1.5354917852315153,
+          "positive": 15,
+          "negative": 3,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -5.5777196131359315,
+          "median": -3.846480139492333,
+          "max": -1.704258167149335,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873163,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.412065135848615,
+          "median": -1.6808256622050097,
+          "max": 0.4613963101379883,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 11,
+          "min": -5.9340150739110165,
+          "median": -4.835828911448178,
+          "max": -4.061656626517912,
+          "positive": 0,
+          "negative": 11,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 11,
+          "min": 0.09261848387371341,
+          "median": 1.0135593388718371,
+          "max": 3.6764443717529387,
+          "positive": 11,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 1,
+          "median": 175.5,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -3.5488810605240158,
+          "median": -0.5524096252448321,
+          "max": 0.1127969661017425,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.6645352591003757e-15,
+          "median": 0,
+          "max": 8.881784197001252e-16,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.5488810605240158,
+          "median": -0.5524096252448321,
+          "max": 0.11279696610174517,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 11,
+          "min": -4.469189515260631,
+          "median": -1.0562567451908222,
+          "max": -0.08813837270146596,
+          "positive": 0,
+          "negative": 11,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 11,
+          "min": -0.08155969284163356,
+          "median": 0.49033112153126845,
+          "max": 2.9452710839303498,
+          "positive": 9,
+          "negative": 2,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 1,
+          "median": 175.5,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -1.3893785322542962,
+          "median": 0.46960019039128165,
+          "max": 3.5405431709506985,
+          "positive": 12,
+          "negative": 6,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 2.01421448409566,
+          "median": 2.014214484095662,
+          "max": 2.0142144840956657,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.4035930163499586,
+          "median": -1.5446142937043805,
+          "max": 1.5263286868550328,
+          "positive": 6,
+          "negative": 12,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 18,
+          "min": -2.3089310522289264,
+          "median": -0.7109019083292434,
+          "max": 4.430994357017434,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 18,
+          "min": -0.8904511860667359,
+          "median": 1.0133824563140452,
+          "max": 3.0485505567124496,
+          "positive": 16,
+          "negative": 2,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -2.049502431267655,
+          "median": -0.15728407791885946,
+          "max": 5.900887994887352,
+          "positive": 8,
+          "negative": 10,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 2.01421448409566,
+          "median": 2.014214484095662,
+          "max": 2.0142144840956657,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -4.063716915363317,
+          "median": -2.1714985620145217,
+          "max": 3.88667351079169,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 11,
+          "min": -4.188688137658778,
+          "median": -2.6235063658896784,
+          "max": 1.1574974206980593,
+          "positive": 1,
+          "negative": 10,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 11,
+          "min": -0.9774611277545742,
+          "median": 1.605655977880277,
+          "max": 8.397898568122367,
+          "positive": 9,
+          "negative": 2,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 1,
+          "median": 175.5,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot primary:open_z": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -2.343580935586714,
+          "median": -0.09877821957257227,
+          "max": 2.2405698849240316,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": 2.220446049250313e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -2.3435809355867097,
+          "median": -0.09877821957257005,
+          "max": 2.2405698849240316,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 18,
+          "min": -3.911318466581362,
+          "median": -1.7606464457725313,
+          "max": 3.676162552541875,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 18,
+          "min": -2.276272631456966,
+          "median": 1.1035740201485518,
+          "max": 2.489164175455877,
+          "positive": 14,
+          "negative": 4,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -5.586994496208922,
+          "median": -3.0296273354489895,
+          "max": 1.29349373700556,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -5.586994496208922,
+          "median": -3.029627335448985,
+          "max": 1.29349373700556,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 14,
+          "min": -6.426123714789643,
+          "median": -4.736599775527599,
+          "max": -3.512753234166759,
+          "positive": 0,
+          "negative": 14,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 14,
+          "min": 0.2980722356862149,
+          "median": 1.6555957211306365,
+          "max": 6.603397916839519,
+          "positive": 14,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 30,
+          "median": 198.5,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -7.827564381132953,
+          "median": -1.5156918930115437,
+          "max": 0.24329109809771876,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -4.440892098500626e-15,
+          "median": 0,
+          "max": 2.220446049250313e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -7.827564381132953,
+          "median": -1.5156918930115437,
+          "max": 0.24329109809771654,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 14,
+          "min": -8.865252935901955,
+          "median": -2.681318020810459,
+          "max": -0.35251508780978824,
+          "positive": 0,
+          "negative": 14,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 14,
+          "min": -1.4982469970287964,
+          "median": 0.5147632528704768,
+          "max": 7.238754374699657,
+          "positive": 10,
+          "negative": 4,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 30,
+          "median": 198.5,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -1.1544250496129815,
+          "median": 1.5885675145150184,
+          "max": 5.426057729729617,
+          "positive": 12,
+          "negative": 6,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.0970417227393234,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -4.251466772352302,
+          "median": -1.5084742082243014,
+          "max": 2.3290160069902974,
+          "positive": 7,
+          "negative": 11,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 18,
+          "min": -3.327960399185309,
+          "median": -1.4775979437718108,
+          "max": 6.083777409402755,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 18,
+          "min": -0.974487730328299,
+          "median": 2.1069562620097426,
+          "max": 4.168972687670713,
+          "positive": 16,
+          "negative": 2,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -6.094572772263669,
+          "median": -1.3121406454216722,
+          "max": 7.919013504804024,
+          "positive": 8,
+          "negative": 10,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.097041722739325,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -9.19161449500299,
+          "median": -4.409182368160992,
+          "max": 4.821971782064704,
+          "positive": 6,
+          "negative": 12,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 14,
+          "min": -6.921313100788603,
+          "median": -4.050249543423131,
+          "max": 8.470904047033935,
+          "positive": 3,
+          "negative": 11,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 14,
+          "min": -2.1898857161740857,
+          "median": 1.8736282920594767,
+          "max": 9.196359138979666,
+          "positive": 12,
+          "negative": 2,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 18,
+          "min": 30,
+          "median": 198.5,
+          "max": 199,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot primary:boundary_difference": {
+      "C_A:-2:2": {
+        "n": 18,
+        "min": -4.513321156746478,
+        "median": -2.8919824169695985,
+        "max": -1.0495055119005046,
+        "positive": 0,
+        "negative": 18,
+        "ties": 0
+      },
+      "C_L:-2:2": {
+        "n": 18,
+        "min": -3.050471371397879,
+        "median": -0.721381893422395,
+        "max": 0.9465651452954713,
+        "positive": 4,
+        "negative": 14,
+        "ties": 0
+      },
+      "D:-2:2": {
+        "n": 18,
+        "min": -0.6430296464042831,
+        "median": 1.084720714416987,
+        "max": 5.45988630204195,
+        "positive": 15,
+        "negative": 3,
+        "ties": 0
+      },
+      "cross_A:-2:2": {
+        "n": 18,
+        "min": -2.9885260721443783,
+        "median": -0.9729275956659048,
+        "max": 0.7117202928150812,
+        "positive": 6,
+        "negative": 12,
+        "ties": 0
+      },
+      "cross_L:-2:2": {
+        "n": 18,
+        "min": -7.949379595117856,
+        "median": 0.5043325240650981,
+        "max": 7.155906521725466,
+        "positive": 11,
+        "negative": 7,
+        "ties": 0
+      }
+    },
+    "Megaplot first:full": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -3.433816380205139,
+          "median": -2.611706154834159,
+          "max": -1.8700533158665766,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873163,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -1.2681619029178157,
+          "median": -0.4460516775468357,
+          "max": 0.29560116142073967,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -4.964910131134896,
+          "median": -2.7362402940667314,
+          "max": -2.2374504682692864,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873163,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -2.7992556538475775,
+          "median": -0.570585816779408,
+          "max": -0.07179599098196299,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -2.9708541624960194,
+          "median": -0.02627932173869052,
+          "max": 0.121789729649878,
+          "positive": 6,
+          "negative": 12,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.6645352591003757e-15,
+          "median": 0,
+          "max": 8.881784197001252e-16,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -2.9708541624960203,
+          "median": -0.02627932173869052,
+          "max": 0.12178972964988066,
+          "positive": 6,
+          "negative": 12,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -0.27427403675187256,
+          "median": 0.8209167560898034,
+          "max": 2.866601644278627,
+          "positive": 16,
+          "negative": 2,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 2.01421448409566,
+          "median": 2.014214484095662,
+          "max": 2.0142144840956657,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -2.288488520847535,
+          "median": -1.1932977280058588,
+          "max": 0.8523871601829613,
+          "positive": 1,
+          "negative": 17,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -3.023069372537739,
+          "median": 0.6002793621153801,
+          "max": 4.277114954197721,
+          "positive": 12,
+          "negative": 6,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 2.01421448409566,
+          "median": 2.014214484095662,
+          "max": 2.0142144840956657,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -5.037283856633401,
+          "median": -1.413935121980282,
+          "max": 2.262900470102055,
+          "positive": 1,
+          "negative": 17,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot first:open_z": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -1.9505254173482145,
+          "median": -1.0855104452939894,
+          "max": 1.0310141808695816,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": 2.220446049250313e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -1.95052541734821,
+          "median": -1.085510445293985,
+          "max": 1.0310141808695816,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -3.5413724426288233,
+          "median": -1.5513122754609021,
+          "max": 1.0182553754206214,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.5413724426288233,
+          "median": -1.5513122754608977,
+          "max": 1.0182553754206214,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -4.491219883106874,
+          "median": -0.1686933689233927,
+          "max": 0.0567825414480605,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -4.440892098500626e-15,
+          "median": 0,
+          "max": 2.220446049250313e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -4.491219883106874,
+          "median": -0.1686933689233927,
+          "max": 0.05678254144805828,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -0.16271992616029518,
+          "median": 0.830223802583358,
+          "max": 4.434771658995253,
+          "positive": 16,
+          "negative": 2,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.0970417227393234,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.259761648899615,
+          "median": -2.2668179201559617,
+          "max": 1.3377299362559292,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -2.5591686404282554,
+          "median": 0.27168172564909443,
+          "max": 4.5250444668973895,
+          "positive": 11,
+          "negative": 7,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.097041722739325,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -5.656210363167576,
+          "median": -2.8253599970902252,
+          "max": 1.428002744158066,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot first:boundary_difference": {
+      "C_A:-2:2": {
+        "n": 18,
+        "min": -3.250265372584087,
+        "median": -1.8604353262577837,
+        "max": -0.9427770002213354,
+        "positive": 0,
+        "negative": 18,
+        "ties": 0
+      },
+      "C_L:-2:2": {
+        "n": 18,
+        "min": -5.832775232716112,
+        "median": -1.1001114504455944,
+        "max": -0.5916294194344598,
+        "positive": 0,
+        "negative": 18,
+        "ties": 0
+      },
+      "D:-2:2": {
+        "n": 18,
+        "min": -2.994478637827024,
+        "median": 0.17106974703622135,
+        "max": 2.6586359531496266,
+        "positive": 15,
+        "negative": 3,
+        "ties": 0
+      },
+      "cross_A:-2:2": {
+        "n": 18,
+        "min": -1.8677049780309016,
+        "median": -0.3903585942522314,
+        "max": 0.48490366954875963,
+        "positive": 8,
+        "negative": 10,
+        "ties": 0
+      },
+      "cross_L:-2:2": {
+        "n": 18,
+        "min": -6.546499416333491,
+        "median": 0.4632240033815965,
+        "max": 1.453072943423922,
+        "positive": 12,
+        "negative": 6,
+        "ties": 0
+      }
+    },
+    "Megaplot one_m:full": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -3.825345632417796,
+          "median": -2.812475538849136,
+          "max": -1.4552826354269255,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873243,
+          "max": -2.1656544772873145,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -1.6596911551304716,
+          "median": -0.6468210615618115,
+          "max": 0.7103718418603944,
+          "positive": 8,
+          "negative": 10,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -4.144538143088771,
+          "median": -3.045493379921994,
+          "max": -1.513242328711396,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873243,
+          "max": -2.1656544772873145,
+          "positive": 0,
+          "negative": 18,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -1.9788836658014466,
+          "median": -0.8798389026346694,
+          "max": 0.6524121485759238,
+          "positive": 7,
+          "negative": 11,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -0.8093741922122,
+          "median": -0.11393036646631505,
+          "max": 0.026003592013169596,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -5.329070518200751e-15,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -0.8093741922122,
+          "median": -0.11393036646631505,
+          "max": 0.026003592013169596,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -1.5506386367765856,
+          "median": 0.7014768869432081,
+          "max": 3.627599521207645,
+          "positive": 12,
+          "negative": 6,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 2.039193671574604,
+          "median": 2.039193671574604,
+          "max": 2.039193671574606,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.5898323083511894,
+          "median": -1.3377167846313958,
+          "max": 1.588405849633041,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -1.9454372255376307,
+          "median": 0.44398425909943695,
+          "max": 4.184435874775665,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 2.0391936715746017,
+          "median": 2.039193671574604,
+          "max": 2.039193671574606,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.9846308971122344,
+          "median": -1.595209412475167,
+          "max": 2.145242203201061,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot one_m:open_z": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -1.85458186358844,
+          "median": 0.3565003182404197,
+          "max": 2.240407596264007,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -2.220446049250313e-15,
+          "median": 0,
+          "max": 3.3306690738754696e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -1.85458186358844,
+          "median": 0.3565003182404197,
+          "max": 2.240407596264009,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -3.462918525554483,
+          "median": 0.24611747025291786,
+          "max": 2.339822712382722,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -5.551115123125783e-15,
+          "median": 0,
+          "max": 3.3306690738754696e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.462918525554483,
+          "median": 0.24611747025291786,
+          "max": 2.339822712382724,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -1.9317002955067655,
+          "median": -0.08323629240272024,
+          "max": 0.09941511611871512,
+          "positive": 6,
+          "negative": 12,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": -7.771561172376096e-15,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 18
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -1.9317002955067655,
+          "median": -0.08323629240272024,
+          "max": 0.09941511611871512,
+          "positive": 6,
+          "negative": 12,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -0.626525662133347,
+          "median": 1.8882895281290268,
+          "max": 5.023922003072256,
+          "positive": 13,
+          "negative": 5,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 3.1220209102182617,
+          "median": 3.122020910218266,
+          "max": 3.122020910218266,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -3.7485465723516134,
+          "median": -1.2337313820892393,
+          "max": 1.9019010928539943,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 18,
+          "min": -2.77453572305302,
+          "median": 1.845424123493475,
+          "max": 5.150772974214217,
+          "positive": 11,
+          "negative": 7,
+          "ties": 0
+        },
+        "empty": {
+          "n": 18,
+          "min": 3.1220209102182594,
+          "median": 3.122020910218266,
+          "max": 3.122020910218266,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 18,
+          "min": -5.896556633271286,
+          "median": -1.2765967867247912,
+          "max": 2.028752063995955,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot one_m:boundary_difference": {
+      "C_A:-2:2": {
+        "n": 18,
+        "min": -3.695690231690932,
+        "median": -2.7490660142119454,
+        "max": -1.4633277370707565,
+        "positive": 0,
+        "negative": 18,
+        "ties": 0
+      },
+      "C_L:-2:2": {
+        "n": 18,
+        "min": -3.9229666562912247,
+        "median": -2.7699055272599886,
+        "max": -0.6816196175342877,
+        "positive": 0,
+        "negative": 18,
+        "ties": 0
+      },
+      "D:-2:2": {
+        "n": 18,
+        "min": -0.7421461633763682,
+        "median": -0.006504842443208481,
+        "max": 1.6125077848357905,
+        "positive": 8,
+        "negative": 10,
+        "ties": 0
+      },
+      "cross_A:-2:2": {
+        "n": 18,
+        "min": -2.0106148993832806,
+        "median": -1.0545824126537964,
+        "max": 0.17177768462566467,
+        "positive": 2,
+        "negative": 16,
+        "ties": 0
+      },
+      "cross_L:-2:2": {
+        "n": 18,
+        "min": -2.046819834763758,
+        "median": -1.0036139197673142,
+        "max": 0.8290984975153892,
+        "positive": 4,
+        "negative": 14,
+        "ties": 0
+      }
+    },
+    "MixedConifer primary:full": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -3.4270844978159687,
+          "median": -3.4270844978159687,
+          "max": -3.4270844978159687,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -2.1656544772873234,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873234,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -1.2614300205286453,
+          "median": -1.2614300205286453,
+          "max": -1.2614300205286453,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -5.353402630949136,
+          "median": -5.353402630949136,
+          "max": -5.353402630949136,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 1.926318133133167,
+          "median": 1.926318133133167,
+          "max": 1.926318133133167,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -4.402328839762227,
+          "median": -4.402328839762227,
+          "max": -4.402328839762227,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -2.1656544772873234,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873234,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.2366743624749033,
+          "median": -2.2366743624749033,
+          "max": -2.2366743624749033,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -6.259451316608402,
+          "median": -6.259451316608402,
+          "max": -6.259451316608402,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 1.8571224768461754,
+          "median": 1.8571224768461754,
+          "max": 1.8571224768461754,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 198,
+          "median": 198,
+          "max": 198,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.975244341946258,
+          "median": -0.975244341946258,
+          "max": -0.975244341946258,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.975244341946258,
+          "median": -0.975244341946258,
+          "max": -0.975244341946258,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -0.902462043506326,
+          "median": -0.902462043506326,
+          "max": -0.902462043506326,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": -0.072782298439932,
+          "median": -0.072782298439932,
+          "max": -0.072782298439932,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 198,
+          "median": 198,
+          "max": 198,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.21714860205035325,
+          "median": -0.21714860205035325,
+          "max": -0.21714860205035325,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 2.014214484095662,
+          "median": 2.014214484095662,
+          "max": 2.014214484095662,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.2313630861460156,
+          "median": -2.2313630861460156,
+          "max": -2.2313630861460156,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -3.237869836687789,
+          "median": -3.237869836687789,
+          "max": -3.237869836687789,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 3.0207212346374357,
+          "median": 3.0207212346374357,
+          "max": 3.0207212346374357,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -1.3980583222852483,
+          "median": -1.3980583222852483,
+          "max": -1.3980583222852483,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 2.014214484095662,
+          "median": 2.014214484095662,
+          "max": 2.014214484095662,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -3.4122728063809102,
+          "median": -3.4122728063809102,
+          "max": -3.4122728063809102,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -4.425033664196167,
+          "median": -4.425033664196167,
+          "max": -4.425033664196167,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 3.0269753419109193,
+          "median": 3.0269753419109193,
+          "max": 3.0269753419109193,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 198,
+          "median": 198,
+          "max": 198,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer primary:open_z": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.15113546298205272,
+          "median": -0.15113546298205272,
+          "max": -0.15113546298205272,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": -4.440892098500626e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.15113546298204827,
+          "median": -0.15113546298204827,
+          "max": -0.15113546298204827,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -2.0955302162167126,
+          "median": -2.0955302162167126,
+          "max": -2.0955302162167126,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 1.94439475323466,
+          "median": 1.94439475323466,
+          "max": 1.94439475323466,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -2.847574227467482,
+          "median": -2.847574227467482,
+          "max": -2.847574227467482,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": -4.440892098500626e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.8475742274674776,
+          "median": -2.8475742274674776,
+          "max": -2.8475742274674776,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -5.958620679712599,
+          "median": -5.958620679712599,
+          "max": -5.958620679712599,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 3.111046452245117,
+          "median": 3.111046452245117,
+          "max": 3.111046452245117,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -2.6964387644854293,
+          "median": -2.6964387644854293,
+          "max": -2.6964387644854293,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.6964387644854293,
+          "median": -2.6964387644854293,
+          "max": -2.6964387644854293,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -3.885301250515111,
+          "median": -3.885301250515111,
+          "max": -3.885301250515111,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 1.1888624860296817,
+          "median": 1.1888624860296817,
+          "max": 1.1888624860296817,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": 1.8525045451275246,
+          "median": 1.8525045451275246,
+          "max": 1.8525045451275246,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.09704172273932,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -1.2445371776117953,
+          "median": -1.2445371776117953,
+          "max": -1.2445371776117953,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -1.191306291265739,
+          "median": -1.191306291265739,
+          "max": -1.191306291265739,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 3.0438108363932637,
+          "median": 3.0438108363932637,
+          "max": 3.0438108363932637,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -1.3079704648836765,
+          "median": -1.3079704648836765,
+          "max": -1.3079704648836765,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.09704172273932,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -4.405012187622996,
+          "median": -4.405012187622996,
+          "max": -4.405012187622996,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "null_medians": {
+          "n": 1,
+          "min": -5.544495060927436,
+          "median": -5.544495060927436,
+          "max": -5.544495060927436,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "obs_minus_null": {
+          "n": 1,
+          "min": 4.236524596043759,
+          "median": 4.236524596043759,
+          "max": 4.236524596043759,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "null_draw_support": {
+          "n": 1,
+          "min": 199,
+          "median": 199,
+          "max": 199,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer primary:boundary_difference": {
+      "C_A:-2:2": {
+        "n": 1,
+        "min": -3.275949034833916,
+        "median": -3.275949034833916,
+        "max": -3.275949034833916,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "C_L:-2:2": {
+        "n": 1,
+        "min": -1.5547546122947447,
+        "median": -1.5547546122947447,
+        "max": -1.5547546122947447,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "D:-2:2": {
+        "n": 1,
+        "min": 1.7211944225391713,
+        "median": 1.7211944225391713,
+        "max": 1.7211944225391713,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "cross_A:-2:2": {
+        "n": 1,
+        "min": -2.0696531471778776,
+        "median": -2.0696531471778776,
+        "max": -2.0696531471778776,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "cross_L:-2:2": {
+        "n": 1,
+        "min": -0.09008785740157177,
+        "median": -0.09008785740157177,
+        "max": -0.09008785740157177,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      }
+    },
+    "MixedConifer first:full": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -3.4270844978159687,
+          "median": -3.4270844978159687,
+          "max": -3.4270844978159687,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -2.1656544772873234,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873234,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -1.2614300205286453,
+          "median": -1.2614300205286453,
+          "max": -1.2614300205286453,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -4.402328839762227,
+          "median": -4.402328839762227,
+          "max": -4.402328839762227,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -2.1656544772873234,
+          "median": -2.1656544772873234,
+          "max": -2.1656544772873234,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.2366743624749033,
+          "median": -2.2366743624749033,
+          "max": -2.2366743624749033,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.975244341946258,
+          "median": -0.975244341946258,
+          "max": -0.975244341946258,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.975244341946258,
+          "median": -0.975244341946258,
+          "max": -0.975244341946258,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.21714860205035325,
+          "median": -0.21714860205035325,
+          "max": -0.21714860205035325,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 2.014214484095662,
+          "median": 2.014214484095662,
+          "max": 2.014214484095662,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.2313630861460156,
+          "median": -2.2313630861460156,
+          "max": -2.2313630861460156,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -1.3980583222852483,
+          "median": -1.3980583222852483,
+          "max": -1.3980583222852483,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 2.014214484095662,
+          "median": 2.014214484095662,
+          "max": 2.014214484095662,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -3.4122728063809102,
+          "median": -3.4122728063809102,
+          "max": -3.4122728063809102,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer first:open_z": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.15113546298205272,
+          "median": -0.15113546298205272,
+          "max": -0.15113546298205272,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": -4.440892098500626e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.15113546298204827,
+          "median": -0.15113546298204827,
+          "max": -0.15113546298204827,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -2.847574227467482,
+          "median": -2.847574227467482,
+          "max": -2.847574227467482,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -4.440892098500626e-15,
+          "median": -4.440892098500626e-15,
+          "max": -4.440892098500626e-15,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.8475742274674776,
+          "median": -2.8475742274674776,
+          "max": -2.8475742274674776,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -2.6964387644854293,
+          "median": -2.6964387644854293,
+          "max": -2.6964387644854293,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.6964387644854293,
+          "median": -2.6964387644854293,
+          "max": -2.6964387644854293,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": 1.8525045451275246,
+          "median": 1.8525045451275246,
+          "max": 1.8525045451275246,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.09704172273932,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -1.2445371776117953,
+          "median": -1.2445371776117953,
+          "max": -1.2445371776117953,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -1.3079704648836765,
+          "median": -1.3079704648836765,
+          "max": -1.3079704648836765,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 3.09704172273932,
+          "median": 3.09704172273932,
+          "max": 3.09704172273932,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -4.405012187622996,
+          "median": -4.405012187622996,
+          "max": -4.405012187622996,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer first:boundary_difference": {
+      "C_A:-2:2": {
+        "n": 1,
+        "min": -3.275949034833916,
+        "median": -3.275949034833916,
+        "max": -3.275949034833916,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "C_L:-2:2": {
+        "n": 1,
+        "min": -1.5547546122947447,
+        "median": -1.5547546122947447,
+        "max": -1.5547546122947447,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "D:-2:2": {
+        "n": 1,
+        "min": 1.7211944225391713,
+        "median": 1.7211944225391713,
+        "max": 1.7211944225391713,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0
+      },
+      "cross_A:-2:2": {
+        "n": 1,
+        "min": -2.0696531471778776,
+        "median": -2.0696531471778776,
+        "max": -2.0696531471778776,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "cross_L:-2:2": {
+        "n": 1,
+        "min": -0.09008785740157177,
+        "median": -0.09008785740157177,
+        "max": -0.09008785740157177,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      }
+    },
+    "MixedConifer one_m:full": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -2.536158695001979,
+          "median": -2.536158695001979,
+          "max": -2.536158695001979,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873243,
+          "max": -2.1656544772873243,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.3705042177146547,
+          "median": -0.3705042177146547,
+          "max": -0.3705042177146547,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -2.959299334243158,
+          "median": -2.959299334243158,
+          "max": -2.959299334243158,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": -2.1656544772873243,
+          "median": -2.1656544772873243,
+          "max": -2.1656544772873243,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.7936448569558339,
+          "median": -0.7936448569558339,
+          "max": -0.7936448569558339,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.4231406392411792,
+          "median": -0.4231406392411792,
+          "max": -0.4231406392411792,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.4231406392411792,
+          "median": -0.4231406392411792,
+          "max": -0.4231406392411792,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": 0.012490379353807812,
+          "median": 0.012490379353807812,
+          "max": 0.012490379353807812,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 2.039193671574604,
+          "median": 2.039193671574604,
+          "max": 2.039193671574604,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.0267032922207964,
+          "median": -2.0267032922207964,
+          "max": -2.0267032922207964,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.55255135576883,
+          "median": -0.55255135576883,
+          "max": -0.55255135576883,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 2.039193671574604,
+          "median": 2.039193671574604,
+          "max": 2.039193671574604,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -2.5917450273434337,
+          "median": -2.5917450273434337,
+          "max": -2.5917450273434337,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer one_m:open_z": {
+      "C_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": 0.582411553489971,
+          "median": 0.582411553489971,
+          "max": 0.582411553489971,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": 0.582411553489971,
+          "median": 0.582411553489971,
+          "max": 0.582411553489971,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "C_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": 0.5539676681525685,
+          "median": 0.5539676681525685,
+          "max": 0.5539676681525685,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": 0.5539676681525685,
+          "median": 0.5539676681525685,
+          "max": 0.5539676681525685,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "D:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": -0.028443885337402497,
+          "median": -0.028443885337402497,
+          "max": -0.028443885337402497,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 0,
+          "median": 0,
+          "max": 0,
+          "positive": 0,
+          "negative": 0,
+          "ties": 1
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -0.028443885337402497,
+          "median": -0.028443885337402497,
+          "max": -0.028443885337402497,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_A:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": 1.962692257676476,
+          "median": 1.962692257676476,
+          "max": 1.962692257676476,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 3.122020910218266,
+          "median": 3.122020910218266,
+          "max": 3.122020910218266,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -1.15932865254179,
+          "median": -1.15932865254179,
+          "max": -1.15932865254179,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "cross_L:-2:2": {
+        "observed": {
+          "n": 1,
+          "min": 1.9081168472222831,
+          "median": 1.9081168472222831,
+          "max": 1.9081168472222831,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "empty": {
+          "n": 1,
+          "min": 3.122020910218266,
+          "median": 3.122020910218266,
+          "max": 3.122020910218266,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "observed_minus_empty": {
+          "n": 1,
+          "min": -1.213904062995983,
+          "median": -1.213904062995983,
+          "max": -1.213904062995983,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer one_m:boundary_difference": {
+      "C_A:-2:2": {
+        "n": 1,
+        "min": -3.1185702484919497,
+        "median": -3.1185702484919497,
+        "max": -3.1185702484919497,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "C_L:-2:2": {
+        "n": 1,
+        "min": -3.5132670023957266,
+        "median": -3.5132670023957266,
+        "max": -3.5132670023957266,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "D:-2:2": {
+        "n": 1,
+        "min": -0.3946967539037767,
+        "median": -0.3946967539037767,
+        "max": -0.3946967539037767,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "cross_A:-2:2": {
+        "n": 1,
+        "min": -1.9502018783226682,
+        "median": -1.9502018783226682,
+        "max": -1.9502018783226682,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      },
+      "cross_L:-2:2": {
+        "n": 1,
+        "min": -2.460668202991113,
+        "median": -2.460668202991113,
+        "max": -2.460668202991113,
+        "positive": 0,
+        "negative": 1,
+        "ties": 0
+      }
+    }
+  }
+}
