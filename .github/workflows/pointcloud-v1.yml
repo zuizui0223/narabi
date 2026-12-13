@@ -1,0 +1,36 @@
+name: V1 point-cloud coordinate and geometry pilot
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/**','.github/workflows/pointcloud-v1.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pandas pyproj requests 'laspy[lazrs]'
+      - run: python prospective/pointcloud_vertical/test_metrics.py
+      - name: Retrieve exact G9 archive and run bounded source pilot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16286967627/zip > intake/g9-source.zip
+          python prospective/pointcloud_vertical/pilot.py intake/g9-source.zip
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v1-receipts
+          path: results/pointcloud_v1/
+          if-no-files-found: warn
