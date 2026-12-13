@@ -1,0 +1,230 @@
+{
+  "run": 49057821918,
+  "artifact": 16652361767,
+  "sources": {
+    "Megaplot": {
+      "url": "https://raw.githubusercontent.com/r-lidar/lidR/master/inst/extdata/Megaplot.laz",
+      "source": {
+        "bytes": 369533,
+        "sha256": "e6526a427e3a7554dc7fd9df13900b8365b2136c6ff219a9fc130844c853a627",
+        "verified": "git:c63c63d317fc728e7bfe6608d0338cb9651a3dfb"
+      },
+      "summary": {
+        "attempted": 20,
+        "admitted": 18,
+        "engineering_gate": true,
+        "primary": {
+          "n": 18,
+          "median": 0.11725,
+          "min": 0.015,
+          "max": 0.2438961038961039
+        },
+        "null_delta": {
+          "n": 18,
+          "median": 0.09368817204301075,
+          "min": 0.013,
+          "max": 0.17584415584415583
+        },
+        "null_positive": 18,
+        "null_negative": 0,
+        "null_ties": 0,
+        "threshold_sensitivity": {
+          "0": {
+            "n": 18,
+            "median": 0.6919520202020202,
+            "min": 0.59925,
+            "max": 0.7981818181818182
+          },
+          "2": {
+            "n": 18,
+            "median": 0.11725,
+            "min": 0.015,
+            "max": 0.2438961038961039
+          },
+          "4": {
+            "n": 18,
+            "median": 0.0045,
+            "min": 0.00025,
+            "max": 0.04753246753246753
+          }
+        },
+        "span_counts": {
+          "0": [
+            18,
+            18,
+            18
+          ],
+          "2": [
+            0,
+            0,
+            0
+          ],
+          "4": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_H95": {
+          "n": 94,
+          "median": 0.07758467741935485,
+          "min": 0,
+          "max": 0.22889610389610388
+        },
+        "other_H95": {
+          "n": 59,
+          "median": 0.0673961038961039,
+          "min": 0.000999999999999987,
+          "max": 0.2158961038961039
+        },
+        "first_abs_delta": {
+          "n": 18,
+          "median": 0.225,
+          "min": 0.0012626262626262708,
+          "max": 0.29625
+        },
+        "one_m_abs_delta": {
+          "n": 18,
+          "median": 0.1060625,
+          "min": 0.0285669191919192,
+          "max": 0.1513817480719794
+        },
+        "half_return_abs_delta": {
+          "n": 18,
+          "median": 0.081,
+          "min": 0.016540404040404036,
+          "max": 0.137625
+        },
+        "classified_support": 0,
+        "distance_original": {
+          "n": 18,
+          "median": 1.7330925332101887,
+          "min": 1.4381411603315868,
+          "max": 2.7773188488858027
+        },
+        "distance_flat_vs_original": {
+          "n": 18,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "unit_verified": {
+          "xy": true,
+          "z": false
+        }
+      }
+    },
+    "MixedConifer": {
+      "url": "https://raw.githubusercontent.com/r-lidar/lidR/master/inst/extdata/MixedConifer.laz",
+      "source": {
+        "bytes": 266595,
+        "sha256": "b7af31a4cf752044e493c3620d4f4301aa41553dd840502569f2f110ad876eb3",
+        "verified": "git:4dd67faeb32edb3ab9a4e52802e4fba041fb7420"
+      },
+      "summary": {
+        "attempted": 1,
+        "admitted": 1,
+        "engineering_gate": false,
+        "primary": {
+          "n": 1,
+          "median": 0.1275,
+          "min": 0.1275,
+          "max": 0.1275
+        },
+        "null_delta": {
+          "n": 1,
+          "median": 0.10825,
+          "min": 0.10825,
+          "max": 0.10825
+        },
+        "null_positive": 1,
+        "null_negative": 0,
+        "null_ties": 0,
+        "threshold_sensitivity": {
+          "0": {
+            "n": 1,
+            "median": 0.647,
+            "min": 0.647,
+            "max": 0.647
+          },
+          "2": {
+            "n": 1,
+            "median": 0.1275,
+            "min": 0.1275,
+            "max": 0.1275
+          },
+          "4": {
+            "n": 1,
+            "median": 0.00925,
+            "min": 0.00925,
+            "max": 0.00925
+          }
+        },
+        "span_counts": {
+          "0": [
+            1,
+            1,
+            1
+          ],
+          "2": [
+            0,
+            0,
+            0
+          ],
+          "4": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_H95": {
+          "n": 0,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "other_H95": {
+          "n": 0,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "first_abs_delta": {
+          "n": 1,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "one_m_abs_delta": {
+          "n": 1,
+          "median": 0.085625,
+          "min": 0.085625,
+          "max": 0.085625
+        },
+        "half_return_abs_delta": {
+          "n": 1,
+          "median": 0.046749999999999986,
+          "min": 0.046749999999999986,
+          "max": 0.046749999999999986
+        },
+        "classified_support": 0,
+        "distance_original": {
+          "n": 1,
+          "median": 1.6681024487689935,
+          "min": 1.6681024487689935,
+          "max": 1.6681024487689935
+        },
+        "distance_flat_vs_original": {
+          "n": 1,
+          "median": 0.005829542561310297,
+          "min": 0.005829542561310297,
+          "max": 0.005829542561310297
+        },
+        "unit_verified": {
+          "xy": true,
+          "z": false
+        }
+      }
+    }
+  }
+}
