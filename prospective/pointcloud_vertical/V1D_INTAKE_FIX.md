@@ -1,0 +1,2 @@
+# V1D intake correction
+Initial run 49056746407 stopped before downloading or scoring because record description abbreviated allhabitat.csv but actual manifest filename is 04_allhabitat.csv. Public record https://zenodo.org/records/10077040 lists fixed MD5 5e1bfbd29d881c09e0b5bf2f38dbd2f7 and README 789f97b5e33ac1ecb02fda71ec4745ba. Correct exact filename and verify both; no changes to endpoints, thresholds or support gates.

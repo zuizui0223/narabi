@@ -69,7 +69,8 @@ def arm(groups,primary,width):
 def main():
     u="https://zenodo.org/api/records/10077040";rr=requests.get(u,timeout=(10,30));rr.raise_for_status();j=rr.json()
     if j["metadata"].get("access_right")!="open":raise ValueError("not open")
-    b,receipt=getfile(j,"allhabitat.csv");readme,rr=getfile(j,"00_README.txt")
+    b,receipt=getfile(j,"04_allhabitat.csv");readme,rr=getfile(j,"00_README.txt")
+    assert hashlib.md5(b).hexdigest()=="5e1bfbd29d881c09e0b5bf2f38dbd2f7" and hashlib.md5(readme).hexdigest()=="789f97b5e33ac1ecb02fda71ec4745ba"
     (OUT/"SOURCE_RECEIPT.json").write_text(json.dumps(dict(record=10077040,doi=j.get("doi"),license=j["metadata"].get("license"),files=[receipt,rr]),indent=2)+"\n")
     d=pd.read_csv(io.BytesIO(b));d.columns=d.columns.str.strip()
     required=["Year","Fragment","Point","CanopyHeight"]+BANDS
