@@ -1,0 +1,558 @@
+{
+  "run": 49057133605,
+  "artifact": 16651253902,
+  "arms": {
+    "USA_min5_lambda0.01": {
+      "support": {
+        "sites": 5,
+        "pairs": 25,
+        "species": 10,
+        "site_contrasts": 5,
+        "panels": 51,
+        "records_in_panels": 1192
+      },
+      "gate": true,
+      "loss": {
+        "N": 0.565293765431209,
+        "M": 0.5461372723316182,
+        "Q": 0.6124129355467522,
+        "R": 0.5480600215782641
+      },
+      "M_direction": 0.7219047619047619,
+      "observed_rank": {
+        "n": 27,
+        "mean": 0.8148148148148148
+      },
+      "comparisons": {
+        "M_vs_N": {
+          "gain": 0.019156493099590704,
+          "site_fraction": 0.6,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": -0.008067793897893805,
+            "Ellis Hollow Road, Ithaca, New York": -0.05352285123293592,
+            "Forest Park": 0.009430113034251453,
+            "Moose River Plains, New York": 0.09237837299156611,
+            "Ringwood Road, Ithaca, New York": 0.055564624602965684
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 7,
+              "min": 0.001880560403864122
+            }
+          },
+          "positive_gate": false
+        },
+        "Q_vs_M": {
+          "gain": -0.06627566321513398,
+          "site_fraction": 0.4,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": -0.007980092837390096,
+            "Ellis Hollow Road, Ithaca, New York": -0.32105168199617795,
+            "Forest Park": -0.010357992027658525,
+            "Moose River Plains, New York": 0.001109969575774768,
+            "Ringwood Road, Ithaca, New York": 0.006901481209781891
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 7,
+              "min": -0.08258627571346042
+            }
+          },
+          "positive_gate": false
+        },
+        "R_vs_M": {
+          "gain": -0.001922749246645822,
+          "site_fraction": 0.4,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": 0.021480096150703565,
+            "Ellis Hollow Road, Ithaca, New York": 0.07333829881964346,
+            "Forest Park": -0.01981642823947638,
+            "Moose River Plains, New York": -0.0676403365464,
+            "Ringwood Road, Ithaca, New York": -0.016975376417699754
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 7,
+              "min": -0.021961241951255324
+            }
+          },
+          "positive_gate": false
+        }
+      },
+      "boundary": {
+        "M": 0,
+        "Q": 0,
+        "R": 0
+      }
+    },
+    "USA_min3_lambda0.01": {
+      "support": {
+        "sites": 6,
+        "pairs": 46,
+        "species": 14,
+        "site_contrasts": 8,
+        "panels": 94,
+        "records_in_panels": 1874
+      },
+      "gate": true,
+      "loss": {
+        "N": 0.5385747651541865,
+        "M": 0.5260169903657498,
+        "Q": 0.6526896511746968,
+        "R": 0.5946342641014158
+      },
+      "M_direction": 0.6558823529411765,
+      "observed_rank": {
+        "n": 50,
+        "mean": 0.74
+      },
+      "comparisons": {
+        "M_vs_N": {
+          "gain": 0.012557774788436643,
+          "site_fraction": 0.5,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": -0.008067793897893805,
+            "Ellis Hollow Road, Ithaca, New York": -0.08338536421910685,
+            "Forest Park": -0.18787191765985156,
+            "Moose River Plains, New York": 0.08310140481811672,
+            "Ringwood Road, Ithaca, New York": 0.05691154848313242,
+            "Shindagin Hollow State Forest": 0.21465877120622295
+          },
+          "deletions": {
+            "site": {
+              "n": 6,
+              "min": -0.02786242449512062
+            },
+            "species": {
+              "n": 14,
+              "min": -0.039787645944330055
+            }
+          },
+          "positive_gate": false
+        },
+        "Q_vs_M": {
+          "gain": -0.12667266080894699,
+          "site_fraction": 0.3333333333333333,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": -0.007980092837390096,
+            "Ellis Hollow Road, Ithaca, New York": -0.34578659541530893,
+            "Forest Park": -0.4125851620319286,
+            "Moose River Plains, New York": 0.008223103422141309,
+            "Ringwood Road, Ithaca, New York": -0.007787771452059587,
+            "Shindagin Hollow State Forest": 0.005880553460863969
+          },
+          "deletions": {
+            "site": {
+              "n": 6,
+              "min": -0.15365181365516464
+            },
+            "species": {
+              "n": 14,
+              "min": -0.19129118655142346
+            }
+          },
+          "positive_gate": false
+        },
+        "R_vs_M": {
+          "gain": -0.06861727373566595,
+          "site_fraction": 0.5,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": 0.021480096150703565,
+            "Ellis Hollow Road, Ithaca, New York": 0.09535774074050382,
+            "Forest Park": 0.1477097312226007,
+            "Moose River Plains, New York": -0.06809811431412295,
+            "Ringwood Road, Ithaca, New York": -0.03218698400046598,
+            "Shindagin Hollow State Forest": -0.5759661122132149
+          },
+          "deletions": {
+            "site": {
+              "n": 6,
+              "min": -0.11188267472731928
+            },
+            "species": {
+              "n": 14,
+              "min": -0.09784863953659968
+            }
+          },
+          "positive_gate": false
+        }
+      },
+      "boundary": {
+        "M": 0,
+        "Q": 0,
+        "R": 0
+      }
+    },
+    "USA_min5_lambda0.1": {
+      "support": {
+        "sites": 5,
+        "pairs": 25,
+        "species": 10,
+        "site_contrasts": 5,
+        "panels": 51,
+        "records_in_panels": 1192
+      },
+      "gate": true,
+      "loss": {
+        "N": 0.565293765431209,
+        "M": 0.5417304628238397,
+        "Q": 0.5607650156442823,
+        "R": 0.5597534772648687
+      },
+      "M_direction": 0.7219047619047619,
+      "observed_rank": {
+        "n": 27,
+        "mean": 0.8148148148148148
+      },
+      "comparisons": {
+        "M_vs_N": {
+          "gain": 0.023563302607369146,
+          "site_fraction": 0.8,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": -0.004517325721741017,
+            "Ellis Hollow Road, Ithaca, New York": 0.015858582312149108,
+            "Forest Park": 0.01407180833638666,
+            "Moose River Plains, New York": 0.05585499728093577,
+            "Ringwood Road, Ithaca, New York": 0.036548450829115224
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 7,
+              "min": 0.014798986532730467
+            }
+          },
+          "positive_gate": false
+        },
+        "Q_vs_M": {
+          "gain": -0.019034552820442432,
+          "site_fraction": 0.6,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": 0.0006159761567009481,
+            "Ellis Hollow Road, Ithaca, New York": -0.11045235522110015,
+            "Forest Park": -0.001357185287264917,
+            "Moose River Plains, New York": 0.005466432345707058,
+            "Ringwood Road, Ithaca, New York": 0.01055436790374491
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 7,
+              "min": -0.027185194291974836
+            }
+          },
+          "positive_gate": false
+        },
+        "R_vs_M": {
+          "gain": -0.018023014441028877,
+          "site_fraction": 0.2,
+          "site_gain": {
+            "Cornell Lab of Ornithology, Ithaca, New York": 0.007520200862965343,
+            "Ellis Hollow Road, Ithaca, New York": -0.00711378785785946,
+            "Forest Park": -0.015001951426823257,
+            "Moose River Plains, New York": -0.0501745877443735,
+            "Ringwood Road, Ithaca, New York": -0.025344946039053514
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 7,
+              "min": -0.031606016039655314
+            }
+          },
+          "positive_gate": false
+        }
+      },
+      "boundary": {
+        "M": 0,
+        "Q": 0,
+        "R": 0
+      }
+    },
+    "Ecuador_min5_lambda0.01": {
+      "support": {
+        "sites": 2,
+        "pairs": 1,
+        "species": 2,
+        "site_contrasts": 1,
+        "panels": 2,
+        "records_in_panels": 35
+      },
+      "gate": false,
+      "loss": {
+        "N": 0.5653970375557602,
+        "M": 0.35694391701536754,
+        "Q": 0.36524802953201707,
+        "R": 0.5502090942659755
+      },
+      "M_direction": 1,
+      "observed_rank": {
+        "n": 1,
+        "mean": 1
+      },
+      "comparisons": {
+        "M_vs_N": {
+          "gain": 0.20845312054039264,
+          "site_fraction": 1,
+          "site_gain": {
+            "Tiputini": 0.2307031651656996,
+            "Wild Sumaco": 0.18620307591508567
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        },
+        "Q_vs_M": {
+          "gain": -0.008304112516649503,
+          "site_fraction": 0.5,
+          "site_gain": {
+            "Tiputini": -0.021311285699138205,
+            "Wild Sumaco": 0.004703060665839198
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        },
+        "R_vs_M": {
+          "gain": -0.19326517725060796,
+          "site_fraction": 0,
+          "site_gain": {
+            "Tiputini": -0.249929179093552,
+            "Wild Sumaco": -0.13660117540766392
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        }
+      },
+      "boundary": {
+        "M": 0,
+        "Q": 0,
+        "R": 0
+      }
+    },
+    "Ecuador_min3_lambda0.01": {
+      "support": {
+        "sites": 4,
+        "pairs": 9,
+        "species": 7,
+        "site_contrasts": 3,
+        "panels": 18,
+        "records_in_panels": 318
+      },
+      "gate": false,
+      "loss": {
+        "N": 0.5013917915645375,
+        "M": 0.5479836406557994,
+        "Q": 0.6440108080022106,
+        "R": 0.435107116837574
+      },
+      "M_direction": 0.5555555555555556,
+      "observed_rank": {
+        "n": 9,
+        "mean": 0.5555555555555556
+      },
+      "comparisons": {
+        "M_vs_N": {
+          "gain": -0.04659184909126195,
+          "site_fraction": 0.5,
+          "site_gain": {
+            "Narupa": -0.11527876774105732,
+            "Tiputini": 0.10006085729010221,
+            "Wild Sumaco": -0.25368459494848355,
+            "Yanayacu": 0.08253510903439086
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        },
+        "Q_vs_M": {
+          "gain": -0.09602716734641117,
+          "site_fraction": 0.25,
+          "site_gain": {
+            "Narupa": 0.028524284874319756,
+            "Tiputini": -0.005485820401438922,
+            "Wild Sumaco": -0.38471024086473854,
+            "Yanayacu": -0.022436892993786994
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        },
+        "R_vs_M": {
+          "gain": 0.11287652381822541,
+          "site_fraction": 0.75,
+          "site_gain": {
+            "Narupa": 0.21236205866734106,
+            "Tiputini": -0.09572423744564307,
+            "Wild Sumaco": 0.26343413577444685,
+            "Yanayacu": 0.07143413827675685
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        }
+      },
+      "boundary": {
+        "M": 0,
+        "Q": 0,
+        "R": 0
+      }
+    },
+    "Ecuador_min5_lambda0.1": {
+      "support": {
+        "sites": 2,
+        "pairs": 1,
+        "species": 2,
+        "site_contrasts": 1,
+        "panels": 2,
+        "records_in_panels": 35
+      },
+      "gate": false,
+      "loss": {
+        "N": 0.5653970375557602,
+        "M": 0.4004727295450422,
+        "Q": 0.3658314593529533,
+        "R": 0.5503391850253554
+      },
+      "M_direction": 1,
+      "observed_rank": {
+        "n": 1,
+        "mean": 1
+      },
+      "comparisons": {
+        "M_vs_N": {
+          "gain": 0.16492430801071803,
+          "site_fraction": 1,
+          "site_gain": {
+            "Tiputini": 0.1744995254625839,
+            "Wild Sumaco": 0.15534909055885215
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        },
+        "Q_vs_M": {
+          "gain": 0.034641270192088874,
+          "site_fraction": 1,
+          "site_gain": {
+            "Tiputini": 0.03831385207528948,
+            "Wild Sumaco": 0.03096868830888827
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        },
+        "R_vs_M": {
+          "gain": -0.14986645548031322,
+          "site_fraction": 0,
+          "site_gain": {
+            "Tiputini": -0.1923341422018527,
+            "Wild Sumaco": -0.10739876875877374
+          },
+          "deletions": {
+            "site": {
+              "n": 0,
+              "min": null
+            },
+            "species": {
+              "n": 0,
+              "min": null
+            }
+          },
+          "positive_gate": false
+        }
+      },
+      "boundary": {
+        "M": 0,
+        "Q": 0,
+        "R": 0
+      }
+    }
+  }
+}
