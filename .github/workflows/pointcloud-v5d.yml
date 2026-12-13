@@ -1,0 +1,51 @@
+name: V5D terrain-validated Finnish semantic point clouds
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/finland_terrain.py','prospective/pointcloud_vertical/finland_terrain_summary.py','prospective/pointcloud_vertical/V5D_PROTOCOL.md','.github/workflows/pointcloud-v5d.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  file:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        name: [test1, test2, train1, train2, train3, train4]
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests 'laspy[lazrs]'
+      - run: python prospective/pointcloud_vertical/finland_terrain.py ${{ matrix.name }}.laz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-v5d-${{ matrix.name }}
+          path: results/pointcloud_v5d/${{ matrix.name }}/V5D_FILE.json
+  summary:
+    needs: file
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests 'laspy[lazrs]'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pointcloud-v5d-*
+          path: intake
+      - run: python prospective/pointcloud_vertical/finland_terrain_summary.py intake
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-v5d-summary
+          path: results/pointcloud_v5d_summary/
