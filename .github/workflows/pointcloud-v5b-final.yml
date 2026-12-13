@@ -1,0 +1,25 @@
+name: V5B publication-associated bat source intake
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/joint_final_v5.py','prospective/pointcloud_vertical/V5B_FINAL_SOURCE.md','.github/workflows/pointcloud-v5b-final.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  final-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - run: python prospective/pointcloud_vertical/joint_final_v5.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v5b-final
+          path: results/pointcloud_v5b_final/
+          if-no-files-found: warn
