@@ -1,0 +1,425 @@
+{
+  "run": 49093270784,
+  "receipts": {
+    "SWALLOW": {
+      "stop": "HTTPError: 404 Client Error: Not Found for url: https://s3-us-west-2.amazonaws.com/usgs-lidar-public/MD_Garret_Co_2014_2017/ept.json",
+      "audit": {
+        "reference": [
+          39.49667,
+          -79.42528
+        ],
+        "utm": "EPSG:32617",
+        "centre_utm": [
+          635402.6266155215,
+          4373078.578274011
+        ],
+        "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/MD_Garret_Co_2014_2017"
+      },
+      "summary": null
+    },
+    "STONE": {
+      "stop": "HTTPError: 404 Client Error: Not Found for url: https://s3-us-west-2.amazonaws.com/usgs-lidar-public/NC_Phase4_Wilkes_2017_2019/ept.json",
+      "audit": {
+        "reference": [
+          36.3873,
+          -81.0273
+        ],
+        "utm": "EPSG:32617",
+        "centre_utm": [
+          497551.602962346,
+          4026907.4224052913
+        ],
+        "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/NC_Phase4_Wilkes_2017_2019"
+      },
+      "summary": null
+    },
+    "SERC": {
+      "stop": null,
+      "audit": {
+        "reference": [
+          38.890131,
+          -76.560014
+        ],
+        "utm": "EPSG:32618",
+        "centre_utm": [
+          364703.41224143654,
+          4305740.96588421
+        ],
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/10311",
+        "transfer_bytes": 24484250,
+        "metadata_sha256": "cabd3f3fa9d3d4788aa524a51a08630f67ab0358de74087ac243730842e6770a",
+        "vertical_basis": "EPSG:5703",
+        "query_bounds_ept": [
+          364540.57152173715,
+          4305617.098646214,
+          364866.571459876,
+          4305863.098602116
+        ],
+        "planned_nodes": 101,
+        "planned_points": 4106549,
+        "retained_points": 1972550,
+        "class_counts": {
+          "1.0": 222110,
+          "2.0": 438507,
+          "3.0": 4706,
+          "4.0": 50453,
+          "5.0": 1256577,
+          "6.0": 197
+        }
+      },
+      "summary": {
+        "windows": 12,
+        "primary_admitted": 12,
+        "occupied": {
+          "layer": {
+            "n": 11,
+            "min": -0.39666218362517935,
+            "median": 0.8058588510262554,
+            "max": 1.409960006289186,
+            "positive": 10,
+            "negative": 1,
+            "ties": 0
+          },
+          "both": {
+            "n": 12,
+            "min": -0.4206785028422244,
+            "median": 0.28792559681866925,
+            "max": 1.030300535966945,
+            "positive": 10,
+            "negative": 2,
+            "ties": 0
+          }
+        },
+        "occupied_gate": true,
+        "graph": {
+          "primary": {
+            "n": 12,
+            "observed": {
+              "C_A": {
+                "n": 12,
+                "min": -3.1803148045327525,
+                "median": -2.01200452454101,
+                "max": -0.9187424815630836,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              },
+              "C_L": {
+                "n": 12,
+                "min": -4.410237404781721,
+                "median": -3.1602425600528443,
+                "max": -2.074888751780546,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              },
+              "C_K": {
+                "n": 12,
+                "min": -4.393843162605595,
+                "median": -3.124378420748644,
+                "max": -2.1915274952957002,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              },
+              "C_W": {
+                "n": 12,
+                "min": -5.208846490850918,
+                "median": -3.601666622782095,
+                "max": -2.693048903924492,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              }
+            },
+            "refs": {
+              "nested": {
+                "C_L": {
+                  "n": 6,
+                  "min": 0.6552705933236118,
+                  "median": 0.8804436115768277,
+                  "max": 1.7101188214414114,
+                  "positive": 6,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 6,
+                  "min": 0.8496386241569862,
+                  "median": 1.3319158992141624,
+                  "max": 2.0496018756177965,
+                  "positive": 6,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -0.1693563131251956,
+                  "median": 1.3951889138550653,
+                  "max": 2.5196818338445532,
+                  "positive": 11,
+                  "negative": 1,
+                  "ties": 0
+                }
+              },
+              "strict_only": {
+                "C_L": {
+                  "n": 7,
+                  "min": 0.642400327172445,
+                  "median": 0.7064954516326472,
+                  "max": 1.2619258558418212,
+                  "positive": 7,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 7,
+                  "min": 0.7759649921027152,
+                  "median": 1.2056761308478148,
+                  "max": 1.6250360530825292,
+                  "positive": 7,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": 0.6069774445381695,
+                  "median": 1.2543757037295649,
+                  "max": 2.4195989275294107,
+                  "positive": 12,
+                  "negative": 0,
+                  "ties": 0
+                }
+              }
+            },
+            "L_gate": false
+          },
+          "one_m": {
+            "n": 12,
+            "observed": {
+              "C_A": {
+                "n": 12,
+                "min": -2.3374209544651396,
+                "median": -1.5389519643857215,
+                "max": 0.04718782103052632,
+                "positive": 1,
+                "negative": 11,
+                "ties": 0
+              },
+              "C_L": {
+                "n": 12,
+                "min": -4.580411288461247,
+                "median": -1.7411836209309466,
+                "max": 0.004203553824385864,
+                "positive": 1,
+                "negative": 11,
+                "ties": 0
+              },
+              "C_K": {
+                "n": 12,
+                "min": -4.679964433047839,
+                "median": -1.8399682178414025,
+                "max": 0.04348274275357866,
+                "positive": 1,
+                "negative": 11,
+                "ties": 0
+              },
+              "C_W": {
+                "n": 12,
+                "min": -3.5495590310267833,
+                "median": -1.9447116705069596,
+                "max": -0.1931058663460794,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              }
+            },
+            "refs": {
+              "nested": {
+                "C_L": {
+                  "n": 9,
+                  "min": -0.3672210024159508,
+                  "median": 1.5651023881614479,
+                  "max": 2.164986968376736,
+                  "positive": 8,
+                  "negative": 1,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 7,
+                  "min": 1.367919623496208,
+                  "median": 1.9672383355620569,
+                  "max": 3.636992213201359,
+                  "positive": 7,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": 1.8955025305077684,
+                  "median": 2.5774957045947002,
+                  "max": 5.346511038780884,
+                  "positive": 12,
+                  "negative": 0,
+                  "ties": 0
+                }
+              },
+              "strict_only": {
+                "C_L": {
+                  "n": 10,
+                  "min": 0.38354110711790135,
+                  "median": 1.452180284746183,
+                  "max": 2.083763928705846,
+                  "positive": 10,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 8,
+                  "min": 1.231922028595605,
+                  "median": 1.9423379906025842,
+                  "max": 3.231698726694897,
+                  "positive": 8,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": 1.7357269573336467,
+                  "median": 2.5185701715078457,
+                  "max": 5.218763370981648,
+                  "positive": 12,
+                  "negative": 0,
+                  "ties": 0
+                }
+              }
+            },
+            "L_gate": false
+          },
+          "first": {
+            "n": 12,
+            "observed": {
+              "C_A": {
+                "n": 12,
+                "min": -1.7289486408008283,
+                "median": -0.9044846756983671,
+                "max": -0.3292058077810518,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              },
+              "C_L": {
+                "n": 12,
+                "min": -2.5690930038885487,
+                "median": -1.229054976063928,
+                "max": 0.021037502795500096,
+                "positive": 1,
+                "negative": 11,
+                "ties": 0
+              },
+              "C_K": {
+                "n": 12,
+                "min": -2.561363404983551,
+                "median": -1.4884209979265983,
+                "max": -0.3177907626237415,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              },
+              "C_W": {
+                "n": 12,
+                "min": -3.144140567276678,
+                "median": -2.072989984073567,
+                "max": -1.1319113209755134,
+                "positive": 0,
+                "negative": 12,
+                "ties": 0
+              }
+            },
+            "refs": {
+              "nested": {
+                "C_L": {
+                  "n": 10,
+                  "min": 0.6827315897584896,
+                  "median": 1.470115703477861,
+                  "max": 2.0689815972466414,
+                  "positive": 10,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 10,
+                  "min": 0.8092449044367549,
+                  "median": 1.695111942258455,
+                  "max": 3.519442511780506,
+                  "positive": 10,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": 1.100677654286486,
+                  "median": 2.3126378274032797,
+                  "max": 4.050836341784558,
+                  "positive": 12,
+                  "negative": 0,
+                  "ties": 0
+                }
+              },
+              "strict_only": {
+                "C_L": {
+                  "n": 11,
+                  "min": 0.454790265826265,
+                  "median": 1.2375974016982836,
+                  "max": 4.059995946945432,
+                  "positive": 11,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 11,
+                  "min": 0.5947629804181904,
+                  "median": 1.360834530577899,
+                  "max": 4.415693528227249,
+                  "positive": 11,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": 0.8039740721567403,
+                  "median": 1.966342780724091,
+                  "max": 3.3765156811638244,
+                  "positive": 12,
+                  "negative": 0,
+                  "ties": 0
+                }
+              }
+            },
+            "L_gate": true
+          }
+        }
+      }
+    }
+  },
+  "jobs": [
+    {
+      "id": 151014376753,
+      "name": "site (SWALLOW)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 151014377075,
+      "name": "site (STONE)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 151014377082,
+      "name": "site (SERC)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ]
+}
