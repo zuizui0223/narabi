@@ -1,0 +1,33 @@
+name: V2B conditional height preference transfer
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/conditional_height.py','prospective/pointcloud_vertical/V2B_PROTOCOL.md','.github/workflows/pointcloud-v2b.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  conditional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pandas
+      - name: Exact source and held-site conditional analysis
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16286967627/zip > intake/g9-source.zip
+          python prospective/pointcloud_vertical/conditional_height.py intake/g9-source.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-v2b-results
+          path: results/pointcloud_v2b/
