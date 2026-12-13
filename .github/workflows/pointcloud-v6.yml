@@ -1,0 +1,32 @@
+name: V6 public full-density EPT independent forest geometry
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/ept_external.py','prospective/pointcloud_vertical/V6_PROTOCOL.md','.github/workflows/pointcloud-v6.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  site:
+    strategy:
+      fail-fast: false
+      matrix:
+        name: [SERC, SWALLOW, STONE]
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests 'laspy[lazrs]'
+      - run: python prospective/pointcloud_vertical/ept_external.py ${{ matrix.name }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v6-${{ matrix.name }}
+          path: results/pointcloud_v6/${{ matrix.name }}/V6_RESULT.json
+          if-no-files-found: warn
