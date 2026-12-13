@@ -1,0 +1,50 @@
+name: V1C structure-only mechanism and coordinate support
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/mechanism.py','prospective/pointcloud_vertical/coordinate_audit.py','prospective/pointcloud_vertical/V1C_PROTOCOL.md','.github/workflows/pointcloud-v1c.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mechanism:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - name: Read exact V1B artifact and evaluate mechanism
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16651441505/zip > intake/v1b.zip
+          python prospective/pointcloud_vertical/mechanism.py intake/v1b.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-v1c-results
+          path: results/pointcloud_v1c/
+  coordinate-support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pandas
+      - name: Read G9 source and audit only coordinate support
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16286967627/zip > intake/g9-source.zip
+          python prospective/pointcloud_vertical/coordinate_audit.py intake/g9-source.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-coordinate-support
+          path: results/pointcloud_coordinate/
