@@ -1,0 +1,299 @@
+{
+  "run": 49089572634,
+  "final_run": 49089633587,
+  "results": {
+    "V5B_BATS": {
+      "record": 4019867,
+      "files": [
+        {
+          "name": "Hourly_Models.R",
+          "size": 12118,
+          "checksum": "md5:376bfc130acad070aa7045f6c816cd09",
+          "bytes": 12118,
+          "sha256": "7d52392fb3f86d6d126d38cdb883b31b28e36a2f4d1309b2b78aaed926cfafce",
+          "metadata_lines": []
+        },
+        {
+          "name": "Model2.rds",
+          "size": 3866968,
+          "checksum": "md5:1a5fe6b040b754034d20603835b0b257"
+        },
+        {
+          "name": "Model1.rds",
+          "size": 2896159,
+          "checksum": "md5:28eb64ca39d2a0e11f81926a43f5a145"
+        },
+        {
+          "name": "Bats.csv",
+          "size": 901156,
+          "checksum": "md5:2bc125dd0021d23c0efa0cb80828c632",
+          "bytes": 901156,
+          "sha256": "4a3b84e7175c29110bb6220f5cdf5889152897501b371fad3e2d9a74523773c9",
+          "rows": 7854,
+          "columns": [
+            "Unnamed: 0",
+            "DAY",
+            "HOUR",
+            "X",
+            "COLOR",
+            "POS",
+            "Bat",
+            "Number",
+            "Date",
+            "Time",
+            "S.Az",
+            "S.Alt",
+            "M.Az",
+            "M.Alt",
+            "Phase",
+            "M.SD",
+            "S.Illm",
+            "M.Illm",
+            "T.Illm"
+          ],
+          "types": {
+            "Unnamed: 0": "int64",
+            "DAY": "int64",
+            "HOUR": "int64",
+            "X": "int64",
+            "COLOR": "str",
+            "POS": "str",
+            "Bat": "str",
+            "Number": "int64",
+            "Date": "str",
+            "Time": "str",
+            "S.Az": "float64",
+            "S.Alt": "float64",
+            "M.Az": "float64",
+            "M.Alt": "float64",
+            "Phase": "float64",
+            "M.SD": "float64",
+            "S.Illm": "float64",
+            "M.Illm": "float64",
+            "T.Illm": "float64"
+          },
+          "missing": {
+            "Unnamed: 0": 0,
+            "DAY": 0,
+            "HOUR": 0,
+            "X": 0,
+            "COLOR": 0,
+            "POS": 0,
+            "Bat": 0,
+            "Number": 0,
+            "Date": 0,
+            "Time": 0,
+            "S.Az": 0,
+            "S.Alt": 0,
+            "M.Az": 0,
+            "M.Alt": 0,
+            "Phase": 0,
+            "M.SD": 0,
+            "S.Illm": 0,
+            "M.Illm": 0,
+            "T.Illm": 0
+          },
+          "context_values": {
+            "Date": [
+              "04-10-2018",
+              "04-11-2018",
+              "04-12-2018",
+              "04-13-2018",
+              "04-14-2018",
+              "04-15-2018",
+              "04-16-2018",
+              "04-17-2018",
+              "04-18-2018"
+            ]
+          }
+        }
+      ],
+      "doi": "10.5281/zenodo.4019867",
+      "title": "Data and code for: Temporal variation in vertical stratification of neotropical bats",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "access": "open",
+      "version": null,
+      "links": {
+        "latest": "https://zenodo.org/api/records/4019867/versions/latest",
+        "latest_html": "https://zenodo.org/records/4019867/latest"
+      }
+    },
+    "V5B_CEDA": {
+      "base": "https://data.ceda.ac.uk/neodc/forestscan/data/french_guiana/nourages/ALS-Nouragues-2019-PerPlot",
+      "dirs": [
+        {
+          "url": "https://data.ceda.ac.uk/neodc/forestscan/data/french_guiana/nourages/ALS-Nouragues-2019-PerPlot",
+          "depth": 0,
+          "status": 200
+        }
+      ],
+      "n_files": 0,
+      "n_clouds": 0,
+      "n_trajectory_candidates": 0,
+      "sample_files": []
+    },
+    "V5A HARV": {
+      "stop": "HTTPError: 403 Client Error: Forbidden for url: https://data.neonscience.org/api/v0/data/DP1.30003.001/HARV/2022-08",
+      "chosen": null,
+      "download": null,
+      "summary": null
+    },
+    "V5A WREF": {
+      "stop": "HTTPError: 403 Client Error: Forbidden for url: https://data.neonscience.org/api/v0/data/DP1.30003.001/WREF/2022-07",
+      "chosen": null,
+      "download": null,
+      "summary": null
+    },
+    "V5A BART": {
+      "stop": "HTTPError: 403 Client Error: Forbidden for url: https://data.neonscience.org/api/v0/data/DP1.30003.001/BART/2022-08",
+      "chosen": null,
+      "download": null,
+      "summary": null
+    },
+    "V5B_FINAL": {
+      "record": 4265167,
+      "article": "10.7717/peerj.10591",
+      "files": {
+        "Headers_Unconsolidated.txt": {
+          "size": 560,
+          "checksum": "md5:fd043d09dd669edc49a422129a325ac3",
+          "bytes": 560,
+          "sha256": "1928e4879b0227e2cca8a9dcd49adce3505820bf483f5a44be06f06a9d456d41",
+          "definitions": "Header description for Bats_Unconsolidated.csv\r\n-------------------------------------------------------------\r\nIN FILE\t\tName of file from SM3 (Wildlife Acoustics recording unit); SM3Serial#__0__YEARMONTHDAY_TIME.wav\r\nDATE\t\tDate (extracted from 'IN FILE')\r\nTIME\t\tTime (extracted from 'IN FILE')\r\nHOUR     \tHour (just the first two digits of time)\r\nMANUAL_ID\tSpecies / acoustic complex in house code\r\nbuzz\t\tWas a feeding buzz present or not\r\nPosition_color\tPosition is relative to the canopy (above or below) separated (with a '.') by tower color (red or green)."
+        },
+        "Headers.txt": {
+          "size": 1269,
+          "checksum": "md5:3df46e61fa3ef867b1d729fd4e69f55c",
+          "bytes": 1269,
+          "sha256": "0233dd99a7f335b4f28133a526ac72aa860cde5756d4bc1726c151d87b17b73b",
+          "definitions": "Header description for Bats.csv\r\n-------------------------------------------------------------\r\nDAY\tDay of study; range: 10-18\r\nHOUR\tHour of the night; this is converted to hour after sunset in R code\r\nTower\tThe name of the tower (either green or red)\r\nCanopy\tEither 'above' or 'below' the forest canopy\r\nBat\tThe species or acoustic complex identified\r\nNumber\tThe number of bat passes for any given hour (row) and Bat complex (see above)\r\nDate\tMonth/Day/Year\r\n\r\n-------------------------------------------------------------\r\nBelow is output from custom command line code. We only used M Illm in our models, but we include it all here for any convenience that future researchers might have\r\n-------------------------------------------------------------\r\n\r\nS Az\tSun azimuth [degrees]\r\nS Alt\tSun altitude [degrees]\r\nM Az\tMoon azimuth [degrees]\r\nM Alt\tMoon altitude [degrees]\r\nPhase\tMoon illuminated fraction [-]\r\nM SD \tMoon angular semidiameter [degrees]\r\nS Dir\tSun direct illuminance [lux]\r\nS Sky\tSun diffuse illuminance [lux]\r\nS Illm\tSun total illuminance (direct+diffuse) [lux]\r\nM Dir\tMoon direct illuminance [lux]\r\nM Sky\tMoon diffuse illuminance [lux]\r\nM Illm\tMoon total illuminance (direct+diffuse) [lux]\r\nT Illm\tTotal illuminance (total sun + moon + airglow) [lux]\r\n"
+        },
+        "Hourly_Models.R": {
+          "size": 10703,
+          "checksum": "md5:d76f967e701c3bda3359baf0e517c193",
+          "bytes": 10703,
+          "sha256": "0f334c55262e853cf4dcd94f617324041dc781521da3ca12754b559f5d62947b",
+          "context_lines": [
+            "glmmGlobal_sp<-stan_glmer(Number~scale(M.Illm)+HOUR*Canopy+(HOUR*Canopy+scale(M.Illm)|Bat)+(1|Tower),"
+          ]
+        },
+        "Bats_Unconsolidated.csv": {
+          "size": 1573991,
+          "checksum": "md5:0243272c2ca4a4029c8c7c37ec1a4c2c",
+          "bytes": 1573991,
+          "sha256": "2fc73130d23ae4bbc173ce2c7d92bad50a171eb8887b9af64d1f22d88d26a902",
+          "rows": 16123,
+          "columns": [
+            "Unnamed: 0",
+            "IN.FILE",
+            "DATE",
+            "TIME",
+            "HOUR",
+            "MANUAL_ID",
+            "buzz",
+            "Position_color"
+          ],
+          "missing": {
+            "Unnamed: 0": 0,
+            "IN.FILE": 0,
+            "DATE": 0,
+            "TIME": 0,
+            "HOUR": 0,
+            "MANUAL_ID": 0,
+            "buzz": 0,
+            "Position_color": 0
+          },
+          "context_values": {
+            "DATE": [
+              "11/04/2018",
+              "12/04/2018",
+              "13/04/2018",
+              "14/04/2018",
+              "15/04/2018",
+              "16/04/2018",
+              "17/04/2018",
+              "18/04/2018",
+              "19/04/2018",
+              "10/04/2018"
+            ],
+            "Position_color": [
+              "below.red",
+              "below.green",
+              "above.red",
+              "above.green"
+            ]
+          }
+        },
+        "Bats.csv": {
+          "size": 694020,
+          "checksum": "md5:8c5b8fa181096759996b77f2ae17bed8",
+          "bytes": 694020,
+          "sha256": "5e09a20dbc80d9405f522a576d42f85c4b8f0a19d35dda8c50f8a26135b0fa14",
+          "rows": 7854,
+          "columns": [
+            "DAY",
+            "HOUR",
+            "Tower",
+            "Canopy",
+            "Bat",
+            "Number",
+            "Date",
+            "S.Az",
+            "S.Alt",
+            "M.Az",
+            "M.Alt",
+            "Phase",
+            "M.SD",
+            "S.Illm",
+            "M.Illm",
+            "T.Illm"
+          ],
+          "missing": {
+            "DAY": 0,
+            "HOUR": 0,
+            "Tower": 0,
+            "Canopy": 0,
+            "Bat": 0,
+            "Number": 0,
+            "Date": 0,
+            "S.Az": 0,
+            "S.Alt": 0,
+            "M.Az": 0,
+            "M.Alt": 0,
+            "Phase": 0,
+            "M.SD": 0,
+            "S.Illm": 0,
+            "M.Illm": 0,
+            "T.Illm": 0
+          },
+          "context_values": {
+            "Tower": [
+              "green",
+              "red"
+            ],
+            "Date": [
+              "4/10/2018",
+              "4/11/2018",
+              "4/12/2018",
+              "4/13/2018",
+              "4/14/2018",
+              "4/15/2018",
+              "4/16/2018",
+              "4/17/2018",
+              "4/18/2018"
+            ]
+          }
+        }
+      },
+      "ecological_admitted": false,
+      "title": "Data and code for: Time of night and moonlight structure vertical space use by insectivorous bats in a Neotropical rainforest: an acoustic monitoring study",
+      "doi": "10.5281/zenodo.4265167",
+      "version": null,
+      "license": {
+        "id": "cc-by-4.0"
+      }
+    }
+  }
+}

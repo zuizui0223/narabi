@@ -1,0 +1,28 @@
+name: V5C independent Finnish semantic LiDAR pilot
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/finland_external.py','prospective/pointcloud_vertical/V5C_PROTOCOL.md','.github/workflows/pointcloud-v5c.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests 'laspy[lazrs]'
+      - run: python prospective/pointcloud_vertical/finland_external.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v5c-results
+          path: results/pointcloud_v5c/V5C_RESULT.json
+          if-no-files-found: warn
