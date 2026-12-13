@@ -1,0 +1,33 @@
+name: V4C buffered core and fixed-margin arrangement test
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/halo_niche.py','prospective/pointcloud_vertical/V4C_PROTOCOL.md','.github/workflows/pointcloud-v4c.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  halo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests 'laspy[lazrs]'
+      - name: Reconstruct source masks, evaluate halos and two-margin null
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p intake
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16658783883/zip > intake/v4a.zip
+          python prospective/pointcloud_vertical/halo_niche.py intake/v4a.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-v4c-results
+          path: results/pointcloud_v4c/
