@@ -1,0 +1,48 @@
+name: V5 independent forest geometry and animal-source intake
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/neon_external.py','prospective/pointcloud_vertical/joint_source_v5.py','prospective/pointcloud_vertical/V5_PROTOCOL.md','.github/workflows/pointcloud-v5.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [BART, HARV, WREF]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests 'laspy[lazrs]'
+      - run: python prospective/pointcloud_vertical/neon_external.py ${{ matrix.site }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v5a-${{ matrix.site }}
+          path: results/pointcloud_v5a/${{ matrix.site }}/V5A_RESULT.json
+          if-no-files-found: warn
+  joint-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4
+      - run: python prospective/pointcloud_vertical/joint_source_v5.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v5b-joint-intake
+          path: results/pointcloud_v5b/
+          if-no-files-found: warn
