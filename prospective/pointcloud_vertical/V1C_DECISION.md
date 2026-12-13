@@ -1,0 +1,20 @@
+# V1C decision — stable tilt preferences, variable spacing on observed return profiles
+2026-12-13 JST. Protocol/implementation 741679c4a4956597465bddd648ddbd19195f1d5d; run 49056174032, mechanism job 150896676249, coordinate job 150896676421. Artifacts [{"id":16652120696,"name":"pointcloud-coordinate-support","size":698},{"id":16651761283,"name":"pointcloud-v1c-results","size":12752}]. Log summary preserved; no independent full ledger readback. V1B source ZIP SHA256 bc97c60361e124a70ae87818c6abf715c32405d6aab183f9b5e63c7e068eb5bd and ledger SHA256 444c9b963bbca86a0deadc505a8d201ea5e05422984fcbfc7becb76be239902e. No animal outcomes used in mechanism.
+
+## Exact identity and numerical challenge
+With a common baseline height distribution and ordered stable exponential-tilt preferences, mean relative height is monotone in beta since d mean/d beta=variance. Relative gaps integrate the tilted variance. Physical gaps multiply by H95. Strict order in all 19 accepted profiles is a consequence of the assumed model, not an empirical animal-rank result; integral numerical error <=7.8e-16. All retained profiles have zero upper-tail loss. Five hypothetical slopes and all 10 pair gaps used, none fitted.
+
+| Contrast (Megaplot) | n | Median mean absolute relative-gap change | Median mean absolute metric-gap change (coordinate units) | Median common-H95 metric-gap change |
+|---|---:|---:|---:|---:|
+| H95 within 10% | 94 | .04435 | 1.03328 | 1.04689 |
+| other H95 | 59 | .10360 | 1.49771 | 2.30902 |
+| first vs all | 18 | .07202 | NA | 1.71141 |
+| raw vs column weighting | 18 | .00579 | NA | .13768 |
+
+Matched common-H95 max 4.45779; metric units are assumed metres subject to V1B CRS limits. This is conditional simulated spacing, not observed animal spacing or an additive variance decomposition. First-return sensitivity exceeds the primary median structural contrast, so sensor/observation process remains material. First and all use separately estimated H95 before common-scale comparison. No classified-only result. MixedConifer contributes one profile (not a replicated landscape contrast). Unequal-width Gaussian counterexample on synthetic low/high two-point distributions reverses rank with unchanged preferences; all three fixed Gaussian arms retain rank across the 19 actual proxy profiles. No general theorem for arbitrary preferences or claim that real forest rank follows this mechanism. No independent window-pair p values.
+
+## Coordinate census
+765 valid USA events, 376 within coordinate bounds, 51 exact coordinate pairs. 32 reused, 2 shared across literal locality labels, 5 span multiple years. Years 2009–2021. Precision and event/plot location identity unverified. G9 full cohort at min5: 345 events/10 sites/19 species/36 cells, direct 25 distinct pairs across 5 site contrasts. Coordinate complete min5: 74/6/9/10, held-site gate fails; zero recurrent same-species pairs. Min3 sensitivity: 123/10/13/24 passes count-only forecast gate but direct repeated pairs only four distinct across two contrasts (fails direct gate), not a rescue for primary. No ecological fit or independent LiDAR match. Count support is upper bound before temporal/geometric screening. Original source may reuse coordinates or record locality centroids; cannot interpret as individual bird positions without documentation. V1 USGS intake still ongoing at decision, no result inferred. Do not change threshold to claim a success. Next distinct task: preserve V1 receipt and prioritize additional independent event-level height campaigns with plot polygons and acquisition time match; separately explore whether external forest profiles and archived height data can test a species-specific selection mechanism at adequate matched support. No causal interpretation or new paper-level biological finding.
+
+## Workflow maintenance
+V1 push triggers now limited to its code and metric-test files (manual dispatch remains), preventing unrelated analysis/doc commits from starting another identical USGS run. Existing running jobs are not cancelled. Main and batter untouched.

@@ -2,7 +2,7 @@ name: V1 point-cloud coordinate and geometry pilot
 on:
   push:
     branches: [analysis/pointcloud-vertical-20261213]
-    paths: ['prospective/pointcloud_vertical/**','.github/workflows/pointcloud-v1.yml']
+    paths: ['prospective/pointcloud_vertical/pilot.py','prospective/pointcloud_vertical/metrics.py','prospective/pointcloud_vertical/test_metrics.py']
   workflow_dispatch:
 permissions:
   contents: read

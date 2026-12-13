@@ -1,0 +1,355 @@
+{
+  "run": 49056174032,
+  "artifacts": [
+    {
+      "id": 16652120696,
+      "name": "pointcloud-coordinate-support",
+      "size": 698
+    },
+    {
+      "id": 16651761283,
+      "name": "pointcloud-v1c-results",
+      "size": 12752
+    }
+  ],
+  "Megaplot": {
+    "admitted": 18,
+    "attempted": 18,
+    "strict_rank_all": true,
+    "max_identity_error": 7.771561172376096e-16,
+    "tail_max": 0,
+    "uniform_gap_mae": {
+      "n": 18,
+      "median": 0.28889082408246003,
+      "max": 0.35444802312926227
+    },
+    "matched": {
+      "relative_gap_mae": {
+        "n": 94,
+        "median": 0.04434887704418398,
+        "max": 0.20383675416252162
+      },
+      "metric_gap_mae": {
+        "n": 94,
+        "median": 1.0332797412101606,
+        "max": 4.258882446439823
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 94,
+        "median": 1.0468945601810749,
+        "max": 4.4577927250948735
+      }
+    },
+    "other": {
+      "relative_gap_mae": {
+        "n": 59,
+        "median": 0.10359655206663962,
+        "max": 0.19230089938202194
+      },
+      "metric_gap_mae": {
+        "n": 59,
+        "median": 1.4977083529652389,
+        "max": 3.454766834470738
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 59,
+        "median": 2.3090209391354395,
+        "max": 4.195446811724135
+      }
+    },
+    "first_sensitivity": {
+      "relative_gap_mae": {
+        "n": 18,
+        "median": 0.07202175009052308,
+        "max": 0.13511787103454706
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 18,
+        "median": 1.7114071438560985,
+        "max": 2.998806029740738
+      }
+    },
+    "raw_sensitivity": {
+      "relative_gap_mae": {
+        "n": 18,
+        "median": 0.0057934663815993135,
+        "max": 0.08380227908864243
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 18,
+        "median": 0.13767656471663192,
+        "max": 1.6649836809331477
+      }
+    },
+    "classified_only_sensitivity": {
+      "relative_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      }
+    },
+    "gaussian_arms": {
+      "narrow_low": {
+        "n": 18,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0,
+        "min": 0.2146346861194638,
+        "max": 0.3890417076691259
+      },
+      "wide_low": {
+        "n": 18,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0,
+        "min": 0.023954224548469072,
+        "max": 0.26212989390861324
+      },
+      "equal": {
+        "n": 18,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0,
+        "min": 0.20123129374582627,
+        "max": 0.34710519651281874
+      }
+    }
+  },
+  "MixedConifer": {
+    "admitted": 1,
+    "attempted": 1,
+    "strict_rank_all": true,
+    "max_identity_error": 2.220446049250313e-16,
+    "tail_max": 0,
+    "uniform_gap_mae": {
+      "n": 1,
+      "median": 0.23098404184798124,
+      "max": 0.23098404184798124
+    },
+    "matched": {
+      "relative_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      },
+      "metric_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      }
+    },
+    "other": {
+      "relative_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      },
+      "metric_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      }
+    },
+    "first_sensitivity": {
+      "relative_gap_mae": {
+        "n": 1,
+        "median": 0,
+        "max": 0
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 1,
+        "median": 0,
+        "max": 0
+      }
+    },
+    "raw_sensitivity": {
+      "relative_gap_mae": {
+        "n": 1,
+        "median": 0.03215116504419178,
+        "max": 0.03215116504419178
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 1,
+        "median": 0.7621355221719766,
+        "max": 0.7621355221719766
+      }
+    },
+    "classified_only_sensitivity": {
+      "relative_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      },
+      "common_H95_metric_gap_mae": {
+        "n": 0,
+        "median": null,
+        "max": null
+      }
+    },
+    "gaussian_arms": {
+      "narrow_low": {
+        "n": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0,
+        "min": 0.2640564175603102,
+        "max": 0.2640564175603102
+      },
+      "wide_low": {
+        "n": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0,
+        "min": 0.17106820590344757,
+        "max": 0.17106820590344757
+      },
+      "equal": {
+        "n": 1,
+        "positive": 1,
+        "negative": 0,
+        "ties": 0,
+        "min": 0.2128993065015074,
+        "max": 0.2128993065015074
+      }
+    }
+  },
+  "V1C_COUNTEREXAMPLE": {
+    "low": {
+      "narrow_low": -0.03320866520289087,
+      "wide_low": 0.04308134416885441,
+      "equal": 0.014683191307356694
+    },
+    "high": {
+      "narrow_low": 0.04308134416885456,
+      "wide_low": -0.033208665202890675,
+      "equal": 0.014683191307356624
+    }
+  },
+  "V1C_HASHES": {
+    "artifact_zip_sha256": "bc97c60361e124a70ae87818c6abf715c32405d6aab183f9b5e63c7e068eb5bd",
+    "ledger_sha256": "444c9b963bbca86a0deadc505a8d201ea5e05422984fcbfc7becb76be239902e"
+  },
+  "coordinate": {
+    "source_sha256": "958835dfcab3f4156a31ba65a4451e8eace95833fa841c843268ca01e73ae89b",
+    "usa_events": 765,
+    "geo_events": 376,
+    "unique_coordinates": 51,
+    "coordinate_reused": 32,
+    "coordinate_multiple_localities": 2,
+    "coordinate_multiple_years": 5,
+    "year_counts": {
+      "2009": 2,
+      "2010": 14,
+      "2012": 4,
+      "2013": 48,
+      "2014": 53,
+      "2015": 22,
+      "2016": 68,
+      "2017": 52,
+      "2018": 104,
+      "2019": 8,
+      "2021": 1
+    },
+    "precision_verified": false,
+    "independent_availability": false,
+    "all": [
+      {
+        "cut": 3,
+        "source_events": 765,
+        "source_sites": 75,
+        "source_species": 82,
+        "cells_ge_cut": 78,
+        "held": {
+          "events": 425,
+          "sites": 21,
+          "species": 24,
+          "cells": 59
+        },
+        "gate": true,
+        "direct_pair_support": {
+          "site_contrasts": 8,
+          "repeated_comparisons": 50,
+          "distinct_pairs": 46,
+          "species": 14
+        }
+      },
+      {
+        "cut": 5,
+        "source_events": 765,
+        "source_sites": 75,
+        "source_species": 82,
+        "cells_ge_cut": 44,
+        "held": {
+          "events": 345,
+          "sites": 10,
+          "species": 19,
+          "cells": 36
+        },
+        "gate": true,
+        "direct_pair_support": {
+          "site_contrasts": 5,
+          "repeated_comparisons": 27,
+          "distinct_pairs": 25,
+          "species": 10
+        }
+      }
+    ],
+    "geo": [
+      {
+        "cut": 3,
+        "source_events": 376,
+        "source_sites": 49,
+        "source_species": 60,
+        "cells_ge_cut": 40,
+        "held": {
+          "events": 123,
+          "sites": 10,
+          "species": 13,
+          "cells": 24
+        },
+        "gate": true,
+        "direct_pair_support": {
+          "site_contrasts": 2,
+          "repeated_comparisons": 4,
+          "distinct_pairs": 4,
+          "species": 4
+        }
+      },
+      {
+        "cut": 5,
+        "source_events": 376,
+        "source_sites": 49,
+        "source_species": 60,
+        "cells_ge_cut": 18,
+        "held": {
+          "events": 74,
+          "sites": 6,
+          "species": 9,
+          "cells": 10
+        },
+        "gate": false,
+        "direct_pair_support": {
+          "site_contrasts": 0,
+          "repeated_comparisons": 0,
+          "distinct_pairs": 0,
+          "species": 0
+        }
+      }
+    ]
+  }
+}
