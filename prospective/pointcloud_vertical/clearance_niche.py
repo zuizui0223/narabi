@@ -74,7 +74,7 @@ def sensitivity(windows,arm,kind):
     pairs=[(w["arms"]["primary"][kind],w["arms"][arm][kind]) for w in windows]
     pairs=[(a,b) for a,b in pairs if "same_beta_shift" in a and "same_beta_shift" in b]
     if not pairs:return {"n":0}
-    return dict(n=len(pairs),abs_beta0_shift_difference=stats(abs(a["same_beta_shift"]["0"]-b["same_beta_shift"]["0"]) for a,b in pairs),cross_gap_sign_disagreements=sum(np.sign(a["cross_gaps"][k])!=np.sign(b["cross_gaps"][k]) for a,b in pairs for k in a["cross_gaps"]),cross_gap_comparisons=6*len(pairs))
+    return dict(n=len(pairs),abs_beta0_shift_difference=stats(abs(a["same_beta_shift"]["0"]-b["same_beta_shift"]["0"]) for a,b in pairs),cross_gap_sign_disagreements=int(sum(np.sign(a["cross_gaps"][k])!=np.sign(b["cross_gaps"][k]) for a,b in pairs for k in a["cross_gaps"])),cross_gap_comparisons=6*len(pairs))
 def run(f,archive):
     xy,z,c,ret,meta=read(f);lo=xy.min(0)+15
     expected={tuple(w["window"]):w for w in archive["windows"] if "primary" in w};ws=[]

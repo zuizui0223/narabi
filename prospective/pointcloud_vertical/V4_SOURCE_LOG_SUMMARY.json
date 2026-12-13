@@ -1,0 +1,131 @@
+{
+  "run": 49074781627,
+  "artifact": 16659048061,
+  "bird_viewshed": {
+    "doi": "10.5061/dryad.69p8cz905",
+    "files": [
+      {
+        "path": "Data_description_and_R_code.pdf",
+        "size": 51244,
+        "links": {
+          "self": {
+            "href": "/api/v2/files/419264"
+          },
+          "stash:dataset": {
+            "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.69p8cz905"
+          },
+          "stash:version": {
+            "href": "/api/v2/versions/81932"
+          },
+          "stash:files": {
+            "href": "/api/v2/versions/81932/files"
+          },
+          "stash:download": {
+            "href": "/api/v2/files/419264/download"
+          },
+          "curies": [
+            {
+              "name": "stash",
+              "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+              "templated": "true"
+            }
+          ]
+        },
+        "download": {
+          "url": "https://datadryad.org/api/v2/files/419264/download",
+          "name": "Data_description_and_R_code.pdf",
+          "status": 401,
+          "content_type": "application/json; charset=utf-8"
+        }
+      },
+      {
+        "path": "iSSF.txt",
+        "size": 903396,
+        "links": {
+          "self": {
+            "href": "/api/v2/files/419265"
+          },
+          "stash:dataset": {
+            "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.69p8cz905"
+          },
+          "stash:version": {
+            "href": "/api/v2/versions/81932"
+          },
+          "stash:files": {
+            "href": "/api/v2/versions/81932/files"
+          },
+          "stash:download": {
+            "href": "/api/v2/files/419265/download"
+          },
+          "curies": [
+            {
+              "name": "stash",
+              "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+              "templated": "true"
+            }
+          ]
+        },
+        "download": {
+          "url": "https://datadryad.org/api/v2/files/419265/download",
+          "name": "iSSF.txt",
+          "status": 401,
+          "content_type": "application/json; charset=utf-8"
+        }
+      }
+    ],
+    "api": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.69p8cz905",
+    "api_status": 200,
+    "links": {
+      "self": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.69p8cz905"
+      },
+      "stash:versions": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.69p8cz905/versions"
+      },
+      "stash:version": {
+        "href": "/api/v2/versions/81932"
+      },
+      "stash:download": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.69p8cz905/download"
+      },
+      "curies": [
+        {
+          "name": "stash",
+          "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+          "templated": "true"
+        }
+      ]
+    },
+    "version_status": 200,
+    "files_status": 200,
+    "page_status": 200,
+    "public_links": [
+      {
+        "label": "Data_description_and_R_code.pdf",
+        "href": "https://datadryad.org/downloads/file_stream/419264",
+        "receipt": {
+          "url": "https://datadryad.org/downloads/file_stream/419264",
+          "name": "Data_description_and_R_code.pdf",
+          "status": 403,
+          "content_type": "text/html"
+        }
+      },
+      {
+        "label": "iSSF.txt",
+        "href": "https://datadryad.org/downloads/file_stream/419265",
+        "receipt": {
+          "url": "https://datadryad.org/downloads/file_stream/419265",
+          "name": "iSSF.txt",
+          "status": 403,
+          "content_type": "text/html"
+        }
+      }
+    ]
+  },
+  "beech_trophic": {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0378112726008807",
+    "doi": "10.1016/j.foreco.2026.124382",
+    "attachments": [],
+    "status": 403
+  }
+}
