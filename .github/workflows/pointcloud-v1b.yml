@@ -1,0 +1,26 @@
+name: V1B real forest point-cloud structure challenge
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/real_cloud.py','prospective/pointcloud_vertical/V1B_PROTOCOL.md','.github/workflows/pointcloud-v1b.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  real-cloud:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests 'laspy[lazrs]'
+      - run: python prospective/pointcloud_vertical/test_metrics.py
+      - run: python prospective/pointcloud_vertical/real_cloud.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v1b-results
+          path: results/pointcloud_v1b/
+          if-no-files-found: warn
