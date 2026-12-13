@@ -1,0 +1,1555 @@
+{
+  "run": 49084010963,
+  "job": 150985169142,
+  "artifact": 16663497404,
+  "zip_sha256": "b1b773cd96f5e36a8a97f637f427fd67da423091d7c4781e99cff5e15a16003f",
+  "ledger_sha256": "3e63d4684b8d398aa55c800f3b34e7caaa7d5cdd3a08b8cbffe2e1a836e0acbd",
+  "readback": {
+    "observed_gap": 228,
+    "observed_D": 228,
+    "draw_fixed_A": 9348,
+    "draw_D": 27441,
+    "null_support": 456,
+    "null_median": 456,
+    "null_contrast": 446,
+    "max_error": 7.993605777301127e-15
+  },
+  "results": {
+    "Megaplot h8": {
+      "admitted": 18,
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -2.3032428707406756,
+          "median": -0.3434255178439338,
+          "max": 1.8860250887457939,
+          "positive": 7,
+          "negative": 11,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -6.055657458897939,
+          "median": -2.4849083816825503,
+          "max": 2.079035167576678,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -5.590652993150779,
+          "median": -3.053553627836497,
+          "max": 0.9517763793652838,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 18,
+          "min": -5.607470599584888,
+          "median": -2.7451340131960467,
+          "max": 0.8914047394995785,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 17,
+              "min": -0.8020539788424061,
+              "median": 0.9916205618630962,
+              "max": 8.174479867409902,
+              "positive": 14,
+              "negative": 3,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 7,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 17,
+              "min": -3.2657066103416597,
+              "median": 1.0317941930044565,
+              "max": 5.571721596680927,
+              "positive": 15,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 6,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": 0.26039048518457353,
+              "median": 1.2136941533276628,
+              "max": 7.099491624770535,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": true
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 16,
+              "min": -0.9392784890416914,
+              "median": 0.8184437012805108,
+              "max": 8.158069394978078,
+              "positive": 13,
+              "negative": 3,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 8,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 17,
+              "min": -3.009799946679732,
+              "median": 0.7403209242105362,
+              "max": 5.13993553477747,
+              "positive": 15,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 17,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": 0.19434474962656623,
+              "median": 1.0273588772878857,
+              "max": 7.014958906860957,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": true
+        }
+      },
+      "both_gate": true,
+      "components": {
+        "0": {
+          "n": 18,
+          "min": 8,
+          "median": 14.5,
+          "max": 25,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 18,
+          "min": 14,
+          "median": 44,
+          "max": 85,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot h12": {
+      "admitted": 18,
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -2.3032428707406756,
+          "median": -0.3434255178439338,
+          "max": 1.8860250887457939,
+          "positive": 7,
+          "negative": 11,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -6.055657458897939,
+          "median": -1.9971655017057037,
+          "max": 2.079035167576678,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -5.590652993150779,
+          "median": -3.053553627836497,
+          "max": 0.9517763793652838,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 18,
+          "min": -5.607470599584888,
+          "median": -2.304181677739336,
+          "max": 0.9682776610642403,
+          "positive": 5,
+          "negative": 13,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 16,
+              "min": -1.0761442241952883,
+              "median": 0.9611418002103187,
+              "max": 8.178071226089536,
+              "positive": 13,
+              "negative": 3,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 1,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 17,
+              "min": -3.2213680759160788,
+              "median": 1.1046990255815077,
+              "max": 5.620667147791816,
+              "positive": 15,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 7,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": 0.2984906428291936,
+              "median": 1.4379730550589889,
+              "max": 7.169765697558742,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": true
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 17,
+              "min": -0.8896944252318173,
+              "median": 0.7134967919790376,
+              "max": 8.13110428186555,
+              "positive": 13,
+              "negative": 4,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 5,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 17,
+              "min": -3.0457999135117078,
+              "median": 0.907377600737564,
+              "max": 5.302247749075532,
+              "positive": 15,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 10,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": 0.21184472038242586,
+              "median": 1.2997320062973172,
+              "max": 7.042706900662095,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": true
+        }
+      },
+      "both_gate": true,
+      "components": {
+        "0": {
+          "n": 18,
+          "min": 8,
+          "median": 14.5,
+          "max": 25,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 18,
+          "min": 13,
+          "median": 42.5,
+          "max": 85,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot h8_first": {
+      "admitted": 18,
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -2.0285886914299565,
+          "median": -1.0742039325078876,
+          "max": 0.7774231155885731,
+          "positive": 4,
+          "negative": 14,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -3.575374476723293,
+          "median": -1.3401240693960457,
+          "max": 0.612157839018745,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -3.594610274164752,
+          "median": -1.7288695679597479,
+          "max": 0.6153120955849376,
+          "positive": 2,
+          "negative": 16,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 18,
+          "min": -3.91367375752169,
+          "median": -1.3623530185558534,
+          "max": 0.5431934535079144,
+          "positive": 3,
+          "negative": 15,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 18,
+              "min": -4.568094951685978,
+              "median": 0.34011542654764115,
+              "max": 1.6278405544124346,
+              "positive": 14,
+              "negative": 4,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 18,
+              "min": -2.6092620750306708,
+              "median": 0.33803022069201405,
+              "max": 2.466089761217856,
+              "positive": 14,
+              "negative": 4,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": -4.014717120041184,
+              "median": 0.4233178100274244,
+              "max": 1.8381338494234365,
+              "positive": 17,
+              "negative": 1,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": true
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 18,
+              "min": -4.5295171589319905,
+              "median": 0.27613272992517146,
+              "max": 1.5580983595786977,
+              "positive": 14,
+              "negative": 4,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 18,
+              "min": -2.54946414372346,
+              "median": 0.2981542527949139,
+              "max": 2.2271566844283637,
+              "positive": 15,
+              "negative": 3,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": -4.073375169525469,
+              "median": 0.35894105527827436,
+              "max": 1.759613940614245,
+              "positive": 17,
+              "negative": 1,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": true
+        }
+      },
+      "both_gate": true,
+      "components": {
+        "0": {
+          "n": 18,
+          "min": 1,
+          "median": 4.5,
+          "max": 9,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 18,
+          "min": 4,
+          "median": 11.5,
+          "max": 26,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "Megaplot h8_1m": {
+      "admitted": 18,
+      "observed": {
+        "C_A": {
+          "n": 18,
+          "min": -1.8251621150303388,
+          "median": 0.1879948510592655,
+          "max": 1.9550035680266529,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 18,
+          "min": -3.5319576605226097,
+          "median": 0.20687824237127517,
+          "max": 2.043552112816581,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 18,
+          "min": -3.540128595897669,
+          "median": 0.24533882101149507,
+          "max": 2.042962789438983,
+          "positive": 10,
+          "negative": 8,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 18,
+          "min": -3.6912691301675804,
+          "median": 0.09291716853842358,
+          "max": 1.885934466068715,
+          "positive": 9,
+          "negative": 9,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 18,
+              "min": -2.3856238203938354,
+              "median": 1.1717696221308231,
+              "max": 5.6061005939092645,
+              "positive": 12,
+              "negative": 6,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 18,
+              "min": -0.2715096345554002,
+              "median": 2.3218120836862495,
+              "max": 7.971661960131243,
+              "positive": 16,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": 0.1335517481175632,
+              "median": 1.8671100232731137,
+              "max": 6.37605442707401,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 18,
+              "min": -2.3464551287043083,
+              "median": 1.0576142564072342,
+              "max": 5.539267180901432,
+              "positive": 12,
+              "negative": 6,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 18,
+              "min": -0.2755999607177575,
+              "median": 2.373188551250374,
+              "max": 7.956311540108297,
+              "positive": 16,
+              "negative": 2,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 18,
+              "min": 0.14167723095995743,
+              "median": 1.825551856585805,
+              "max": 6.34476376716332,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 18,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 18,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        }
+      },
+      "both_gate": false,
+      "components": {
+        "0": {
+          "n": 18,
+          "min": 1,
+          "median": 1,
+          "max": 4,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 18,
+          "min": 27,
+          "median": 79.5,
+          "max": 122,
+          "positive": 18,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer h8": {
+      "admitted": 1,
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.11979573535147559,
+          "median": 0.11979573535147559,
+          "max": 0.11979573535147559,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.2201120802034815,
+          "median": 0.2201120802034815,
+          "max": 0.2201120802034815,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": -2.9856096293482794,
+          "median": -2.9856096293482794,
+          "max": -2.9856096293482794,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 1,
+          "min": -0.025843739466052895,
+          "median": -0.025843739466052895,
+          "max": -0.025843739466052895,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": 0.20811578455772128,
+              "median": 0.20811578455772128,
+              "max": 0.20811578455772128,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 2.741989825224074,
+              "median": 2.741989825224074,
+              "max": 2.741989825224074,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 2.596893458338375,
+              "median": 2.596893458338375,
+              "max": 2.596893458338375,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": -0.22835176576911032,
+              "median": -0.22835176576911032,
+              "max": -0.22835176576911032,
+              "positive": 0,
+              "negative": 1,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 2.5756421789986303,
+              "median": 2.5756421789986303,
+              "max": 2.5756421789986303,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 1.723588924533674,
+              "median": 1.723588924533674,
+              "max": 1.723588924533674,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 99,
+              "median": 99,
+              "max": 99,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        }
+      },
+      "both_gate": false,
+      "components": {
+        "0": {
+          "n": 1,
+          "min": 10,
+          "median": 10,
+          "max": 10,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 1,
+          "min": 28,
+          "median": 28,
+          "max": 28,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer h12": {
+      "admitted": 1,
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.11979573535147559,
+          "median": 0.11979573535147559,
+          "max": 0.11979573535147559,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.2201120802034815,
+          "median": 0.2201120802034815,
+          "max": 0.2201120802034815,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": -2.9856096293482794,
+          "median": -2.9856096293482794,
+          "max": -2.9856096293482794,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 1,
+          "min": -0.025843739466052895,
+          "median": -0.025843739466052895,
+          "max": -0.025843739466052895,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": 0.20446653249058233,
+              "median": 0.20446653249058233,
+              "max": 0.20446653249058233,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 2.730962886055389,
+              "median": 2.730962886055389,
+              "max": 2.730962886055389,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 2.651129436474958,
+              "median": 2.651129436474958,
+              "max": 2.651129436474958,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": -0.25476253224370016,
+              "median": -0.25476253224370016,
+              "max": -0.25476253224370016,
+              "positive": 0,
+              "negative": 1,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 2.602075932850094,
+              "median": 2.602075932850094,
+              "max": 2.602075932850094,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 1.8409712056862189,
+              "median": 1.8409712056862189,
+              "max": 1.8409712056862189,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        }
+      },
+      "both_gate": false,
+      "components": {
+        "0": {
+          "n": 1,
+          "min": 10,
+          "median": 10,
+          "max": 10,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 1,
+          "min": 28,
+          "median": 28,
+          "max": 28,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer h8_first": {
+      "admitted": 1,
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.11979573535147559,
+          "median": 0.11979573535147559,
+          "max": 0.11979573535147559,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.2201120802034815,
+          "median": 0.2201120802034815,
+          "max": 0.2201120802034815,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": -2.9856096293482794,
+          "median": -2.9856096293482794,
+          "max": -2.9856096293482794,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 1,
+          "min": -0.025843739466052895,
+          "median": -0.025843739466052895,
+          "max": -0.025843739466052895,
+          "positive": 0,
+          "negative": 1,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": 0.1826292775530387,
+              "median": 0.1826292775530387,
+              "max": 0.1826292775530387,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 2.757382661016625,
+              "median": 2.757382661016625,
+              "max": 2.757382661016625,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 2.479389885535877,
+              "median": 2.479389885535877,
+              "max": 2.479389885535877,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": -0.30834437597557773,
+              "median": -0.30834437597557773,
+              "max": -0.30834437597557773,
+              "positive": 0,
+              "negative": 1,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 2.563551428450457,
+              "median": 2.563551428450457,
+              "max": 2.563551428450457,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 1.612798530703798,
+              "median": 1.612798530703798,
+              "max": 1.612798530703798,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        }
+      },
+      "both_gate": false,
+      "components": {
+        "0": {
+          "n": 1,
+          "min": 10,
+          "median": 10,
+          "max": 10,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 1,
+          "min": 28,
+          "median": 28,
+          "max": 28,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "MixedConifer h8_1m": {
+      "admitted": 1,
+      "observed": {
+        "C_A": {
+          "n": 1,
+          "min": 0.6995616774897275,
+          "median": 0.6995616774897275,
+          "max": 0.6995616774897275,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_L": {
+          "n": 1,
+          "min": 0.704780680538521,
+          "median": 0.704780680538521,
+          "max": 0.704780680538521,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_K": {
+          "n": 1,
+          "min": 0.6727959361779625,
+          "median": 0.6727959361779625,
+          "max": 0.6727959361779625,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "C_W": {
+          "n": 1,
+          "min": 0.6788214802940393,
+          "median": 0.6788214802940393,
+          "max": 0.6788214802940393,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "refs": {
+        "nested": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": -0.04406904657258082,
+              "median": -0.04406904657258082,
+              "max": -0.04406904657258082,
+              "positive": 0,
+              "negative": 1,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 5.728802697096432,
+              "median": 5.728802697096432,
+              "max": 5.728802697096432,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 1.2920712649496169,
+              "median": 1.2920712649496169,
+              "max": 1.2920712649496169,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        },
+        "strict_only": {
+          "C_L": {
+            "contrast": {
+              "n": 1,
+              "min": 0.002988223018691727,
+              "median": 0.002988223018691727,
+              "max": 0.002988223018691727,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_K": {
+            "contrast": {
+              "n": 1,
+              "min": 5.688829719179191,
+              "median": 5.688829719179191,
+              "max": 5.688829719179191,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "C_W": {
+            "contrast": {
+              "n": 1,
+              "min": 1.2955375099222035,
+              "median": 1.2955375099222035,
+              "max": 1.2955375099222035,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            },
+            "valid_draws": {
+              "n": 1,
+              "min": 49,
+              "median": 49,
+              "max": 49,
+              "positive": 1,
+              "negative": 0,
+              "ties": 0
+            }
+          },
+          "max_A_error": 0,
+          "gate": false
+        }
+      },
+      "both_gate": false,
+      "components": {
+        "0": {
+          "n": 1,
+          "min": 7,
+          "median": 7,
+          "max": 7,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "2": {
+          "n": 1,
+          "min": 36,
+          "median": 36,
+          "max": 36,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    }
+  }
+}
