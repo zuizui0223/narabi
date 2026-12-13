@@ -1,0 +1,28 @@
+name: V6C bounded COPC spatial read of original Swallow Falls query
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/copc_range_external.py','prospective/pointcloud_vertical/V6C_PROTOCOL.md','.github/workflows/pointcloud-v6c.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyproj requests shapely 'laspy[lazrs]==2.5.0'
+      - run: python prospective/pointcloud_vertical/copc_range_external.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v6c-swallow
+          path: results/pointcloud_v6c/V6C_RESULT.json
+          if-no-files-found: warn
