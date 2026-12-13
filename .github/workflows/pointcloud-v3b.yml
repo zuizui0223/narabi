@@ -1,0 +1,23 @@
+name: V3B ray-aware occupancy and partial identification
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/ray_bounds.py','prospective/pointcloud_vertical/V3B_PROTOCOL.md','.github/workflows/pointcloud-v3b.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ray-bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python prospective/pointcloud_vertical/ray_bounds.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pointcloud-v3b-results
+          path: results/pointcloud_v3b/
