@@ -1,0 +1,96 @@
+{
+  "run": 49055798017,
+  "job": 150895446220,
+  "artifact": 16651441505,
+  "summary": {
+    "Megaplot": {
+      "url": "https://raw.githubusercontent.com/r-lidar/lidR/master/inst/extdata/Megaplot.laz",
+      "source": {
+        "bytes": 369533,
+        "sha256": "e6526a427e3a7554dc7fd9df13900b8365b2136c6ff219a9fc130844c853a627",
+        "verified": "git:c63c63d317fc728e7bfe6608d0338cb9651a3dfb"
+      },
+      "summary": {
+        "n_windows": 20,
+        "admitted": 18,
+        "pairs": 153,
+        "similar_h95": {
+          "n": 94,
+          "median_cdf_distance": 0.046977334783070035,
+          "max_cdf_distance": 0.17257127734412658
+        },
+        "other_h95": {
+          "n": 59,
+          "median_cdf_distance": 0.09193809593590678,
+          "max_cdf_distance": 0.2074193950382594
+        },
+        "raw_vs_primary": {
+          "n": 18,
+          "median_cdf_distance": 0.00955279634190188
+        },
+        "first_vs_primary": {
+          "n": 18,
+          "median_cdf_distance": 0.0480853584039241
+        },
+        "classified_only_vs_primary": {
+          "n": 0,
+          "median_cdf_distance": null
+        },
+        "thinning": {
+          "n": 18,
+          "median_abs_h95": 0.07337500000000041,
+          "median_cdf_distance": 0.0037098078526760364
+        }
+      }
+    },
+    "MixedConifer": {
+      "url": "https://raw.githubusercontent.com/r-lidar/lidR/master/inst/extdata/MixedConifer.laz",
+      "source": {
+        "bytes": 266595,
+        "sha256": "b7af31a4cf752044e493c3620d4f4301aa41553dd840502569f2f110ad876eb3",
+        "verified": "git:4dd67faeb32edb3ab9a4e52802e4fba041fb7420"
+      },
+      "summary": {
+        "n_windows": 1,
+        "admitted": 1,
+        "pairs": 0,
+        "similar_h95": {
+          "n": 0,
+          "median_cdf_distance": null,
+          "max_cdf_distance": null
+        },
+        "other_h95": {
+          "n": 0,
+          "median_cdf_distance": null,
+          "max_cdf_distance": null
+        },
+        "raw_vs_primary": {
+          "n": 1,
+          "median_cdf_distance": 0.036017572966202366
+        },
+        "first_vs_primary": {
+          "n": 1,
+          "median_cdf_distance": 0
+        },
+        "classified_only_vs_primary": {
+          "n": 0,
+          "median_cdf_distance": null
+        },
+        "thinning": {
+          "n": 1,
+          "median_abs_h95": 0.05135591650120119,
+          "median_cdf_distance": 0.003754792316525156
+        }
+      }
+    },
+    "Asiago_pre": {
+      "url": "https://zenodo.org/records/17934978/files/Asiago_preTaglio_AirborneLS-UTM32.laz?download=1",
+      "source": {
+        "bytes": 821814,
+        "sha256": "f693cc1382bfcf9d5b9ee267605e22aa6ea4b87e09ad600b7c047621edc86c7f",
+        "verified": "md5:8f8ede7c55b64540c3bd86e80ad92869"
+      },
+      "stop": "missing classified ground"
+    }
+  }
+}
