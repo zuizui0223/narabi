@@ -1,0 +1,33 @@
+name: V8 fixed-ground return density and class sensitivity
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: ['prospective/pointcloud_vertical/measurement_external.py','prospective/pointcloud_vertical/measurement_sensitivity.py','prospective/pointcloud_vertical/V8_PROTOCOL.md','.github/workflows/pointcloud-v8.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  site:
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [SERC, SWALLOW]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'numpy==2.3.5' 'scipy==1.17.0' 'pyproj==3.8.0' 'shapely==2.2.0' 'laspy[lazrs]==2.5.0' 'lazrs==0.5.3' 'requests==2.34.2'
+      - run: python -c "import sys; sys.path.insert(0,'prospective/pointcloud_vertical'); import measurement_sensitivity as m; m.tests()"
+      - run: python prospective/pointcloud_vertical/measurement_external.py ${{ matrix.site }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v8-${{ matrix.site }}
+          path: results/pointcloud_v8/${{ matrix.site }}/
+          if-no-files-found: error

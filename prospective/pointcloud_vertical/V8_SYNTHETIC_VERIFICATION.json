@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "optimized_reference_checks": 854,
+  "maximum_absolute_error": 0.0,
+  "synthetic_candidates": 2353,
+  "elapsed_seconds": 4.97420077499919,
+  "scope": "Synthetic inputs only; before V8 real-cloud scoring",
+  "independent_selftest": true,
+  "code_sha256": {
+    "measurement_sensitivity.py": "f8747f5a7aab7946ed693b32f52ecd4c8483decbfdffcf1751388a903a2e8123",
+    "measurement_external.py": "5e05591cb3ab03dd8b3530200a230996f7cfec1491e9d1703f21f4e224fed174",
+    "v8_independent_readback.py": "d1ff0f170ccce08b6ffb67e8950996df62b7f6a1705af37144a417484a3e65cc"
+  }
+}
