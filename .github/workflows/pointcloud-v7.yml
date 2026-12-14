@@ -1,0 +1,37 @@
+name: pointcloud-v7-recorded-share
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths:
+      - prospective/pointcloud_vertical/V7_PROTOCOL.md
+      - prospective/pointcloud_vertical/gomes_diel_forecast.py
+      - prospective/pointcloud_vertical/gomes_input_replay.py
+      - results/archives/V7_GOMES_INPUTS.zip
+      - .github/workflows/pointcloud-v7.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recorded-share:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 scipy==1.17.0
+      - name: Extract preserved tabular inputs
+        run: python -m zipfile -e results/archives/V7_GOMES_INPUTS.zip results/pointcloud_v7_inputs
+      - name: Independently replay annotation and position consistency
+        run: python prospective/pointcloud_vertical/gomes_input_replay.py --output results/pointcloud_v7_inputs/V7_INPUT_READBACK.json
+      - name: Fit frozen models and score withheld nights
+        run: python prospective/pointcloud_vertical/gomes_diel_forecast.py --input results/pointcloud_v7_inputs/checked/recording_checked/paired_windows.csv.gz --readback results/pointcloud_v7_inputs/V7_INPUT_READBACK.json --output-dir results/pointcloud_v7
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pointcloud-v7-recorded-share
+          path: |
+            results/pointcloud_v7/*.json
+            results/pointcloud_v7/*.csv
+            results/pointcloud_v7_inputs/V7_INPUT_READBACK.json
