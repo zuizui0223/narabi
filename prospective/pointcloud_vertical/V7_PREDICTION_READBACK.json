@@ -1,0 +1,1494 @@
+{
+  "status": "EXACT_INDEPENDENT_PREDICTION_READBACK",
+  "scope": "Independent arithmetic and split/eligibility readback of frozen V7 outputs; no optimizer execution or model retuning.",
+  "implementation": "Python standard library csv, gzip, math, collections and json only; no import or execution of gomes_diel_forecast.py or its helpers; Helmert entries derived by closed form.",
+  "python": "3.12.16",
+  "execution_commit": "feb4d9b0eb314d7131482c37eabe54db1893f5de",
+  "absolute_numeric_tolerance": 1e-10,
+  "files": {
+    "results/pointcloud_v7_inputs/checked/recording_checked/paired_windows.csv.gz": {
+      "bytes": 19375,
+      "sha256": "7cb3f164ae6b8561cb66da3fed29c88cd7823b0547ee32078dbc75d4bd3cafed"
+    },
+    "prospective/pointcloud_vertical/V7_INPUT_READBACK.json": {
+      "bytes": 4529,
+      "sha256": "705d07602c83718b2acab7d4299af118d860968381223902b7c5f068c4bbfc0d"
+    },
+    "prospective/pointcloud_vertical/V7_PROTOCOL.md": {
+      "bytes": 6236,
+      "sha256": "a0e5692583e02cd895873cde9bfb72b169349744568bfd4e3eb99f68f2ef65ff"
+    },
+    "prospective/pointcloud_vertical/gomes_diel_forecast.py": {
+      "bytes": 20193,
+      "sha256": "8422902671f345c8b0f4000f831b4dc743ee243c97d48bd4b954ca3b87788834"
+    },
+    "results/pointcloud_v7/V7_RESULT.json": {
+      "bytes": 796183,
+      "sha256": "35b0a2d5a758700bdc030ea77b1ed7b2aa55d2a4f90cc8b027fcbda9f3fd35ff"
+    },
+    "results/pointcloud_v7/V7_HELD_PREDICTIONS.csv": {
+      "bytes": 448812,
+      "sha256": "da649c1a11428d9260f40517285a5ca45af90ca55f374a22b601ac8fc8647a52"
+    }
+  },
+  "formulas": {
+    "weight": "1 / (number of scored nights * number of towers in this night * number of species in this tower-night * number of eligible hours in this species-tower-night)",
+    "held_probability": "sigmoid(a[species,tower] + b1*u + b2*v + d[species]*u), omitting absent model terms",
+    "fractional_cross_entropy": "max(eta,0) + log1p(exp(-abs(eta))) - y*eta; y=high/(low+high)",
+    "scaled_Helmert_entry": "H[k,j]=sqrt(S)/sqrt((j+1)(j+2)) for k<=j; -(j+1) times that value for k=j+1; 0 otherwise; d=H theta",
+    "penalty": "0.5*lambda*(sum(a^2)/C + b1^2+b2^2+sum(theta^2)), omitting absent model terms",
+    "gradient": "sum_rows w*x*(sigmoid(x dot beta)-y) + lambda*penalty_diagonal*beta",
+    "reaggregation": "Rebuild all four levels of weights after each per-night/per-label restriction or night/label deletion; no model refit."
+  },
+  "independently_reconstructed_input_audit": {
+    "rows": 744,
+    "positive_total_rows": 309,
+    "zero_total_rows": 435,
+    "nights": [
+      "2018-04-10",
+      "2018-04-11",
+      "2018-04-12",
+      "2018-04-13",
+      "2018-04-14",
+      "2018-04-15",
+      "2018-04-16",
+      "2018-04-17",
+      "2018-04-18"
+    ],
+    "species": [
+      "cormura_brevirostris",
+      "myotis_riparius",
+      "peropteryx_kappleri",
+      "peropteryx_macrotis",
+      "saccopteryx_bilineata",
+      "saccopteryx_leptura"
+    ],
+    "paired_hours": 124,
+    "input_sha256": "7cb3f164ae6b8561cb66da3fed29c88cd7823b0547ee32078dbc75d4bd3cafed",
+    "input_readback_sha256": "705d07602c83718b2acab7d4299af118d860968381223902b7c5f068c4bbfc0d"
+  },
+  "counts": {
+    "folds": 30,
+    "model_fits_read_back": 90,
+    "prediction_rows": 1182,
+    "held_probabilities": 3546,
+    "full_strategy_aggregations": 6,
+    "integer_or_structural_and_numeric_checks": 41666
+  },
+  "checks_by_category": {
+    "basis_scaled_orthogonality": 723,
+    "basis_sum_zero": 147,
+    "coefficient_exact": 180,
+    "coefficient_keys": 90,
+    "coefficient_metadata": 270,
+    "coefficient_numeric": 801,
+    "convergence": 360,
+    "convergence_threshold": 90,
+    "eligibility_exact": 1020,
+    "eligibility_keys": 210,
+    "fold_score_exact": 90,
+    "fold_score_keys": 90,
+    "fold_score_numeric": 270,
+    "fold_status": 60,
+    "fold_weights": 1182,
+    "held_absolute_error": 3546,
+    "held_logit": 3546,
+    "held_loss": 3546,
+    "held_p": 3546,
+    "input_audit_exact": 8,
+    "input_audit_keys": 1,
+    "input_domains": 4464,
+    "input_keys": 1,
+    "input_panel": 127,
+    "prediction_input": 8274,
+    "prediction_keys": 4730,
+    "prediction_rows": 31,
+    "provenance": 9,
+    "run_metadata": 12,
+    "slope_sum_zero": 90,
+    "splits": 126,
+    "strategy_summary_exact": 498,
+    "strategy_summary_keys": 480,
+    "strategy_summary_numeric": 1350,
+    "strategy_weights": 1182,
+    "training_gradient": 90,
+    "training_objective": 270,
+    "weight_sums": 156
+  },
+  "maximum_absolute_differences": {
+    "basis_scaled_orthogonality": 2.6645352591003757e-15,
+    "basis_sum_zero": 0.0,
+    "coefficient_numeric": 5.551115123125783e-16,
+    "convergence_threshold": 0.0,
+    "fold_score_numeric": 3.3306690738754696e-16,
+    "fold_weights": 0.0,
+    "held_absolute_error": 2.220446049250313e-16,
+    "held_logit": 1.7763568394002505e-15,
+    "held_loss": 4.440892098500626e-16,
+    "held_p": 2.220446049250313e-16,
+    "prediction_input": 0.0,
+    "slope_sum_zero": 4.440892098500626e-16,
+    "strategy_summary_numeric": 3.3306690738754696e-16,
+    "strategy_weights": 0.0,
+    "training_gradient": 1.0137290312739466e-16,
+    "training_objective": 2.7755575615628914e-16,
+    "weight_sums": 2.220446049250313e-16
+  },
+  "largest_independently_recomputed_training_gradient": 4.4873419632451145e-08,
+  "model_fits_rerun": 0,
+  "forecast_module_imported": false,
+  "all_train_test_nights_disjoint": true,
+  "training_eligibility_and_unseen_cell_exclusions_verified": true,
+  "all_saved_predictions_and_scores_match": true,
+  "fold_audits": [
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-10",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 286,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 23,
+      "test_zero_total_rows": 43,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 4.5045688255591475e-10,
+        "M1": 2.8885912312266726e-09,
+        "M2": 1.0631145369848632e-08
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-11",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 282,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 27,
+      "test_zero_total_rows": 45,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 9.248803658698512e-10,
+        "M1": 1.0526715433362144e-08,
+        "M2": 3.2749502424170296e-08
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-12",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 254,
+      "training_roster": [
+        "cormura_brevirostris",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 10,
+      "scored_rows": 44,
+      "test_zero_total_rows": 71,
+      "excluded_label_keys": [
+        [
+          "2018-04-12",
+          "green",
+          "myotis_riparius",
+          0
+        ],
+        [
+          "2018-04-12",
+          "green",
+          "myotis_riparius",
+          22
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          5
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          19
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          23
+        ]
+      ],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 5.76039920990412e-10,
+        "M1": 5.11394548994952e-09,
+        "M2": 2.845499161166845e-08
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-13",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 268,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 41,
+      "test_zero_total_rows": 49,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.3344750167230838e-09,
+        "M1": 5.2209846968746115e-09,
+        "M2": 5.523714464560764e-09
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-14",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 270,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 39,
+      "test_zero_total_rows": 33,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 2.92220789992019e-09,
+        "M1": 1.6335434679983392e-08,
+        "M2": 1.9492396458216377e-08
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-15",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 277,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 32,
+      "test_zero_total_rows": 40,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 9.812036870938262e-10,
+        "M1": 4.277905211926697e-09,
+        "M2": 4.214866248120758e-09
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-16",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 285,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 24,
+      "test_zero_total_rows": 54,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 2.0807705434968543e-09,
+        "M1": 4.020859407146554e-09,
+        "M2": 1.6327166466479498e-08
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-17",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 286,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 23,
+      "test_zero_total_rows": 43,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 3.041015889625187e-10,
+        "M1": 4.269259391322111e-09,
+        "M2": 7.402747244627389e-09
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-18",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 258,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 11,
+      "scored_rows": 47,
+      "test_zero_total_rows": 57,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          1
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          2
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          22
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          23
+        ]
+      ],
+      "independent_max_abs_gradient": {
+        "M0": 4.76614070909695e-10,
+        "M1": 2.5670040956706115e-09,
+        "M2": 8.48234462226885e-09
+      }
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "chronological",
+      "fold": "train_10_15_test_16_18",
+      "training_nights": 6,
+      "test_nights": 3,
+      "training_positive_rows": 211,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 11,
+      "scored_rows": 94,
+      "test_zero_total_rows": 154,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          1
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          2
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          22
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          23
+        ]
+      ],
+      "independent_max_abs_gradient": {
+        "M0": 4.012085545734845e-09,
+        "M1": 7.566064424285868e-10,
+        "M2": 1.4929080026024333e-08
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-10",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 286,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 23,
+      "test_zero_total_rows": 43,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 3.7592552910642105e-09,
+        "M1": 2.792776261986707e-09,
+        "M2": 6.586207499195175e-09
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-11",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 282,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 27,
+      "test_zero_total_rows": 45,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.7981802814337824e-09,
+        "M1": 2.7255899124039445e-09,
+        "M2": 1.9704655004025573e-08
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-12",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 254,
+      "training_roster": [
+        "cormura_brevirostris",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 10,
+      "scored_rows": 44,
+      "test_zero_total_rows": 71,
+      "excluded_label_keys": [
+        [
+          "2018-04-12",
+          "green",
+          "myotis_riparius",
+          0
+        ],
+        [
+          "2018-04-12",
+          "green",
+          "myotis_riparius",
+          22
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          5
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          19
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          23
+        ]
+      ],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 2.037525227965159e-09,
+        "M1": 1.7244312172865275e-09,
+        "M2": 1.7581655524143668e-08
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-13",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 268,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 41,
+      "test_zero_total_rows": 49,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.1821192133197882e-08,
+        "M1": 7.157826159803586e-09,
+        "M2": 9.95294712196216e-09
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-14",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 270,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 39,
+      "test_zero_total_rows": 33,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.0640634727072083e-08,
+        "M1": 6.86294255290449e-09,
+        "M2": 5.064934374254121e-09
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-15",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 277,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 32,
+      "test_zero_total_rows": 40,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.4285987168629125e-09,
+        "M1": 7.495794851302123e-09,
+        "M2": 4.091302957499269e-09
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-16",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 285,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 24,
+      "test_zero_total_rows": 54,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 3.4033235231725745e-09,
+        "M1": 3.4991991293463823e-09,
+        "M2": 1.4908787661013778e-08
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-17",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 286,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 23,
+      "test_zero_total_rows": 43,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.12132832717917e-08,
+        "M1": 2.07460575406054e-09,
+        "M2": 4.4873419632451145e-08
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-18",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 258,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 11,
+      "scored_rows": 47,
+      "test_zero_total_rows": 57,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          1
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          2
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          22
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          23
+        ]
+      ],
+      "independent_max_abs_gradient": {
+        "M0": 1.7019030776679878e-09,
+        "M1": 3.9402787439107856e-09,
+        "M2": 1.078898738903454e-08
+      }
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "chronological",
+      "fold": "train_10_15_test_16_18",
+      "training_nights": 6,
+      "test_nights": 3,
+      "training_positive_rows": 211,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 11,
+      "scored_rows": 94,
+      "test_zero_total_rows": 154,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          1
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          2
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          22
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          23
+        ]
+      ],
+      "independent_max_abs_gradient": {
+        "M0": 4.0572007501673765e-09,
+        "M1": 4.068818999498729e-09,
+        "M2": 1.3255611353848399e-08
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-10",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 286,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 23,
+      "test_zero_total_rows": 43,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.4898550188685578e-09,
+        "M1": 3.047260899442824e-09,
+        "M2": 5.523307395678039e-09
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-11",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 282,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 27,
+      "test_zero_total_rows": 45,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 4.0281956503046557e-10,
+        "M1": 1.1018380095036834e-09,
+        "M2": 1.2916888210076638e-08
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-12",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 254,
+      "training_roster": [
+        "cormura_brevirostris",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 10,
+      "scored_rows": 44,
+      "test_zero_total_rows": 71,
+      "excluded_label_keys": [
+        [
+          "2018-04-12",
+          "green",
+          "myotis_riparius",
+          0
+        ],
+        [
+          "2018-04-12",
+          "green",
+          "myotis_riparius",
+          22
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          5
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          19
+        ],
+        [
+          "2018-04-12",
+          "red",
+          "myotis_riparius",
+          23
+        ]
+      ],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.161973367351521e-09,
+        "M1": 9.676223961462786e-09,
+        "M2": 1.0852801029387349e-08
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-13",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 268,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 41,
+      "test_zero_total_rows": 49,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 3.535942227900343e-09,
+        "M1": 1.5182453067647504e-09,
+        "M2": 4.675768895115104e-09
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-14",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 270,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 39,
+      "test_zero_total_rows": 33,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.6291558896201763e-09,
+        "M1": 2.7385002633606437e-09,
+        "M2": 1.2248280836617276e-08
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-15",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 277,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 32,
+      "test_zero_total_rows": 40,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.4784868194095066e-09,
+        "M1": 2.803522238924855e-08,
+        "M2": 8.10523852461803e-09
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-16",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 285,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 24,
+      "test_zero_total_rows": 54,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 2.0100327123226402e-09,
+        "M1": 5.461774220828081e-09,
+        "M2": 3.557931667189963e-08
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-17",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 286,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 12,
+      "scored_rows": 23,
+      "test_zero_total_rows": 43,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [],
+      "independent_max_abs_gradient": {
+        "M0": 1.563489206916728e-08,
+        "M1": 2.6853880794172266e-08,
+        "M2": 3.31023825191068e-08
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "fold": "hold_2018-04-18",
+      "training_nights": 8,
+      "test_nights": 1,
+      "training_positive_rows": 258,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 11,
+      "scored_rows": 47,
+      "test_zero_total_rows": 57,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          1
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          2
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          22
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          23
+        ]
+      ],
+      "independent_max_abs_gradient": {
+        "M0": 3.135647763143068e-09,
+        "M1": 1.8261194880027365e-08,
+        "M2": 1.576066031936524e-08
+      }
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "chronological",
+      "fold": "train_10_15_test_16_18",
+      "training_nights": 6,
+      "test_nights": 3,
+      "training_positive_rows": 211,
+      "training_roster": [
+        "cormura_brevirostris",
+        "myotis_riparius",
+        "peropteryx_kappleri",
+        "peropteryx_macrotis",
+        "saccopteryx_bilineata",
+        "saccopteryx_leptura"
+      ],
+      "training_cells": 11,
+      "scored_rows": 94,
+      "test_zero_total_rows": 154,
+      "excluded_label_keys": [],
+      "excluded_cell_keys": [
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          1
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          2
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          22
+        ],
+        [
+          "2018-04-18",
+          "red",
+          "peropteryx_macrotis",
+          23
+        ]
+      ],
+      "independent_max_abs_gradient": {
+        "M0": 4.789006474367752e-10,
+        "M1": 2.624016344054264e-08,
+        "M2": 1.642275848819097e-08
+      }
+    }
+  ],
+  "strategy_audits": [
+    {
+      "lambda": 0.01,
+      "strategy": "leave_one_night_out",
+      "rows": 300,
+      "score": {
+        "rows": 300,
+        "nights": 9,
+        "labels": 6,
+        "loss": {
+          "M0": 0.36445371931257503,
+          "M1": 0.398718144455705,
+          "M2": 0.4094466591459646
+        },
+        "absolute_share_error": {
+          "M0": 0.21447192396132228,
+          "M1": 0.2255339290499439,
+          "M2": 0.2274090266803909
+        },
+        "gain_M1_minus_M2": -0.010728514690259594,
+        "gain_M0_minus_M1": -0.034264425143129995,
+        "gain_M0_minus_M2": -0.04499293983338959
+      },
+      "scored_nights": 9,
+      "scored_labels": 6,
+      "minimum_scored_labels_per_night": 5,
+      "positive_gain_nights": 5,
+      "per_night_gain": {
+        "2018-04-10": 0.01325188871051114,
+        "2018-04-11": -0.13700533305081697,
+        "2018-04-12": 0.02172046872758321,
+        "2018-04-13": 0.02809706858545935,
+        "2018-04-14": 0.008452054095307665,
+        "2018-04-15": -0.002144192286101465,
+        "2018-04-16": -0.012645123771685252,
+        "2018-04-17": -0.025546475800145796,
+        "2018-04-18": 0.009263012577551938
+      },
+      "leave_one_night_gain": {
+        "2018-04-10": -0.013726065115355901,
+        "2018-04-11": 0.005056087604810078,
+        "2018-04-12": -0.014784637617489937,
+        "2018-04-13": -0.015581712599724462,
+        "2018-04-14": -0.013126085788455477,
+        "2018-04-15": -0.011801554990779395,
+        "2018-04-16": -0.010488938555081373,
+        "2018-04-17": -0.008876269551523819,
+        "2018-04-18": -0.01322745559873606
+      },
+      "leave_one_label_gain": {
+        "cormura_brevirostris": -0.008833529920428851,
+        "myotis_riparius": -0.012222043146274009,
+        "peropteryx_kappleri": -0.010506232514794323,
+        "peropteryx_macrotis": -0.009788847616502783,
+        "saccopteryx_bilineata": 0.008179685194626723,
+        "saccopteryx_leptura": -0.01294918578810339
+      },
+      "primary_support_pass": true,
+      "primary_criterion": false
+    },
+    {
+      "lambda": 0.01,
+      "strategy": "chronological",
+      "rows": 94,
+      "score": {
+        "rows": 94,
+        "nights": 3,
+        "labels": 6,
+        "loss": {
+          "M0": 0.3148763496844628,
+          "M1": 0.3381587293507301,
+          "M2": 0.35380707292511304
+        },
+        "absolute_share_error": {
+          "M0": 0.22979312745793004,
+          "M1": 0.24343137943846738,
+          "M2": 0.2502864942964812
+        },
+        "gain_M1_minus_M2": -0.01564834357438294,
+        "gain_M0_minus_M1": -0.023282379666267283,
+        "gain_M0_minus_M2": -0.03893072324065022
+      },
+      "scored_nights": 3,
+      "scored_labels": 6,
+      "minimum_scored_labels_per_night": 5,
+      "positive_gain_nights": 1,
+      "per_night_gain": {
+        "2018-04-16": -0.021455706068410407,
+        "2018-04-17": -0.03491846269416993,
+        "2018-04-18": 0.00942913803943149
+      },
+      "leave_one_night_gain": {
+        "2018-04-16": -0.012744662327369233,
+        "2018-04-17": -0.006013284014489417,
+        "2018-04-18": -0.02818708438129014
+      },
+      "leave_one_label_gain": {
+        "cormura_brevirostris": -0.013582348951950374,
+        "myotis_riparius": -0.015275916139314394,
+        "peropteryx_kappleri": -0.016047958775876225,
+        "peropteryx_macrotis": -0.014665159478250755,
+        "saccopteryx_bilineata": -0.011253518005109292,
+        "saccopteryx_leptura": -0.01426667272966814
+      },
+      "primary_support_pass": null,
+      "primary_criterion": null
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "leave_one_night_out",
+      "rows": 300,
+      "score": {
+        "rows": 300,
+        "nights": 9,
+        "labels": 6,
+        "loss": {
+          "M0": 0.3597598612732106,
+          "M1": 0.41023254136366477,
+          "M2": 0.41222942429586346
+        },
+        "absolute_share_error": {
+          "M0": 0.2019006989355371,
+          "M1": 0.21731854310972978,
+          "M2": 0.21376416489495514
+        },
+        "gain_M1_minus_M2": -0.0019968829321986847,
+        "gain_M0_minus_M1": -0.05047268009045419,
+        "gain_M0_minus_M2": -0.052469563022652876
+      },
+      "scored_nights": 9,
+      "scored_labels": 6,
+      "minimum_scored_labels_per_night": 5,
+      "positive_gain_nights": 5,
+      "per_night_gain": {
+        "2018-04-10": 0.05166503258225358,
+        "2018-04-11": -0.14064735758318148,
+        "2018-04-12": 0.040329739984195756,
+        "2018-04-13": 0.04526556316694985,
+        "2018-04-14": 0.01894462702197386,
+        "2018-04-15": -0.00361927137216822,
+        "2018-04-16": -0.02200352726025334,
+        "2018-04-17": -0.022127538301387584,
+        "2018-04-18": 0.01422078537182947
+      },
+      "leave_one_night_gain": {
+        "2018-04-10": -0.00870462237150521,
+        "2018-04-11": 0.01533442639917415,
+        "2018-04-12": -0.007287710796748004,
+        "2018-04-13": -0.007904688694592266,
+        "2018-04-14": -0.004614571676470225,
+        "2018-04-15": -0.001794084377202465,
+        "2018-04-16": 0.0005039476088081751,
+        "2018-04-17": 0.0005194489889499554,
+        "2018-04-18": -0.004024091470202162
+      },
+      "leave_one_label_gain": {
+        "cormura_brevirostris": 0.0013892889156030264,
+        "myotis_riparius": -0.006312629936108538,
+        "peropteryx_kappleri": 0.0004535519171793845,
+        "peropteryx_macrotis": -5.004519934903584e-05,
+        "saccopteryx_bilineata": 0.021500587140383248,
+        "saccopteryx_leptura": -0.008990185228156644
+      },
+      "primary_support_pass": true,
+      "primary_criterion": false
+    },
+    {
+      "lambda": 0.003,
+      "strategy": "chronological",
+      "rows": 94,
+      "score": {
+        "rows": 94,
+        "nights": 3,
+        "labels": 6,
+        "loss": {
+          "M0": 0.30269271259499225,
+          "M1": 0.33527990294926535,
+          "M2": 0.3417239233933849
+        },
+        "absolute_share_error": {
+          "M0": 0.2179440257155321,
+          "M1": 0.23751293322670491,
+          "M2": 0.23825659800196752
+        },
+        "gain_M1_minus_M2": -0.006444020444119569,
+        "gain_M0_minus_M1": -0.0325871903542731,
+        "gain_M0_minus_M2": -0.03903121079839267
+      },
+      "scored_nights": 3,
+      "scored_labels": 6,
+      "minimum_scored_labels_per_night": 5,
+      "positive_gain_nights": 1,
+      "per_night_gain": {
+        "2018-04-16": -0.028162998096834313,
+        "2018-04-17": -0.015377799808756976,
+        "2018-04-18": 0.024208736573232525
+      },
+      "leave_one_night_gain": {
+        "2018-04-16": 0.004415468382237775,
+        "2018-04-17": -0.0019771307618008938,
+        "2018-04-18": -0.0217703989527957
+      },
+      "leave_one_label_gain": {
+        "cormura_brevirostris": -0.0029919611281693514,
+        "myotis_riparius": -0.004826103358188671,
+        "peropteryx_kappleri": -0.006150534686743092,
+        "peropteryx_macrotis": -0.005252234888183993,
+        "saccopteryx_bilineata": 0.0014484145574491236,
+        "saccopteryx_leptura": -0.009375308971476759
+      },
+      "primary_support_pass": null,
+      "primary_criterion": null
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "leave_one_night_out",
+      "rows": 300,
+      "score": {
+        "rows": 300,
+        "nights": 9,
+        "labels": 6,
+        "loss": {
+          "M0": 0.38006832928990547,
+          "M1": 0.3991504539920887,
+          "M2": 0.4151077761332085
+        },
+        "absolute_share_error": {
+          "M0": 0.23957471614602013,
+          "M1": 0.24600321129411035,
+          "M2": 0.2509876991660348
+        },
+        "gain_M1_minus_M2": -0.01595732214111978,
+        "gain_M0_minus_M1": -0.019082124702183234,
+        "gain_M0_minus_M2": -0.03503944684330301
+      },
+      "scored_nights": 9,
+      "scored_labels": 6,
+      "minimum_scored_labels_per_night": 5,
+      "positive_gain_nights": 4,
+      "per_night_gain": {
+        "2018-04-10": -0.008841686031959062,
+        "2018-04-11": -0.13665647767604494,
+        "2018-04-12": 0.005337014435020437,
+        "2018-04-13": 0.015674662470473555,
+        "2018-04-14": 0.0024085113813576142,
+        "2018-04-15": -6.946864512441531e-05,
+        "2018-04-16": -0.0076236454264939635,
+        "2018-04-17": -0.01980681754004887,
+        "2018-04-18": 0.005962007762741667
+      },
+      "leave_one_night_gain": {
+        "2018-04-10": -0.016846776654764917,
+        "2018-04-11": -0.0008699276992541471,
+        "2018-04-12": -0.018619114213137278,
+        "2018-04-13": -0.019911320217568973,
+        "2018-04-14": -0.01825305133142946,
+        "2018-04-15": -0.017943303828119206,
+        "2018-04-16": -0.016999031730447978,
+        "2018-04-17": -0.015476135216253628,
+        "2018-04-18": -0.01869723837910242
+      },
+      "leave_one_label_gain": {
+        "cormura_brevirostris": -0.01520511261144003,
+        "myotis_riparius": -0.015753657858558312,
+        "peropteryx_kappleri": -0.01707859098743164,
+        "peropteryx_macrotis": -0.01565206767269839,
+        "saccopteryx_bilineata": 0.0008032326481527408,
+        "saccopteryx_leptura": -0.015507450912151777
+      },
+      "primary_support_pass": true,
+      "primary_criterion": false
+    },
+    {
+      "lambda": 0.03,
+      "strategy": "chronological",
+      "rows": 94,
+      "score": {
+        "rows": 94,
+        "nights": 3,
+        "labels": 6,
+        "loss": {
+          "M0": 0.3411413931043111,
+          "M1": 0.35577897690147947,
+          "M2": 0.3731919007485005
+        },
+        "absolute_share_error": {
+          "M0": 0.2542894442265106,
+          "M1": 0.26177279767881584,
+          "M2": 0.27040634990726736
+        },
+        "gain_M1_minus_M2": -0.017412923847021033,
+        "gain_M0_minus_M1": -0.014637583797168396,
+        "gain_M0_minus_M2": -0.03205050764418943
+      },
+      "scored_nights": 3,
+      "scored_labels": 6,
+      "minimum_scored_labels_per_night": 5,
+      "positive_gain_nights": 1,
+      "per_night_gain": {
+        "2018-04-16": -0.019042998329093952,
+        "2018-04-17": -0.0346986981367684,
+        "2018-04-18": 0.001502924924799226
+      },
+      "leave_one_night_gain": {
+        "2018-04-16": -0.016597886605984602,
+        "2018-04-17": -0.008770036702147377,
+        "2018-04-18": -0.026870848232931177
+      },
+      "leave_one_label_gain": {
+        "cormura_brevirostris": -0.0160297397458799,
+        "myotis_riparius": -0.017609438798965482,
+        "peropteryx_kappleri": -0.018111513914531807,
+        "peropteryx_macrotis": -0.016447008564920707,
+        "saccopteryx_bilineata": -0.013418609612801946,
+        "saccopteryx_leptura": -0.015167906788855878
+      },
+      "primary_support_pass": null,
+      "primary_criterion": null
+    }
+  ],
+  "error_count": 0,
+  "errors": [],
+  "limitations": [
+    "This verifies arithmetic, support gates, saved coefficient stationarity and train/test separation; it does not rerun fitting or create a new empirical result.",
+    "Saved optimizer success/status is cross-checked and the objective gradient is independently recomputed; iteration history is not reconstructed.",
+    "The existing input replay is verified by hash and status; audio identification, archive positions, detector uptime and detectability are not newly established.",
+    "All output comparisons use absolute numeric tolerance 1e-10; exact in status denotes no discrepancy beyond this tolerance, not bit-for-bit identity of floating arithmetic.",
+    "Within-campaign recorded two-stratum share prediction cannot validate or falsify continuous geometric availability or establish independent-forest generalization."
+  ]
+}
