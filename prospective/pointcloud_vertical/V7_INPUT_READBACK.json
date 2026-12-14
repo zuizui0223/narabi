@@ -1,0 +1,123 @@
+{
+  "status": "EXACT_INDEPENDENT_INPUT_REPLAY",
+  "analysis_fitted": false,
+  "source_commit": "2e48cfff61e1244b5137a1a985465f4eb86d4862",
+  "source_repository": "zuizui0223/batter",
+  "raw_source_doi": "10.5281/zenodo.4265167",
+  "archive_membership_source_doi": "10.5281/zenodo.13883739",
+  "implementation": "stdlib csv/Counter/datetime; no calls to original pandas preparation functions",
+  "inputs": {
+    "Bats.csv": {
+      "bytes": 694020,
+      "sha256": "5e09a20dbc80d9405f522a576d42f85c4b8f0a19d35dda8c50f8a26135b0fa14",
+      "url": "https://zenodo.org/records/4265167/files/Bats.csv"
+    },
+    "Bats_Unconsolidated.csv": {
+      "bytes": 1573991,
+      "sha256": "2fc73130d23ae4bbc173ce2c7d92bad50a171eb8887b9af64d1f22d88d26a902",
+      "url": "https://zenodo.org/records/4265167/files/Bats_Unconsolidated.csv"
+    },
+    "file_positions.csv.gz": {
+      "bytes": 37606,
+      "git_blob": "b95537013559898fc7dc391c6f24c2fbc582303a",
+      "sha256": "9a9ad9976e9d62d642cd693bdfa9c9b1977d34ee5269d361f24b90dfc359f1d9",
+      "source_path": "prospective/macro_community_fd/wing_call_transfer/foraging_transfer/lagged_activity/file_positions.csv.gz"
+    },
+    "archived_hours.csv": {
+      "bytes": 14231,
+      "git_blob": "7327b917b8920796ef231546e54cf4041e9cb906",
+      "sha256": "e82ab800458fe400443bcaa997a022efb2e31945542511a9837b9929b4cebfdb",
+      "source_path": "prospective/macro_community_fd/wing_call_transfer/foraging_transfer/lagged_activity/archived_hours.csv"
+    },
+    "recording_checked/paired_windows.csv.gz": {
+      "bytes": 19375,
+      "git_blob": "3e46cc068927af121028775334eda98d9fb58029",
+      "sha256": "7cb3f164ae6b8561cb66da3fed29c88cd7823b0547ee32078dbc75d4bd3cafed",
+      "source_path": "prospective/macro_community_fd/wing_call_transfer/foraging_transfer/lagged_activity/recording_checked/paired_windows.csv.gz"
+    },
+    "recording_audit.json": {
+      "bytes": 2994,
+      "git_blob": "ab459adf218865fcbd0d1a4cec256c1591a6111d",
+      "sha256": "71425ee83148d4d1f66ad4759f2bb1b8293178e121cf2b8c16dbe0a03c0e4deb",
+      "source_path": "prospective/macro_community_fd/wing_call_transfer/foraging_transfer/lagged_activity/recording_audit.json"
+    },
+    "recording_checked/audit.json": {
+      "bytes": 189,
+      "git_blob": "5989d2b738087ca8bf203280c161719936ec8717",
+      "sha256": "d48fc1520b696d4e5f7f3d8e410e1b26bfbd799b900281408b63ff86318e3be0",
+      "source_path": "prospective/macro_community_fd/wing_call_transfer/foraging_transfer/lagged_activity/recording_checked/audit.json"
+    }
+  },
+  "raw_annotation_rows": 16123,
+  "raw_hourly_rows": 7854,
+  "original_count_checks": 1908,
+  "annotation_timestamp_checks": 16123,
+  "crosswalk_key_checks": 11008,
+  "published_paired_hours": 134,
+  "retained_paired_hours": 124,
+  "retained_nights": 9,
+  "retained_towers": [
+    "green",
+    "red"
+  ],
+  "species": [
+    "cormura_brevirostris",
+    "myotis_riparius",
+    "peropteryx_kappleri",
+    "peropteryx_macrotis",
+    "saccopteryx_bilineata",
+    "saccopteryx_leptura"
+  ],
+  "corrected_panel_rows": 744,
+  "nonzero_focal_panel_rows": 309,
+  "corrected_value_checks": 2976,
+  "maximum_absolute_count_difference": 0,
+  "corrected_totals": {
+    "low": 638,
+    "high": 8811,
+    "buzz_low": 61,
+    "buzz_high": 2448
+  },
+  "excluded_annotations_at_retained_hours": {
+    "low": 170,
+    "high": 0,
+    "buzz_low": 24,
+    "buzz_high": 0
+  },
+  "files_labeled_in_two_positions": 330,
+  "position_crosswalk": [
+    {
+      "source": "above.green",
+      "archived": "above.green",
+      "rows": 11776
+    },
+    {
+      "source": "above.red",
+      "archived": "above.red",
+      "rows": 375
+    },
+    {
+      "source": "below.green",
+      "archived": "above.red",
+      "rows": 379
+    },
+    {
+      "source": "below.green",
+      "archived": "below.green",
+      "rows": 962
+    },
+    {
+      "source": "below.red",
+      "archived": "below.red",
+      "rows": 2631
+    }
+  ],
+  "limitations": [
+    "Existing same-campaign archive; this is not an independent biological replication.",
+    "Position conflicts are excluded, not assigned to a new tower or layer.",
+    "Archive membership is not proof of the true field deployment position.",
+    "Presence of WAV files in both layers is not evidence of equal or continuous recorder uptime.",
+    "No audio content re-identification, ZIP central-directory re-extraction, or detection-volume calibration.",
+    "Explicit published rows define allowed zero counts; no absent detector row is converted to zero."
+  ]
+}

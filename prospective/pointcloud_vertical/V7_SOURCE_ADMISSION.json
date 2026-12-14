@@ -1,0 +1,216 @@
+{
+  "audit_date_jst": "2026-12-14",
+  "audit_kind": "bounded_read_only_source_and_schema_admission",
+  "overall_decision": "NO_NEW_SOURCE_ADMITTED_FOR_JOINT_ANIMAL_LIDAR_VALIDATION",
+  "outcome_scoring_performed": false,
+  "restricted_file_downloads": 0,
+  "access_requests_or_author_contacts": 0,
+  "scope_boundary": {
+    "pointcloud_endpoints": ["C_A", "C_L", "C_K", "C_W"],
+    "proposed_next_gomes_analysis": "Within-original-campaign out-of-sample prediction of recorded canopy/understory activity shares; a separate observation-level analysis.",
+    "gomes_analysis_is_joint_lidar_validation": false,
+    "gomes_analysis_is_detection_corrected_preference": false,
+    "search_exhaustive": false
+  },
+  "sources": [
+    {
+      "source_id": "coddington_amazonian_flocks",
+      "article_doi": "10.1002/ecs2.4720",
+      "article_url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.4720",
+      "dataset_doi": "10.13021/ORC2020/PCVRH4",
+      "landing_url": "https://dataverse.orc.gmu.edu/dataset.xhtml?persistentId=doi:10.13021/ORC2020/PCVRH4",
+      "metadata_url": "https://dataverse.orc.gmu.edu/api/datasets/:persistentId/?persistentId=doi:10.13021/ORC2020/PCVRH4",
+      "metadata_http_status": 200,
+      "version": 3,
+      "license": "CC0-1.0",
+      "file_access_request": false,
+      "manifest_file_count": 8,
+      "manifest_restricted_file_count": 0,
+      "files": [
+        {
+          "file_id": 217,
+          "filename": "Flock_foraging_heights.tab",
+          "file_doi": "10.13021/ORC2020/PCVRH4/CCPZSB",
+          "download_url": "https://dataverse.orc.gmu.edu/api/access/datafile/217",
+          "restricted": false,
+          "downloaded_for_schema_audit": true,
+          "download_http_status": 200,
+          "repository_reported_bytes": 78347,
+          "served_payload_bytes": 78431,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "3042ecbcb4932873c841018f8aeb0cda"},
+          "served_payload_checksum_computed": false,
+          "repository_checksum_verified": false,
+          "rows": 896,
+          "columns": ["SixLetterCode", "Flock", "Date", "Time", "Habitat", "BirdHeight", "CanopyHeight", "PropCanHeight", "Species"],
+          "flock_labels": ["Florestal III", "Florestal II", "Florestal IB"],
+          "unique_date_label_count": 14,
+          "habitat_labels": ["primary"],
+          "absent_columns_needed_for_direct_joint_validation": ["encounter_x", "encounter_y", "individual_id", "observation_effort"]
+        },
+        {
+          "file_id": 220,
+          "filename": "LAD_table-Flocks_2.tab",
+          "file_doi": "10.13021/ORC2020/PCVRH4/HLWU1W",
+          "download_url": "https://dataverse.orc.gmu.edu/api/access/datafile/220",
+          "restricted": false,
+          "downloaded_for_schema_audit": true,
+          "download_http_status": 200,
+          "repository_reported_bytes": 17670,
+          "served_payload_bytes": 17690,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "8e4ae975c2f9f82a65135e4c30d45859"},
+          "served_payload_checksum_computed": false,
+          "repository_checksum_verified": false,
+          "rows": 443,
+          "columns": ["z", "lad", "flock", "Habitat"],
+          "unique_flock_label_count": 19,
+          "representation": "Home-range-averaged vertical leaf-area-density profiles, not raw three-dimensional point arrangements."
+        },
+        {
+          "file_id": 228,
+          "filename": "ReadMe.txt",
+          "file_doi": "10.13021/ORC2020/PCVRH4/XICSHD",
+          "download_url": "https://dataverse.orc.gmu.edu/api/access/datafile/228",
+          "restricted": false,
+          "downloaded_for_schema_audit": true,
+          "download_http_status": 200,
+          "repository_reported_bytes": 5670,
+          "served_payload_bytes": 5670,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "87d5f9f627d02b96f48dda082e76dbac"},
+          "served_payload_checksum_computed": false,
+          "repository_checksum_verified": false
+        },
+        {
+          "file_id": 1504,
+          "filename": "Coddington et al. Space Use R Script.R",
+          "file_doi": "10.13021/ORC2020/PCVRH4/OJ282M",
+          "download_url": "https://dataverse.orc.gmu.edu/api/access/datafile/1504",
+          "restricted": false,
+          "downloaded_for_schema_audit": true,
+          "download_http_status": 200,
+          "repository_reported_bytes": 30192,
+          "served_payload_bytes": 30192,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "b555c4285b788eb2b1d89bc187e92eba"},
+          "served_payload_checksum_computed": false,
+          "repository_checksum_verified": false
+        },
+        {
+          "file_id": 223,
+          "filename": "FlockData.tab",
+          "file_doi": "10.13021/ORC2020/PCVRH4/PYZVIO",
+          "restricted": false,
+          "downloaded_for_schema_audit": false,
+          "repository_reported_bytes": 5293598,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "ad286690cd60c7b3afdbef70f3b64c3a"},
+          "repository_checksum_verified": false
+        },
+        {
+          "file_id": 224,
+          "filename": "FlockDataCorr.tab",
+          "file_doi": "10.13021/ORC2020/PCVRH4/KLH3ZY",
+          "restricted": false,
+          "downloaded_for_schema_audit": false,
+          "repository_reported_bytes": 5363167,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "bb2558a9a72ed9c276f3d78973e6b8f5"},
+          "repository_checksum_verified": false
+        },
+        {
+          "file_id": 218,
+          "filename": "KarlFlocksGIS.tab",
+          "file_doi": "10.13021/ORC2020/PCVRH4/D9RHGX",
+          "restricted": false,
+          "downloaded_for_schema_audit": false,
+          "repository_reported_bytes": 5631817,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "6a15c269ddae3d3d1e6af47a2a111e19"},
+          "repository_checksum_verified": false
+        },
+        {
+          "file_id": 1503,
+          "filename": "Flock Composition.tab",
+          "file_doi": "10.13021/ORC2020/PCVRH4/JOPDCS",
+          "restricted": false,
+          "downloaded_for_schema_audit": false,
+          "repository_reported_bytes": 6894,
+          "repository_reported_checksum": {"algorithm": "MD5", "value": "55e481f683779eaefa62a6b0786f8862"},
+          "repository_checksum_verified": false
+        }
+      ],
+      "article_reported_campaigns": {
+        "lidar": "June 2008",
+        "horizontal_flock_tracking": "June 2009 to August 2011",
+        "species_foraging_heights": ["July 2016", "September 2017"]
+      },
+      "raw_pointcloud_in_manifest": false,
+      "admitted": false,
+      "admission_failure_reasons": [
+        "No raw point-cloud file in the published eight-file manifest.",
+        "Foraging-height observations have no encounter XY coordinates for a local spatial join.",
+        "Height campaign is eight to nine years later than LiDAR acquisition.",
+        "Height table contains no individual identities or observation-effort variables.",
+        "Home-range-averaged LAD cannot reconstruct clearance or graph connectivity."
+      ],
+      "payload_size_note": "Served tabular byte counts differ from manifest sizes for IDs 217 and 220. Checksums were not computed; no cause or byte/content equivalence is asserted.",
+      "narrower_canopy_association_not_used_as_substitute": true
+    },
+    {
+      "source_id": "hermans_2023_aligned_bat_lidar",
+      "article_doi": "10.1186/s40462-023-00387-0",
+      "article_url": "https://link.springer.com/article/10.1186/s40462-023-00387-0",
+      "dataset_doi": "10.34894/CHW0HB",
+      "metadata_url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/CHW0HB",
+      "metadata_http_status": 200,
+      "version": 2,
+      "license_in_metadata": "CC0-1.0",
+      "file_access_request": true,
+      "terms_of_access": "Data available upon request",
+      "files": [
+        {"file_id": 358847, "filename": "case_study1_bats.csv", "restricted": true, "download_attempted": false},
+        {"file_id": 358842, "filename": "case_study1_lidar_raw.las", "restricted": true, "download_attempted": false},
+        {"file_id": 358845, "filename": "case_study2_bats_pip.csv", "restricted": true, "download_attempted": false},
+        {"file_id": 358846, "filename": "case_study2_distance_corridor.csv", "restricted": true, "download_attempted": false},
+        {"file_id": 358841, "filename": "case_study2_distance_species.csv", "restricted": true, "download_attempted": false},
+        {"file_id": 358848, "filename": "case_study2_lidar_raw.las", "restricted": true, "download_attempted": false},
+        {"file_id": 358843, "filename": "case_study2_lidar_voxel.laz", "restricted": true, "download_attempted": false},
+        {"file_id": 358844, "filename": "multiple_tracks.csv", "restricted": true, "download_attempted": false},
+        {"file_id": 358840, "filename": "single_track.csv", "restricted": true, "download_attempted": false}
+      ],
+      "admitted": false,
+      "decision": "PRIOR_RESTRICTED_SOURCE_EXCLUSION_RETAINED",
+      "prior_decision_path": "prospective/pointcloud_vertical/V2A_DECISION.md",
+      "additional_measurement_limitations": ["Guild/species-group labels rather than a full species census.", "Species-dependent acoustic detection and repeated unknown identities."]
+    },
+    {
+      "source_id": "hermans_2025_pond_bat_light",
+      "dataset_doi": "10.34894/W8MXZW",
+      "primary_metadata_url": "https://pure.knaw.nl/portal/en/datasets/replication-data-from-limited-immediate-effect-of-artificial-ligh/",
+      "file_manifest_or_schema_audited": false,
+      "admitted": false,
+      "admission_failure_reasons": ["Published design is acoustic tracking over waterways at bridges; a matched forest point cloud for the current estimand was not established."]
+    },
+    {
+      "source_id": "buddendorf_2025_temperature_light",
+      "dataset_doi": "10.34894/ISBN94",
+      "article_doi": "10.1098/rsbl.2025.0049",
+      "primary_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12133343/",
+      "file_manifest_or_schema_audited": false,
+      "admitted": false,
+      "admission_failure_reasons": ["Published response is activity/feeding-buzz recording from stationary detectors rather than measured animal 3D positions."]
+    },
+    {
+      "source_id": "yang_2013_thermal_tracks_lidar",
+      "article_doi": "10.5589/m13-034",
+      "article_url": "https://doi.org/10.5589/m13-034",
+      "author_institution_publication_url": "https://www.umb.edu/spectralmass/publications/",
+      "file_manifest_or_schema_audited": false,
+      "admitted": false,
+      "admission_failure_reasons": ["No public original-data download containing aligned animal tracks and the point cloud was verified in this bounded search."],
+      "claims_no_archive_exists": false
+    }
+  ],
+  "previous_stops_not_reopened": [
+    {"source": "Aben forest-bird viewshed", "dataset_doi": "10.5061/dryad.69p8cz905", "basis": "Parent reported earlier data-access failure; no retry undertaken by this agent."},
+    {"source": "Nouragues tower activity and ALS", "basis": "Prior joint-source mismatch retained; no tower locations or overlap invented."},
+    {"source": "Erasmy forest bat stratification", "dataset_doi": "10.5061/dryad.cjsxksn6m", "basis": "Parent identified this as existing batter work; not new independent evidence."}
+  ],
+  "v6_v6c_geometric_results_changed": false,
+  "new_biological_validation_claim": false
+}
