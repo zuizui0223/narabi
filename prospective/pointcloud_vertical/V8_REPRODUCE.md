@@ -26,3 +26,16 @@ Each site writes `V8_RESULT.json` and `V8_MASKS.npz` to `results/pointcloud_v8/S
 The independent `v8_independent_readback.py` rebuilds observed geometry including W without importing production scoring code and checks draw medians, contrasts and gates. This does not claim independent raw-point extraction or full null-trajectory replay.
 
 Repeated thinnings are measurement sensitivity, not additional forests. Missing vegetation labels are not absent vegetation. Report every fraction and seed; no successful sensitivity replaces the original main endpoint.
+
+## Verify the preserved execution
+
+Successful freeze: `1b724369e9422db9cdf89c308517809ab5c840b8`; Actions run `49215384972`. Exact site ZIPs are `results/archives/V8_SERC_RESULT.zip` and `results/archives/V8_SWALLOW_RESULT.zip`. Each contains `V8_RESULT.json` and `V8_MASKS.npz`. Extract each into `results/pointcloud_v8_ci/SITE`, then run, for example:
+
+```bash
+python prospective/pointcloud_vertical/v8_independent_readback.py results/pointcloud_v8_ci/SERC/V8_RESULT.json results/pointcloud_v8_ci/SERC/V8_MASKS.npz --out results/pointcloud_v8_ci/SERC/V8_READBACK.json
+python prospective/pointcloud_vertical/v8_independent_readback.py results/pointcloud_v8_ci/SWALLOW/V8_RESULT.json results/pointcloud_v8_ci/SWALLOW/V8_MASKS.npz --out results/pointcloud_v8_ci/SWALLOW/V8_READBACK.json
+python prospective/pointcloud_vertical/summarize_v8.py
+python prospective/pointcloud_vertical/plot_v8.py
+```
+
+The summarizer verifies the original execution commit and artifact hashes. A fresh acquisition/refit from a later checkout records its own commit and may also encounter public-source changes; do not represent it as the archived execution. Inspect every explicit stop rather than substituting sources or relaxing checks.

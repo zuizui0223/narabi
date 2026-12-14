@@ -1,0 +1,35 @@
+{
+  "schema": "V8-independent-mask-and-saved-draw-readback-v1",
+  "site": "SWALLOW",
+  "passed": true,
+  "checks": 291263,
+  "windows": 12,
+  "geometry_arms": 84,
+  "observed_score_values": 580,
+  "null_draw_values_read": 123268,
+  "summary_checks": 1892,
+  "maximum_absolute_numeric_error": 1.509903313490213e-14,
+  "summary_verification": {
+    "status": "passed",
+    "checks": 1892,
+    "arms": 11
+  },
+  "errors": [],
+  "scope": [
+    "All saved occupancy masks independently traversed with six-neighbour BFS.",
+    "A/L/K and volume-weighted all-component W rebuilt from saved masks.",
+    "Saved graph null C_A invariance and D arithmetic checked for every draw.",
+    "All saved null medians, support counts, contrasts and chain C_A summaries recomputed.",
+    "Random candidate-index selection hashes replayed from frozen seeds and candidate counts.",
+    "All site summaries, paired comparisons, support losses and frozen gates recomputed."
+  ],
+  "limits": [
+    "Starts from saved masks; source acquisition, ground normalization, canonical candidate coordinates and selected-index-to-voxel mapping are not independently replayed.",
+    "Null mask generation and per-null geometry are not independently replayed; saved null scores are reaggregated.",
+    "Masks identify return complement, not calibrated free or animal-accessible space."
+  ],
+  "input_receipts": {
+    "json_sha256": "97e7ca72e999a4b6d7dbae5727c75006ddc738695eea15c78527518b95ae2ef8",
+    "mask_archive_sha256": "cb4ca83207c3d03ee6e53ac4797e4673f274fc162550fac07bf61040e72b1818"
+  }
+}

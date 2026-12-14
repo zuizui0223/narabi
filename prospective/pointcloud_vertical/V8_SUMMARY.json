@@ -1,0 +1,4037 @@
+{
+  "freeze_commit": "1b724369e9422db9cdf89c308517809ab5c840b8",
+  "run_id": 49215384972,
+  "site_order": [
+    "SERC",
+    "SWALLOW"
+  ],
+  "sites": {
+    "SERC": {
+      "artifact": {
+        "id": 16719155264,
+        "bytes": 1861152,
+        "sha256": "bcc2b84e1e7559dad3c2b9f9fc013d88295123605cebeb4bd98c3ac5e9fb88eb"
+      },
+      "result_files_sha256": {
+        "V8_RESULT.json": "41389bf7575ece4aa726d049046f6d8f8bbeba232a2c3aa13a394167535c36e3",
+        "V8_MASKS.npz": "ce188f02cf7d47250a6658e087e6a4514516c3beaa86983ca38327139e664cb2"
+      },
+      "source_replay": {
+        "pass_exact": true,
+        "checks": [
+          "retained_points",
+          "class_counts",
+          "reference",
+          "centre_utm",
+          "utm",
+          "metadata_sha256",
+          "planned_nodes",
+          "planned_points",
+          "transfer_bytes",
+          "nodes",
+          "hierarchy"
+        ],
+        "scope": "Archived source receipts/counts; normalized full-mask/metric replay is checked separately."
+      },
+      "baseline_readback": {
+        "checks": 2501,
+        "max_abs_error": 7.993605777301127e-15,
+        "passed": true,
+        "scope": "fixed full masks against legacy make_masks; primary observations, profiles, null summaries, mixing and summary against preserved V6 artifact"
+      },
+      "independent_readback": {
+        "schema": "V8-independent-mask-and-saved-draw-readback-v1",
+        "site": "SERC",
+        "passed": true,
+        "checks": 433534,
+        "windows": 12,
+        "geometry_arms": 132,
+        "observed_score_values": 924,
+        "null_draw_values_read": 178630,
+        "summary_checks": 1976,
+        "maximum_absolute_numeric_error": 1.687538997430238e-14,
+        "summary_verification": {
+          "status": "passed",
+          "checks": 1976,
+          "arms": 11
+        },
+        "errors": [],
+        "scope": [
+          "All saved occupancy masks independently traversed with six-neighbour BFS.",
+          "A/L/K and volume-weighted all-component W rebuilt from saved masks.",
+          "Saved graph null C_A invariance and D arithmetic checked for every draw.",
+          "All saved null medians, support counts, contrasts and chain C_A summaries recomputed.",
+          "Random candidate-index selection hashes replayed from frozen seeds and candidate counts.",
+          "All site summaries, paired comparisons, support losses and frozen gates recomputed."
+        ],
+        "limits": [
+          "Starts from saved masks; source acquisition, ground normalization, canonical candidate coordinates and selected-index-to-voxel mapping are not independently replayed.",
+          "Null mask generation and per-null geometry are not independently replayed; saved null scores are reaggregated.",
+          "Masks identify return complement, not calibrated free or animal-accessible space."
+        ],
+        "input_receipts": {
+          "json_sha256": "41389bf7575ece4aa726d049046f6d8f8bbeba232a2c3aa13a394167535c36e3",
+          "mask_archive_sha256": "ce188f02cf7d47250a6658e087e6a4514516c3beaa86983ca38327139e664cb2"
+        }
+      },
+      "summary": {
+        "windows": 12,
+        "arms": {
+          "full": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 33860.0,
+              "median": 38342.0,
+              "max": 58137.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": -0.3966621836251827,
+                "median": 0.8058588510262554,
+                "max": 1.4099600062891846,
+                "positive": 10,
+                "negative": 1,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.42067850284222885,
+                "median": 0.2879255968186706,
+                "max": 1.0303005359669424,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -3.1803148045327485,
+                  "median": -2.012004524541012,
+                  "max": -0.9187424815630818,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -4.410237404781721,
+                  "median": -3.160242560052843,
+                  "max": -2.074888751780546,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -4.393843162605595,
+                  "median": -3.124378420748642,
+                  "max": -2.1915274952956976,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.208846490850918,
+                  "median": -3.601666622782095,
+                  "max": -2.693048903924492,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 6,
+                    "min": 0.6552705933236065,
+                    "median": 0.8804436115768286,
+                    "max": 1.7101188214414123,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.8496386241569831,
+                    "median": 1.331915899214164,
+                    "max": 2.049601875617799,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": -0.16935631312519472,
+                    "median": 1.3951889138550653,
+                    "max": 2.5196818338445532,
+                    "positive": 11,
+                    "negative": 1,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 7,
+                    "min": 0.6424003271724477,
+                    "median": 0.7064954516326472,
+                    "max": 1.2619258558418216,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.7759649921027161,
+                    "median": 1.205676130847812,
+                    "max": 1.6250360530825292,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.6069774445381695,
+                    "median": 1.254375703729565,
+                    "max": 2.4195989275294107,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": 0.0,
+                "median": 0.0,
+                "max": 0.0,
+                "positive": 0,
+                "negative": 0,
+                "ties": 12
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": 0.0,
+                "median": 0.0,
+                "max": 0.0,
+                "positive": 0,
+                "negative": 0,
+                "ties": 12
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin50_r0": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 16930.0,
+              "median": 19170.5,
+              "max": 29068.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": 0.22911524041616338,
+                "median": 0.7574860504773895,
+                "max": 1.1914826667454712,
+                "positive": 11,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.14784909061482399,
+                "median": 0.13711575325725434,
+                "max": 0.7837692631144446,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.856061761486068,
+                  "median": -1.7854615002249696,
+                  "max": -0.8369909028559102,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -4.271985443887882,
+                  "median": -2.687872720537724,
+                  "max": -2.045307748008298,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -4.270039094195263,
+                  "median": -2.841533922436904,
+                  "max": -2.055466527814416,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -4.844134538046125,
+                  "median": -3.3067991610942338,
+                  "max": -2.1380783774421825,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 7,
+                    "min": 0.6506138649434199,
+                    "median": 1.1908909167319393,
+                    "max": 1.8672761434006886,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.7894809009218999,
+                    "median": 1.297152979191567,
+                    "max": 1.9667726052230954,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.7466304627610354,
+                    "median": 1.7330596532618159,
+                    "max": 2.51358136745163,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 9,
+                    "min": 0.4885398720793046,
+                    "median": 1.0547949193522559,
+                    "max": 1.760519450695634,
+                    "positive": 9,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 8,
+                    "min": 0.5711548264488249,
+                    "median": 1.040272163172804,
+                    "max": 1.824134220887509,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.8733118110054443,
+                    "median": 1.4654740453111,
+                    "max": 2.3254952360987926,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.9991665156191671,
+                "median": -0.10756047101591837,
+                "max": 0.3912715500610098,
+                "positive": 3,
+                "negative": 9,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.13296884008551313,
+                "median": 0.11602904654189672,
+                "max": 0.4512162440118659,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin25_r0": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 8465.0,
+              "median": 9585.0,
+              "max": 14534.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": 0.13577417207628173,
+                "median": 0.3904578445174761,
+                "max": 0.9344856293139285,
+                "positive": 12,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.15895542237771565,
+                "median": 0.14964476323853115,
+                "max": 0.5120064885828635,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.2748494699419526,
+                  "median": -1.5477739080407371,
+                  "max": -0.7375756578664703,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -5.370403312482299,
+                  "median": -2.2676138367480947,
+                  "max": -0.8224231912885003,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -5.33987167704144,
+                  "median": -2.3564056361841104,
+                  "max": -0.8447339198288715,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -4.786521403611166,
+                  "median": -2.7115662413422132,
+                  "max": -1.836233943146671,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.43623861949470966,
+                    "median": 1.0080998816610236,
+                    "max": 2.3374305485659628,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 10,
+                    "min": 0.7954390391707542,
+                    "median": 1.3648507071171776,
+                    "max": 4.035571614014277,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 1.1382663816687728,
+                    "median": 1.646654893545725,
+                    "max": 3.3753960748212233,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 11,
+                    "min": -0.011236838052287368,
+                    "median": 0.7535995888753133,
+                    "max": 2.216713172417056,
+                    "positive": 10,
+                    "negative": 1,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 11,
+                    "min": 0.6077349023445162,
+                    "median": 0.998966020995733,
+                    "max": 3.6471746721693643,
+                    "positive": 11,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.8517973087521828,
+                    "median": 1.376839560440549,
+                    "max": 3.0392053553506004,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.8349062155295672,
+                "median": -0.18242944144372886,
+                "max": 0.647656232017797,
+                "positive": 4,
+                "negative": 8,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.18362904989716,
+                "median": 0.37757877660285155,
+                "max": 1.185323938377937,
+                "positive": 11,
+                "negative": 1,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin50_r1": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 16930.0,
+              "median": 19170.5,
+              "max": 29068.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": 0.0013424958906138595,
+                "median": 0.6016543159431187,
+                "max": 1.1621730710679046,
+                "positive": 11,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.1597927251694653,
+                "median": 0.2300138324970643,
+                "max": 0.5333667973894787,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.9441375266142713,
+                  "median": -1.8070740949482047,
+                  "max": -0.8152632034713054,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -4.3084692265811375,
+                  "median": -2.97580812176946,
+                  "max": -1.84074977840487,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -4.236696954046574,
+                  "median": -2.9401287049089113,
+                  "max": -1.870610076635264,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.11351829966098,
+                  "median": -3.437598484301671,
+                  "max": -2.0158405231973227,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 8,
+                    "min": 1.0140708727246293,
+                    "median": 1.2672109522486403,
+                    "max": 1.5563879015090962,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 1.0259593160327336,
+                    "median": 1.3623275558762602,
+                    "max": 1.573238518016303,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.505390206485945,
+                    "median": 1.6903029629759347,
+                    "max": 2.5085923568212123,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.5050371308671728,
+                    "median": 0.9868883739117735,
+                    "max": 1.5828651016542752,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 8,
+                    "min": 0.8004241937471912,
+                    "median": 1.1557486901037686,
+                    "max": 1.5552737844090156,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.6566822203252434,
+                    "median": 1.508942137436801,
+                    "max": 2.272700108957735,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.4969337385774637,
+                "median": -0.12701063836592374,
+                "max": 0.3514847924993625,
+                "positive": 4,
+                "negative": 8,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.2509551161243726,
+                "median": 0.08358997962812853,
+                "max": 0.42630086973438264,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin25_r1": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 8465.0,
+              "median": 9585.0,
+              "max": 14534.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": 0.08268223800236063,
+                "median": 0.4438443662563484,
+                "max": 0.9216443097911466,
+                "positive": 12,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.14241275595694658,
+                "median": 0.11001092464234197,
+                "max": 0.5347027774516722,
+                "positive": 7,
+                "negative": 5,
+                "ties": 0
+              }
+            },
+            "occupied_gate": false,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.3825915012150762,
+                  "median": -1.6229461636960298,
+                  "max": -0.6484396794484093,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -2.7450466449846957,
+                  "median": -2.2460842937111485,
+                  "max": -0.7783551169268081,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -2.8930148303308045,
+                  "median": -2.431075127558309,
+                  "max": -0.7433135932438839,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -4.568514357197439,
+                  "median": -2.8376323400672847,
+                  "max": -1.6526402476029807,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 11,
+                    "min": 0.5921000773751706,
+                    "median": 1.0678789248725247,
+                    "max": 3.4295332853979232,
+                    "positive": 11,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 10,
+                    "min": 0.7933133095196641,
+                    "median": 0.9833679861520455,
+                    "max": 4.421044385466758,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 1.1249585783545117,
+                    "median": 1.5424145933386821,
+                    "max": 3.9646587395188595,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 11,
+                    "min": 0.4169974984227678,
+                    "median": 0.7404022688904819,
+                    "max": 3.1122481635945083,
+                    "positive": 11,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 11,
+                    "min": 0.40818246744101616,
+                    "median": 0.8037878644364937,
+                    "max": 4.163088133015482,
+                    "positive": 11,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.9987957033958921,
+                    "median": 1.427672137595688,
+                    "max": 3.750835147099597,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.9520010419013947,
+                "median": -0.16781529317728794,
+                "max": 0.4079555067548102,
+                "positive": 4,
+                "negative": 8,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.27972341901804576,
+                "median": 0.3495973691423122,
+                "max": 0.916915424409448,
+                "positive": 11,
+                "negative": 1,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin50_r2": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 16930.0,
+              "median": 19170.5,
+              "max": 29068.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": 0.07756247769918234,
+                "median": 0.6324470018349726,
+                "max": 1.2068645013780646,
+                "positive": 11,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.1363128713974917,
+                "median": 0.22926923598726767,
+                "max": 0.7675714236034457,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.83055714559817,
+                  "median": -1.8795837176269428,
+                  "max": -0.8731523650219843,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -4.27939923161132,
+                  "median": -2.851065833344166,
+                  "max": -1.5932538325110785,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -4.281535209968683,
+                  "median": -2.856311152854192,
+                  "max": -1.5931724310863853,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -4.743628250446209,
+                  "median": -3.254875393451104,
+                  "max": -1.8329888906299279,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 8,
+                    "min": 0.8427201504639434,
+                    "median": 1.2646547123178635,
+                    "max": 2.004499179890041,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.8202241867716769,
+                    "median": 1.2655012045085794,
+                    "max": 1.8762729525986406,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.9005378091748897,
+                    "median": 1.9124194645232646,
+                    "max": 2.8230133464116016,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 9,
+                    "min": 0.6957062847381978,
+                    "median": 1.0340992554934814,
+                    "max": 1.2373425775950184,
+                    "positive": 9,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 8,
+                    "min": 0.5358067211497319,
+                    "median": 1.092366773549483,
+                    "max": 1.7361320385250218,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.9603361497622345,
+                    "median": 1.5984935527153816,
+                    "max": 2.323778695591747,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.563482066746428,
+                "median": -0.09066422807313901,
+                "max": 0.40009463241745147,
+                "positive": 5,
+                "negative": 7,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.07620287075293586,
+                "median": 0.11286314743327952,
+                "max": 0.3560649847522157,
+                "positive": 11,
+                "negative": 1,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin25_r2": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 8465.0,
+              "median": 9585.0,
+              "max": 14534.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": 0.16196844696185875,
+                "median": 0.4182247999343103,
+                "max": 0.9985602559941944,
+                "positive": 12,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.12540324877223785,
+                "median": 0.13239060450796702,
+                "max": 0.5467270818995695,
+                "positive": 11,
+                "negative": 1,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.2780667848701275,
+                  "median": -1.5968697641424972,
+                  "max": -0.7197147910955755,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -3.9896239866094216,
+                  "median": -2.2824629325859567,
+                  "max": -0.7247666764056104,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -3.9677104557374676,
+                  "median": -2.3205287923694944,
+                  "max": -0.7530508594395178,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -4.756433084048676,
+                  "median": -2.794310699098542,
+                  "max": -1.7389464525629466,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.47241137540268197,
+                    "median": 1.0126031188666744,
+                    "max": 3.175429162048614,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 9,
+                    "min": 0.8286300837475338,
+                    "median": 1.2942035065692195,
+                    "max": 3.9522823715110533,
+                    "positive": 9,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 1.1461372036630664,
+                    "median": 1.6015332404154263,
+                    "max": 3.880495736895524,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 11,
+                    "min": 0.30787202179106243,
+                    "median": 0.8997118131050437,
+                    "max": 2.430177420269497,
+                    "positive": 11,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 11,
+                    "min": 0.609563037761621,
+                    "median": 1.0971360207911518,
+                    "max": 3.6358263852673645,
+                    "positive": 11,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.9107913431280918,
+                    "median": 1.389754052199861,
+                    "max": 3.579595711293006,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.8093786937463965,
+                "median": -0.13789176272260073,
+                "max": 0.5955134067414081,
+                "positive": 4,
+                "negative": 8,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": 0.051972845438848836,
+                "median": 0.3754396572064018,
+                "max": 0.902248019662621,
+                "positive": 12,
+                "negative": 0,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "vegetation": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 24744.0,
+              "median": 30029.0,
+              "max": 49265.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": -0.5043771428012045,
+                "median": 1.111294381506125,
+                "max": 1.5838038748449526,
+                "positive": 10,
+                "negative": 1,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.26470468992305873,
+                "median": 0.3047982422631975,
+                "max": 0.9072731972481674,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.213050080504548,
+                  "median": -1.2204733045801017,
+                  "max": 1.1333371582914342,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -5.7123293010988565,
+                  "median": -3.152217878893391,
+                  "max": -1.5954975604573525,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -5.6823623027027566,
+                  "median": -3.104401199718951,
+                  "max": -1.755803976719112,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.294915548769124,
+                  "median": -3.6599467455064882,
+                  "max": -2.3422517858861687,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 6,
+                    "min": 0.7904182130724395,
+                    "median": 1.112719803580757,
+                    "max": 2.213919984544038,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.8255917888491315,
+                    "median": 1.5324052130402914,
+                    "max": 2.3480491513891755,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.059835107465135096,
+                    "median": 1.5021814816375707,
+                    "max": 2.5708161455697267,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 7,
+                    "min": 0.5903684914591936,
+                    "median": 0.6410855462013432,
+                    "max": 2.0281247718232915,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.7452298664881707,
+                    "median": 1.3721667824865258,
+                    "max": 2.1803066970428038,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.5780000941604975,
+                    "median": 1.3331548442806862,
+                    "max": 2.3527278334716315,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.5816102916169192,
+                "median": 0.037567223070971045,
+                "max": 0.42512164473008096,
+                "positive": 8,
+                "negative": 4,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": 0.4092721911384092,
+                "median": 0.9324512676118137,
+                "max": 2.052079639854516,
+                "positive": 12,
+                "negative": 0,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "matched_r0": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 24744.0,
+              "median": 30029.0,
+              "max": 49265.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": -0.30774033173749826,
+                "median": 0.792940966203699,
+                "max": 1.3621131581580082,
+                "positive": 10,
+                "negative": 1,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.35378899455177026,
+                "median": 0.21152729329080944,
+                "max": 0.9979540610052706,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -3.1798464695432602,
+                  "median": -1.9203744730971377,
+                  "max": -0.7311856105928936,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -4.3956139069936775,
+                  "median": -3.1586188560894,
+                  "max": -2.059998634066094,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -4.370996087031401,
+                  "median": -3.123057190086916,
+                  "max": -2.1805842206844517,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.040982096413054,
+                  "median": -3.532389939609062,
+                  "max": -2.6424188764794736,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 6,
+                    "min": 0.9047498053732759,
+                    "median": 1.1033956667716338,
+                    "max": 1.6171735120751514,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.7775872561083244,
+                    "median": 1.2444140493389144,
+                    "max": 1.8398437335127413,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": -0.08122488152042617,
+                    "median": 1.3930928130160072,
+                    "max": 2.4952300751356784,
+                    "positive": 11,
+                    "negative": 1,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 8,
+                    "min": 0.5326486298201116,
+                    "median": 0.8305559146602859,
+                    "max": 1.109012040365751,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.6307036194925759,
+                    "median": 1.1119245096181007,
+                    "max": 1.598961090317844,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.63280664465898,
+                    "median": 1.2283872701482563,
+                    "max": 2.376446000482587,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.17475855107087046,
+                "median": -0.05419521286720974,
+                "max": 0.24466738793429643,
+                "positive": 5,
+                "negative": 7,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.1001843192453089,
+                "median": 0.000472688118243747,
+                "max": 0.20810947186136053,
+                "positive": 8,
+                "negative": 4,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "matched_r1": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 24744.0,
+              "median": 30029.0,
+              "max": 49265.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": -0.32527551381289266,
+                "median": 0.8578765156264829,
+                "max": 1.1585921202045113,
+                "positive": 10,
+                "negative": 1,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.31999316064780015,
+                "median": 0.368822768098477,
+                "max": 0.7429779756939616,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.9666265381412122,
+                  "median": -1.9441318942914545,
+                  "max": -0.8282114166053258,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -4.457607534929468,
+                  "median": -3.104315983622927,
+                  "max": -2.086756538980068,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -4.462738827324884,
+                  "median": -3.0734358349134325,
+                  "max": -2.201331281300324,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.142109435575987,
+                  "median": -3.5764756069326737,
+                  "max": -2.6306509779039615,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 6,
+                    "min": 0.7331244741539464,
+                    "median": 1.188298251559121,
+                    "max": 1.5395808726767908,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.8394159848347984,
+                    "median": 1.40385409456936,
+                    "max": 1.9145193505322062,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.1601842355694183,
+                    "median": 1.435504425585498,
+                    "max": 2.4841293335867807,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 8,
+                    "min": 0.49581675868240493,
+                    "median": 0.7174931294075715,
+                    "max": 1.2488985464974216,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.5561765857240131,
+                    "median": 1.1013868194450636,
+                    "max": 1.4485414431296224,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.6295658672882611,
+                    "median": 1.3567404809602284,
+                    "max": 2.355410675502072,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.461711228093757,
+                "median": -0.021450878743089485,
+                "max": 0.13179930946597418,
+                "positive": 6,
+                "negative": 6,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.06198869050747824,
+                "median": 0.0025839091322934493,
+                "max": 0.21368826639153626,
+                "positive": 6,
+                "negative": 6,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "matched_r2": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 24744.0,
+              "median": 30029.0,
+              "max": 49265.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 11,
+                "min": -0.13167453119577344,
+                "median": 0.7907507358829902,
+                "max": 1.4206525048367866,
+                "positive": 10,
+                "negative": 1,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.2861470732785565,
+                "median": 0.24493136489503853,
+                "max": 0.8813776604965287,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.9895376869531725,
+                  "median": -1.9434230147839613,
+                  "max": -1.032003552690254,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -4.370892424069535,
+                  "median": -2.960872299414207,
+                  "max": -1.5140470730739874,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -4.373058802749475,
+                  "median": -3.038483209695576,
+                  "max": -1.2774098782110945,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.092270342932285,
+                  "median": -3.463053423708347,
+                  "max": -2.1789259789819084,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 6,
+                    "min": 0.7096001468539943,
+                    "median": 1.4010745252620882,
+                    "max": 1.6116680162408752,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.8357205318009995,
+                    "median": 1.3791417324680408,
+                    "max": 3.062392445030322,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.473185585014698,
+                    "median": 1.5303580087816055,
+                    "max": 2.8851968681226765,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 8,
+                    "min": 0.6172399453204371,
+                    "median": 1.0445296328314675,
+                    "max": 1.3765930207009687,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.5793623622491499,
+                    "median": 1.1880177431946324,
+                    "max": 2.283726421494911,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.6390441049854063,
+                    "median": 1.3134824218450036,
+                    "max": 2.5724638857468642,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.19400985331563425,
+                "median": 0.003788475204653974,
+                "max": 0.13453142956367237,
+                "positive": 6,
+                "negative": 6,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.11326107112717221,
+                "median": 0.04992413587527711,
+                "max": 0.25410865537752025,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          }
+        },
+        "vegetation_minus_matched": {
+          "r0": {
+            "occupied_both": {
+              "n": 12,
+              "min": -0.7282469276178467,
+              "median": 0.06547309840904181,
+              "max": 0.5036287129346673,
+              "positive": 8,
+              "negative": 4,
+              "ties": 0
+            },
+            "joint_supported_windows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "r1": {
+            "occupied_both": {
+              "n": 12,
+              "min": -0.1727790340244395,
+              "median": 0.08950145405139553,
+              "max": 0.40495692058285204,
+              "positive": 7,
+              "negative": 5,
+              "ties": 0
+            },
+            "joint_supported_windows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "r2": {
+            "occupied_both": {
+              "n": 12,
+              "min": -0.4720391796513901,
+              "median": 0.042777260767288605,
+              "max": 0.40524139030888473,
+              "positive": 9,
+              "negative": 3,
+              "ties": 0
+            },
+            "joint_supported_windows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        },
+        "robust_thinning_raw_both": false,
+        "robust_thinning_graph_L": false
+      }
+    },
+    "SWALLOW": {
+      "artifact": {
+        "id": 16718456969,
+        "bytes": 1284481,
+        "sha256": "11385273e9e2b9533b0bac87f65a7db361219df60ea4cf43adc38aaefd3a34bb"
+      },
+      "result_files_sha256": {
+        "V8_RESULT.json": "97e7ca72e999a4b6d7dbae5727c75006ddc738695eea15c78527518b95ae2ef8",
+        "V8_MASKS.npz": "cb4ca83207c3d03ee6e53ac4797e4673f274fc162550fac07bf61040e72b1818"
+      },
+      "source_replay": {
+        "pass_exact": true,
+        "checks": [
+          "retained_points",
+          "class_counts",
+          "reference",
+          "centre_utm",
+          "utm",
+          "manifest_receipt",
+          "planned_points",
+          "transfer_bytes",
+          "tile_count",
+          "tile0.id",
+          "tile0.url",
+          "tile0.object_bytes",
+          "tile0.etag",
+          "tile0.ranges",
+          "tile0.planned_nodes",
+          "tile0.planned_points",
+          "tile0.header_points",
+          "tile0.query_points",
+          "tile0.accepted",
+          "tile0.range_count",
+          "tile0.range_bytes",
+          "tile0.vertical_basis",
+          "tile0.crs_equivalent",
+          "tile1.id",
+          "tile1.url",
+          "tile1.object_bytes",
+          "tile1.etag",
+          "tile1.ranges",
+          "tile1.planned_nodes",
+          "tile1.planned_points",
+          "tile1.header_points",
+          "tile1.query_points",
+          "tile1.accepted",
+          "tile1.range_count",
+          "tile1.range_bytes",
+          "tile1.vertical_basis",
+          "tile1.crs_equivalent"
+        ],
+        "scope": "Archived source receipts/counts; normalized full-mask/metric replay is checked separately."
+      },
+      "baseline_readback": {
+        "checks": 2473,
+        "max_abs_error": 1.021405182655144e-14,
+        "passed": true,
+        "scope": "fixed full masks against legacy make_masks; primary observations, profiles, null summaries, mixing and summary against preserved V6 artifact"
+      },
+      "independent_readback": {
+        "schema": "V8-independent-mask-and-saved-draw-readback-v1",
+        "site": "SWALLOW",
+        "passed": true,
+        "checks": 291263,
+        "windows": 12,
+        "geometry_arms": 84,
+        "observed_score_values": 580,
+        "null_draw_values_read": 123268,
+        "summary_checks": 1892,
+        "maximum_absolute_numeric_error": 1.509903313490213e-14,
+        "summary_verification": {
+          "status": "passed",
+          "checks": 1892,
+          "arms": 11
+        },
+        "errors": [],
+        "scope": [
+          "All saved occupancy masks independently traversed with six-neighbour BFS.",
+          "A/L/K and volume-weighted all-component W rebuilt from saved masks.",
+          "Saved graph null C_A invariance and D arithmetic checked for every draw.",
+          "All saved null medians, support counts, contrasts and chain C_A summaries recomputed.",
+          "Random candidate-index selection hashes replayed from frozen seeds and candidate counts.",
+          "All site summaries, paired comparisons, support losses and frozen gates recomputed."
+        ],
+        "limits": [
+          "Starts from saved masks; source acquisition, ground normalization, canonical candidate coordinates and selected-index-to-voxel mapping are not independently replayed.",
+          "Null mask generation and per-null geometry are not independently replayed; saved null scores are reaggregated.",
+          "Masks identify return complement, not calibrated free or animal-accessible space."
+        ],
+        "input_receipts": {
+          "json_sha256": "97e7ca72e999a4b6d7dbae5727c75006ddc738695eea15c78527518b95ae2ef8",
+          "mask_archive_sha256": "cb4ca83207c3d03ee6e53ac4797e4673f274fc162550fac07bf61040e72b1818"
+        }
+      },
+      "summary": {
+        "windows": 12,
+        "arms": {
+          "full": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 9416.0,
+              "median": 12197.5,
+              "max": 32171.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": -2.0827806185567317,
+                "median": 0.7561305846754257,
+                "max": 1.5073649094837605,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.20614507782230618,
+                "median": 0.38835309196094014,
+                "max": 1.179645210994965,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.0896896591220484,
+                  "median": -0.7414645470700361,
+                  "max": 1.5236868064973361,
+                  "positive": 4,
+                  "negative": 8,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 11,
+                  "min": -5.620959511965603,
+                  "median": -1.5015082655963008,
+                  "max": 0.7558886811303287,
+                  "positive": 1,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 11,
+                  "min": -6.005702194708959,
+                  "median": -1.968104366622561,
+                  "max": 1.5320882864265615,
+                  "positive": 1,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.755592601286411,
+                  "median": -2.7205171445755,
+                  "max": -0.8457501639506786,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 7,
+                    "min": 0.3757614059655561,
+                    "median": 2.266541917136998,
+                    "max": 5.7015273627416425,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 4,
+                    "min": 0.3052153795789403,
+                    "median": 1.3229784089823124,
+                    "max": 4.118817554635784,
+                    "positive": 4,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.07898498405002474,
+                    "median": 1.9109659969428687,
+                    "max": 5.213159050809159,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 8,
+                    "min": 0.22205573392505684,
+                    "median": 1.0897192327663767,
+                    "max": 5.628335373808132,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 5,
+                    "min": 0.3208426781777458,
+                    "median": 1.7636161225686147,
+                    "max": 4.801128013538877,
+                    "positive": 5,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.2024341325224679,
+                    "median": 1.8329220393571402,
+                    "max": 5.02887421587611,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": 0.0,
+                "median": 0.0,
+                "max": 0.0,
+                "positive": 0,
+                "negative": 0,
+                "ties": 12
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": 0.0,
+                "median": 0.0,
+                "max": 0.0,
+                "positive": 0,
+                "negative": 0,
+                "ties": 12
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin50_r0": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 4708.0,
+              "median": 6098.5,
+              "max": 16085.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": -0.9763132771701044,
+                "median": 0.6332621062785547,
+                "max": 1.2213594114840753,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.26020183069293323,
+                "median": 0.3971320022440915,
+                "max": 1.1570335831355893,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.0053378565143056,
+                  "median": -0.6793270166016008,
+                  "max": 1.3405349049312258,
+                  "positive": 4,
+                  "negative": 8,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -5.859482404521151,
+                  "median": -1.0813121266328891,
+                  "max": 2.047052375924223,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -5.814526191465156,
+                  "median": -1.2076882493973722,
+                  "max": 2.3388072266033904,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.108053124226622,
+                  "median": -1.8347523403566213,
+                  "max": 0.033098673337986106,
+                  "positive": 1,
+                  "negative": 11,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.4445837547916547,
+                    "median": 2.2292812350913143,
+                    "max": 7.862182485296478,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.47257077731547525,
+                    "median": 2.212279451291218,
+                    "max": 3.077109216731001,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.6736952849930802,
+                    "median": 2.4647819482018694,
+                    "max": 6.237563198890545,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.31609707569968837,
+                    "median": 2.0037004085089913,
+                    "max": 7.733038800637293,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.31992267135600905,
+                    "median": 2.099558446011687,
+                    "max": 4.940624485438696,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.5544564756154609,
+                    "median": 2.2884060181881845,
+                    "max": 6.093236543398423,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.7282640092113934,
+                "median": -0.043466248342031166,
+                "max": 0.24376668634964127,
+                "positive": 5,
+                "negative": 7,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.2852003945430308,
+                "median": 0.018303598932970955,
+                "max": 0.3389933942566339,
+                "positive": 6,
+                "negative": 6,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin25_r0": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 2354.0,
+              "median": 3049.0,
+              "max": 8042.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": -0.09499030804466901,
+                "median": 0.26489821598576424,
+                "max": 0.7045208492426214,
+                "positive": 11,
+                "negative": 1,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.18546006788324743,
+                "median": 0.19384002005572554,
+                "max": 0.6266144022094,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -1.7991339027420779,
+                  "median": -0.505389419471165,
+                  "max": 1.0075738347551217,
+                  "positive": 3,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -2.346386550148411,
+                  "median": -0.6059914193540124,
+                  "max": 1.197036885327135,
+                  "positive": 3,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -2.440690231633894,
+                  "median": -0.6986739147495471,
+                  "max": 1.571615927246043,
+                  "positive": 3,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -2.8272722321930828,
+                  "median": -1.160737787337831,
+                  "max": 0.4720283650894146,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 12,
+                    "min": -0.821678000758939,
+                    "median": 0.8273624278813931,
+                    "max": 4.2964618838971464,
+                    "positive": 9,
+                    "negative": 3,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 12,
+                    "min": 0.1993796198997,
+                    "median": 1.5113580285671029,
+                    "max": 6.6116966463397375,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.056953575435453985,
+                    "median": 1.7605872116544397,
+                    "max": 4.912494764547236,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 12,
+                    "min": -1.190279031259827,
+                    "median": 0.6502779540122803,
+                    "max": 3.226065495185554,
+                    "positive": 9,
+                    "negative": 3,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 12,
+                    "min": 0.14311572307673348,
+                    "median": 1.4513876610645022,
+                    "max": 6.688313069377245,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.023968675317658672,
+                    "median": 1.6435203213154883,
+                    "max": 4.381066220305368,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -1.1652881608328525,
+                "median": -0.12434703469592245,
+                "max": 0.25923972540169093,
+                "positive": 5,
+                "negative": 7,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.6253783376077715,
+                "median": 0.1678474859483574,
+                "max": 0.6727974447330105,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin50_r1": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 4708.0,
+              "median": 6098.5,
+              "max": 16085.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": -0.8667277892417711,
+                "median": 0.5391662117349344,
+                "max": 0.9844412615381981,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.19744172784698977,
+                "median": 0.4163531965484345,
+                "max": 0.9358991153043772,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -2.0320780164226235,
+                  "median": -0.7308153877114596,
+                  "max": 1.372301759876681,
+                  "positive": 4,
+                  "negative": 8,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 11,
+                  "min": -2.8257923072795705,
+                  "median": -0.8271004843557224,
+                  "max": 1.3018486219269416,
+                  "positive": 2,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 11,
+                  "min": -5.760167780139977,
+                  "median": -1.7985003388332985,
+                  "max": 1.2281603710375526,
+                  "positive": 1,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.294559435578189,
+                  "median": -2.129191772568472,
+                  "max": -0.9845701027845779,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.4535878243564264,
+                    "median": 2.2412703408931245,
+                    "max": 5.384388186064486,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.49424230931672586,
+                    "median": 1.8688237553008455,
+                    "max": 2.4384943977210085,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.49981012494871546,
+                    "median": 2.705746271869291,
+                    "max": 4.33461118781,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 11,
+                    "min": 0.29145435138981135,
+                    "median": 1.855803492598075,
+                    "max": 5.272672888540325,
+                    "positive": 11,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 8,
+                    "min": 0.2770564955902515,
+                    "median": 1.6289253432556245,
+                    "max": 4.835612349730408,
+                    "positive": 8,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.47649790493682076,
+                    "median": 2.3344923361382444,
+                    "max": 3.766994482620106,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.5008208204701212,
+                "median": -0.09989834556129606,
+                "max": 0.3855305496379635,
+                "positive": 4,
+                "negative": 8,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.5168743958772355,
+                "median": 0.02782558541361846,
+                "max": 0.38789260621232824,
+                "positive": 6,
+                "negative": 6,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin25_r1": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 2354.0,
+              "median": 3049.0,
+              "max": 8042.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": -0.34545853422008665,
+                "median": 0.3159163151769989,
+                "max": 0.7444273766353404,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.14523038012475786,
+                "median": 0.07939896233781218,
+                "max": 0.6328022807312417,
+                "positive": 8,
+                "negative": 4,
+                "ties": 0
+              }
+            },
+            "occupied_gate": false,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -1.7091799062723334,
+                  "median": -0.5173652174111001,
+                  "max": 0.8950784069397217,
+                  "positive": 3,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -2.4507421405321574,
+                  "median": -0.6314833346278994,
+                  "max": 1.4380206434059204,
+                  "positive": 4,
+                  "negative": 8,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -2.4555568637289626,
+                  "median": -0.5988702780476043,
+                  "max": 1.8293024924616823,
+                  "positive": 3,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -2.7357957127235193,
+                  "median": -0.9950540444960265,
+                  "max": 0.1421544992696644,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 12,
+                    "min": -0.6356133550524072,
+                    "median": 1.2010103490693498,
+                    "max": 3.1930680092435137,
+                    "positive": 10,
+                    "negative": 2,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 12,
+                    "min": 0.24568024927342869,
+                    "median": 1.419345118128779,
+                    "max": 6.7417421690714665,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.1628731633443934,
+                    "median": 1.9788229144356948,
+                    "max": 4.813696638306306,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 12,
+                    "min": -0.6915681008857595,
+                    "median": 0.9856019929039959,
+                    "max": 2.903633765640199,
+                    "positive": 10,
+                    "negative": 2,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 12,
+                    "min": 0.22877284937530806,
+                    "median": 1.3975583538718659,
+                    "max": 6.66437446836856,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.19099735484719016,
+                    "median": 1.601793606440504,
+                    "max": 4.130584259814617,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -1.324875591119723,
+                "median": -0.20055863286469844,
+                "max": 0.1464595101853916,
+                "positive": 3,
+                "negative": 9,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.6879214379366987,
+                "median": 0.1843300249710449,
+                "max": 0.7139188148281397,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin50_r2": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 4708.0,
+              "median": 6098.5,
+              "max": 16085.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": -1.0864286378272225,
+                "median": 0.6258451520197594,
+                "max": 1.4842079155547971,
+                "positive": 10,
+                "negative": 2,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.2565746874189201,
+                "median": 0.25934194120483534,
+                "max": 1.293255998026911,
+                "positive": 11,
+                "negative": 1,
+                "ties": 0
+              }
+            },
+            "occupied_gate": true,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -1.9872963690597985,
+                  "median": -0.6656150328057011,
+                  "max": 1.642448537606903,
+                  "positive": 4,
+                  "negative": 8,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -5.527728160398694,
+                  "median": -1.356631356225998,
+                  "max": 0.5523446745127973,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -5.015310935231628,
+                  "median": -1.310414610926447,
+                  "max": 1.8961888634598285,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -5.043508614431289,
+                  "median": -2.1717324319521154,
+                  "max": -0.960856072382211,
+                  "positive": 0,
+                  "negative": 12,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.3992772583309758,
+                    "median": 1.7816613232094538,
+                    "max": 6.731023923257518,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 6,
+                    "min": 0.4114707775499822,
+                    "median": 1.7162177123147426,
+                    "max": 2.9580778394872973,
+                    "positive": 6,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.5984882688460083,
+                    "median": 2.300187970630137,
+                    "max": 4.461171217523717,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 10,
+                    "min": 0.2822986659953557,
+                    "median": 1.5575688935937135,
+                    "max": 6.668693481031552,
+                    "positive": 10,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 7,
+                    "min": 0.28415178935291063,
+                    "median": 1.723083448717719,
+                    "max": 5.012124255838452,
+                    "positive": 7,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.46115331654122205,
+                    "median": 2.083376503831022,
+                    "max": 4.211609547895562,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -0.8297211522111092,
+                "median": -0.02753714655098438,
+                "max": 0.650686079679671,
+                "positive": 4,
+                "negative": 8,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.29422804753480136,
+                "median": 0.04492161113295867,
+                "max": 0.40626681267375275,
+                "positive": 8,
+                "negative": 4,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "thin25_r2": {
+            "attempted": 12,
+            "admitted": 12,
+            "stopped": 0,
+            "selected_returns": {
+              "n": 12,
+              "min": 2354.0,
+              "median": 3049.0,
+              "max": 8042.0,
+              "positive": 12,
+              "negative": 0,
+              "ties": 0
+            },
+            "occupied": {
+              "layer": {
+                "n": 12,
+                "min": -0.3650242410404869,
+                "median": 0.26408903954277696,
+                "max": 1.0056429678372714,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              },
+              "both": {
+                "n": 12,
+                "min": -0.19878355562484518,
+                "median": 0.21270625544743793,
+                "max": 0.808115899555989,
+                "positive": 8,
+                "negative": 4,
+                "ties": 0
+              }
+            },
+            "occupied_gate": false,
+            "graph": {
+              "n": 12,
+              "observed": {
+                "C_A": {
+                  "n": 12,
+                  "min": -1.8372831886173082,
+                  "median": -0.5161124600462434,
+                  "max": 1.034196177578595,
+                  "positive": 3,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 12,
+                  "min": -2.4773789645574715,
+                  "median": -0.5697833062910953,
+                  "max": 1.2432342084801826,
+                  "positive": 4,
+                  "negative": 8,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 12,
+                  "min": -2.4672862365469306,
+                  "median": -0.596597825460448,
+                  "max": 1.3526554051464288,
+                  "positive": 3,
+                  "negative": 9,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 12,
+                  "min": -3.053204223667627,
+                  "median": -1.0678618518992278,
+                  "max": 0.46675592931342624,
+                  "positive": 2,
+                  "negative": 10,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 12,
+                    "min": -0.9010703561859099,
+                    "median": 1.01948202961288,
+                    "max": 4.883312273085062,
+                    "positive": 9,
+                    "negative": 3,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 12,
+                    "min": 0.2287751595728169,
+                    "median": 1.535591018292177,
+                    "max": 6.844321848662146,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.13289190051034439,
+                    "median": 1.7603704204984627,
+                    "max": 5.536131628110711,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 12,
+                    "min": -0.9108102549334323,
+                    "median": 0.7907734044795736,
+                    "max": 4.002097213827662,
+                    "positive": 9,
+                    "negative": 3,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 12,
+                    "min": 0.1920747874566029,
+                    "median": 1.5286747905056706,
+                    "max": 6.659778379559937,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 12,
+                    "min": 0.12495491455889418,
+                    "median": 1.5730547030749542,
+                    "max": 5.068115224146563,
+                    "positive": 12,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": true
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 12,
+                "min": -1.3784287666198103,
+                "median": -0.14960495984594924,
+                "max": 0.2936839445649231,
+                "positive": 4,
+                "negative": 8,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 12,
+                "min": -0.835025023613075,
+                "median": 0.1043045212604925,
+                "max": 0.8090799355370555,
+                "positive": 9,
+                "negative": 3,
+                "ties": 0
+              },
+              "joint_supported_windows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "full_supported_missing": 0
+            }
+          },
+          "vegetation": {
+            "attempted": 12,
+            "admitted": 0,
+            "stopped": 12,
+            "selected_returns": {
+              "n": 12,
+              "min": 0.0,
+              "median": 0.0,
+              "max": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "ties": 12
+            },
+            "occupied": {
+              "layer": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              }
+            },
+            "occupied_gate": false,
+            "graph": {
+              "n": 0,
+              "observed": {
+                "C_A": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "joint_supported_windows": [],
+              "full_supported_missing": 12
+            }
+          },
+          "matched_r0": {
+            "attempted": 12,
+            "admitted": 0,
+            "stopped": 12,
+            "selected_returns": {
+              "n": 12,
+              "min": 0.0,
+              "median": 0.0,
+              "max": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "ties": 12
+            },
+            "occupied": {
+              "layer": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              }
+            },
+            "occupied_gate": false,
+            "graph": {
+              "n": 0,
+              "observed": {
+                "C_A": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "joint_supported_windows": [],
+              "full_supported_missing": 12
+            }
+          },
+          "matched_r1": {
+            "attempted": 12,
+            "admitted": 0,
+            "stopped": 12,
+            "selected_returns": {
+              "n": 12,
+              "min": 0.0,
+              "median": 0.0,
+              "max": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "ties": 12
+            },
+            "occupied": {
+              "layer": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              }
+            },
+            "occupied_gate": false,
+            "graph": {
+              "n": 0,
+              "observed": {
+                "C_A": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "joint_supported_windows": [],
+              "full_supported_missing": 12
+            }
+          },
+          "matched_r2": {
+            "attempted": 12,
+            "admitted": 0,
+            "stopped": 12,
+            "selected_returns": {
+              "n": 12,
+              "min": 0.0,
+              "median": 0.0,
+              "max": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "ties": 12
+            },
+            "occupied": {
+              "layer": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "both": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              }
+            },
+            "occupied_gate": false,
+            "graph": {
+              "n": 0,
+              "observed": {
+                "C_A": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_L": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_K": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                },
+                "C_W": {
+                  "n": 0,
+                  "min": null,
+                  "median": null,
+                  "max": null,
+                  "positive": 0,
+                  "negative": 0,
+                  "ties": 0
+                }
+              },
+              "refs": {
+                "nested": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                },
+                "strict_only": {
+                  "C_L": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_K": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  },
+                  "C_W": {
+                    "n": 0,
+                    "min": null,
+                    "median": null,
+                    "max": null,
+                    "positive": 0,
+                    "negative": 0,
+                    "ties": 0
+                  }
+                }
+              },
+              "L_gate": false
+            },
+            "paired_with_full": {
+              "occupied_both_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "observed_C_A_change": {
+                "n": 0,
+                "min": null,
+                "median": null,
+                "max": null,
+                "positive": 0,
+                "negative": 0,
+                "ties": 0
+              },
+              "joint_supported_windows": [],
+              "full_supported_missing": 12
+            }
+          }
+        },
+        "vegetation_minus_matched": {
+          "r0": {
+            "occupied_both": {
+              "n": 0,
+              "min": null,
+              "median": null,
+              "max": null,
+              "positive": 0,
+              "negative": 0,
+              "ties": 0
+            },
+            "joint_supported_windows": []
+          },
+          "r1": {
+            "occupied_both": {
+              "n": 0,
+              "min": null,
+              "median": null,
+              "max": null,
+              "positive": 0,
+              "negative": 0,
+              "ties": 0
+            },
+            "joint_supported_windows": []
+          },
+          "r2": {
+            "occupied_both": {
+              "n": 0,
+              "min": null,
+              "median": null,
+              "max": null,
+              "positive": 0,
+              "negative": 0,
+              "ties": 0
+            },
+            "joint_supported_windows": []
+          }
+        },
+        "robust_thinning_raw_both": false,
+        "robust_thinning_graph_L": false
+      }
+    }
+  },
+  "cross_site_thinning_gate": false,
+  "interpretation": "All three 50% thinnings passed in both regions; 25% passed 2/3 at SERC and 1/3 at SWALLOW. Strict all-treatment robustness failed at both. All raw medians stayed positive and all twelve windows were supported. Original graph-L nonpass is retained."
+}
