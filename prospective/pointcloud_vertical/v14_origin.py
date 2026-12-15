@@ -40,7 +40,7 @@ def data():
                 steps.append((a,si,x,y,z,Z,dt,j>=5 and j+1<len(v)-5))
     return steps,hashlib.sha256(b).hexdigest()
 
-def score(steps,h=25,cell=5000,filter_by='all'):
+def score(steps,h=25,cell=5000,filter_by='all',targets=None,keep=None):
     a,s,x,y,z,end,dt,mid=map(np.array,zip(*steps))
     valid=np.ones(len(z),bool)
     if filter_by=='positive':valid=(z>=0)&(end>=0)
@@ -52,12 +52,14 @@ def score(steps,h=25,cell=5000,filter_by='all'):
     for ids in groups.values():
         ids=np.array(ids)
         for i in ids:
+            if targets is not None and i not in targets:continue
             dh=abs(z[ids]-z[i])
             dt_rel=abs(dt[ids]-dt[i])/dt[i]
             ok=(s[ids]!=s[i])&(dh<=h)&(dt_rel<=.2)
             if filter_by=='local':ok &= np.hypot(x[ids]-x[i],y[ids]-y[i])<=1000
             same=a[ids]==a[i]
             if not (np.any(ok&same) and np.any(ok&~same)):continue
+            if keep is not None:keep.add(i)
             dist=(dh/h)**2+(dt_rel/.2)**2
             j,k=[ids[np.argmin(np.where(ok&mask,dist,np.inf))] for mask in [same,~same]]
             assert s[i]!=s[j] and a[i]==a[j] and a[i]!=a[k]
@@ -87,4 +89,15 @@ if __name__=='__main__':
     for name,kwargs in dict(primary={},tight=dict(h=10),wide=dict(h=50),unmatched=dict(h=np.inf),fine=dict(cell=2500),coarse=dict(cell=10000),positive=dict(filter_by='positive'),middle=dict(filter_by='middle'),local=dict(filter_by='local')).items():
         results[name]=score(steps,**kwargs)
         print('SCORE',name,json.dumps(results[name],allow_nan=False),flush=True)
+    Path('V14_result.json').write_text(json.dumps(results,indent=2,allow_nan=False)+'\n')
+
+    # Post hoc after primary readout: hold targets constant.
+    for key,kwargs,base in [('ignore_height',{},dict(h=np.inf)),('ignore_radius',dict(filter_by='local'),{})]:
+        ids=set()
+        control=score(steps,keep=ids,**kwargs)
+        assert control==results['primary' if key=='ignore_height' else 'local']
+        v=score(steps,targets=ids,**base)
+        assert [(b,t['n']) for b,t in v['individuals'].items()]==[(b,t['n']) for b,t in control['individuals'].items()]
+        print('SCORE',key,json.dumps(v,allow_nan=False),flush=True)
+        results[key]=v
     Path('V14_result.json').write_text(json.dumps(results,indent=2,allow_nan=False)+'\n')
