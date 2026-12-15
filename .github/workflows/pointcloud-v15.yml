@@ -1,0 +1,29 @@
+name: pointcloud-v15-movement
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: [prospective/pointcloud_vertical/v15_move.py, prospective/pointcloud_vertical/v15_input.py, .github/workflows/pointcloud-v15.yml]
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 scipy==1.17.0 pyproj==3.7.2
+      - run: python prospective/pointcloud_vertical/v15_check.py
+      - run: python prospective/pointcloud_vertical/v15_move.py
+      - run: PYTHONPATH=prospective/pointcloud_vertical python -c "from pathlib import Path; from v15_check import replay; replay(Path('V15_result.json'))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v15-movement
+          path: V15_result.json
