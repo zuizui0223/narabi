@@ -1,0 +1,24 @@
+name: pointcloud-v14-origin-transfer
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: [prospective/pointcloud_vertical/v14_origin.py, .github/workflows/pointcloud-v14.yml]
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pyproj==3.7.2
+      - run: python prospective/pointcloud_vertical/v14_origin.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v14-origin
+          path: V14_result.json
