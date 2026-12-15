@@ -4,6 +4,7 @@ from datetime import datetime
 from types import SimpleNamespace
 from pathlib import Path
 import numpy as np
+import json
 from scipy.stats import spearmanr
 from pyproj import Transformer
 from v17_input import rows17,save17
@@ -70,8 +71,7 @@ def matrix(d,g):
     hd=np.maximum(a[i,5],b[end,5])
     win=i[:,None]+np.arange(-10*g,g)
     hdmax=np.maximum(a[win,5],b[win,5]).max(1)
-    q=np.column_stack([np.log1p(a[i,5]),a[i,6]/10,
-                       np.log1p(a[lag,5]).mean(1),a[lag,6].mean(1)/10])
+    q=np.column_stack([np.log1p(a[i,5]),np.log1p(a[lag,5]).mean(1)])
     context=np.column_stack([a[i,4]/200,np.log1p(d.speed[i-1]),np.nan_to_num(d.turn[i-1]),
                np.isnan(d.turn[i-1]),np.log1p(d.speed[lag]).mean(1),
                np.nan_to_num(d.turn[lag]).mean(1)])
@@ -131,7 +131,7 @@ def main():
     error=levels[:,1]-levels[:,2]-levels[:,0]
     print('INPUT',np.nanquantile(abs(error),[.5,.95,1]),np.isfinite(d.a).sum(0),flush=True)
     out['source_checks']=dict(max_level_error=np.nanmax(abs(error)),median_level_error=np.nanmedian(abs(error)),
-      missing_msl=int((~np.isfinite(levels[:,1])).sum()),signal=np.nanquantile(d.a[:,6],[0,.5,1]))
+      missing_msl=int((~np.isfinite(levels[:,1])).sum()),signal=np.nanquantile(d.a[:,6],[0,.5,1]),signal_steps=int(np.isfinite(d.a[:,6]).sum()),signal_animals=len(np.unique(d.aid[np.isfinite(d.a[:,6])])))
     t=matrix(d,1)
     assert len(t.i)==7833
     ref=json.loads(Path(__file__).with_name('V16_history.json').read_text())['all']
