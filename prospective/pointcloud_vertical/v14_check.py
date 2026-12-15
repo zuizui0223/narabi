@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 from statistics import mean
 r=json.loads(Path(__file__).with_name('V14_result.json').read_text())
-for name in ('primary','tight','wide','unmatched','fine','coarse','positive','middle','local'):
+for name in ('primary','tight','wide','unmatched','fine','coarse','positive','middle','local','ignore_height','ignore_radius'):
     a=r[name]
     rows=list(a['individuals'].values())
     valid=[v for v in rows if v['n']>=50 and v['sessions']>=2]
