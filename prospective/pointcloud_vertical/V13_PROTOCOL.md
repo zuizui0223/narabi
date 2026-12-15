@@ -1,0 +1,6 @@
+# V13 — asymmetric components and directional access
+Follow-up after V12. Fixed β=2, f=25%, W on strict endpoints, proportional addition to 11 and 13 m. Compare capacity-weighted origins updated after addition (V11 convention) with original origin weights held fixed. Report signs and separate within-origin gap shifts from redistribution of origin weights.
+
+Synthetic profiles use all ordered contiguous partitions of ten layers into 2 to 5 regions with at least two layers each. Lower:upper per-layer capacity ratios 1:2, 1:1, 2:1. Compare partitions with and without a cut between 11 and 13 m. Empirical templates use original V8 strict masks in all 24 windows. Do not rescale their lower and upper capacities.
+
+For origins i and destinations j use Kii=1 and Kij=r^a for i≠j. Flat a=1 repeats V12. Use a=1+c |mean height difference|/10 m with pre-addition component means. c=1 both ways or 2 uphill and 1 downhill or vice versa. This is a proxy for distance between vertical centres. No observed flight costs. Compare at r=0,.01,.1,.5,1. Find sign changes across [0,1] with a grid including near-zero values then bracketed refinement. Identify any multiple crossings, stable signs and sensitivity to origin weights. Verify V12 endpoints, direction reversal under reflection and convergence of detected crossings. No assumption of a unique threshold. No field inference.
