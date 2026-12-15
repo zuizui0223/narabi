@@ -16,7 +16,7 @@ def data():
         except Exception:
             if attempt==2:raise
             time.sleep(4)
-    rows=list(csv.DictReader(io.StringIO(b.decode('utf-8-sig'))))
+    rows=list(csv.DictReader(io.StringIO(b.decode('utf-8-sig'),newline='')))
     assert len(rows)==9873
     g=defaultdict(list)
     proj=Transformer.from_crs(4326,3035,always_xy=True)
