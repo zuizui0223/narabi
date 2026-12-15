@@ -1,0 +1,31 @@
+name: pointcloud-v17-swaps
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: [prospective/pointcloud_vertical/v17_swaps.py, prospective/pointcloud_vertical/v17_swap.cpp, .github/workflows/pointcloud-v17-swaps.yml]
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    defaults:
+      run:
+        working-directory: prospective/pointcloud_vertical
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 scipy==1.17.0 pyproj==3.7.2
+      - run: g++ -std=c++17 -O3 -fPIC -shared v17_swap.cpp -o v17_swap.so
+      - run: python v17_swaps.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v17-swaps
+          path: prospective/pointcloud_vertical/V17_swaps.json
