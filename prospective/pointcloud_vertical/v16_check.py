@@ -3,8 +3,13 @@ import numpy as np, json
 
 def check(path):
     r=json.loads(Path(path).read_text())
-    assert len(r['folds'])==15
-    for f in r['folds']:
+    if 'fits' in r:
+        assert len(r['fits'])==15
+        for f in r['fits']:
+            for m in ['H0','H1','H2','H3','IID']:
+                assert not f[m]['bounds'] and f[m]['max_grad']<.03
+    else:assert len(r['folds'])==15
+    for f in r.get('folds',[]):
         for m,d in f['diag'].items():
             assert np.allclose(np.sum(d['P'],axis=1),1)
             assert np.allclose(np.array(d['stationary'])@d['P'],d['stationary'])
