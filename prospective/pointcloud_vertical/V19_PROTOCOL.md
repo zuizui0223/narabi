@@ -1,0 +1,4 @@
+# V19 | Pairwise shared space
+Primary comparison uses the same 5 km origin grid and duration-weighted destination AGL quantiles as V18. Require at least five steps in each of at least two sessions per bat in a shared cell. B averages all cross-bat session distances, W averages the two bats' within-bat session distances. Average B − W equally across eligible cells per pair, then equally across pairs. For comparison use the same session IDs with all steps in each session. Report distinct steps and leave out one bat or cell at a time.
+
+Check 1, 2.5 and 10 km, half-cell shifts, higher counts, both endpoints in cell, and 200 m terrain bands within cell. Support can change with each specification. Pairs share individuals and cells, so positive counts are descriptive. Spatial overlap does not establish simultaneous encounters or identical flight conditions.
