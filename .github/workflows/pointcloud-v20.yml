@@ -1,0 +1,32 @@
+name: pointcloud-v20
+on:
+  push:
+    branches: [analysis/pointcloud-vertical-20261213]
+    paths: [prospective/pointcloud_vertical/v20.py, .github/workflows/pointcloud-v20.yml]
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    defaults:
+      run:
+        working-directory: prospective/pointcloud_vertical
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 scipy==1.17.0 pyproj==3.7.2
+      - run: python v20.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v20
+          path: prospective/pointcloud_vertical/V20_result.json
+
+
