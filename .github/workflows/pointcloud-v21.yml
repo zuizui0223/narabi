@@ -1,7 +1,7 @@
 name: pointcloud-v21
 on:
   push:
-    branches: [analysis/pointcloud-vertical-21261213]
+    branches: [analysis/pointcloud-vertical-20261213]
     paths: [prospective/pointcloud_vertical/v21.py, .github/workflows/pointcloud-v21.yml]
 permissions:
   contents: read
