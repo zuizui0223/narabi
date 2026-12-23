@@ -1,0 +1,7 @@
+# V22 | Terrain following and held-session replay
+
+Estimate session-specific MSL change slopes on terrain change in non-overlapping windows of 1, 2, 4 or 10 consecutive 25–35 s steps. Primary window 30 s. Columns raw, adjusted, uphill, downhill (signed), uphill minus downhill, n, rank. Adjust for origin terrain and AGL, speed, duration, time harmonics and annotated wind. Exact V20 reallocation tests positive between-minus-within distances for coefficients. Exploratory one-sided tests. Directional asymmetry checked with two-sided sign test across animal means.
+
+Hold one session out. Compare common directional slopes, then animal intercepts, then also animal directional slopes. Ridge 100 for animal deviations, 10 and 1000 sensitivity. Compare session MSE averaged within animals then across animals. For V19 replay refit using all step intervals, including gaps up to 300 s. Condition on horizontal track, speed, time, origin wind and initial AGL per segment. Update AGL recursively from predicted MSL increment minus terrain change. Use 256 paired draws of ten-step training residual blocks from the intercept model. Also omit wind. No clipping of negative AGL. This is conditional reconstruction, not navigation prediction.
+
+Primary replay compares mean absolute error in session-cell AGL quantiles (equal animals then equal eligible session-cell records) and in six pair T values. Recompute V19 T across 13 pair-cell combinations. Simulation intervals describe residual variability, not sampling confidence. Matching T alone cannot establish mechanism.
