@@ -1,0 +1,2 @@
+# Follow-up sensitivity
+After inspecting V22, fit one common signed terrain increment slope plus animal deviations, matching the coefficient repeatability test. Retain directional variant for comparison. Check floor at zero after each simulated step as a sensitivity only. Keep observed profiles unchanged. Test the mean adjusted T over four resolutions by applying each session partition simultaneously across all resolutions. Post hoc, not an independent replication.
